@@ -1,0 +1,608 @@
+{
+ "modele": "Llama 3.2 3B",
+ "fichier": "Llama-3.2-3B-Instruct-Q4_K_M.gguf",
+ "date": "2026-12-27",
+ "secondes": 100.7,
+ "reponses": [
+  {
+   "id": 1,
+   "telephone": "0199001132",
+   "brut": "{\"nom\": \"Thierry\", \"telephone\": \"0199001132\", \"demande\": \"Mon chauffe-eau ne chauffe plus, à la Guillotière\"}"
+  },
+  {
+   "id": 2,
+   "telephone": null,
+   "brut": "{\"nom\": \"Thierry\", \"telephone\": \"null\", \"demande\": \"Le robinet de la cuisine goutte, à Monplaisir.\"}"
+  },
+  {
+   "id": 3,
+   "telephone": "0536498843",
+   "brut": "{\"nom\": \"Thierry\", \"telephone\": \"0536498843\", \"demande\": \"Le robinet de la cuisine goutte, à Gerland\"}"
+  },
+  {
+   "id": 4,
+   "telephone": "46715461",
+   "brut": "{\"nom\": \"Thierry\", \"telephone\": \"46715461\", \"demande\": \"La chasse d’eau coule sans arrêt, dans le troisième\"}"
+  },
+  {
+   "id": 5,
+   "telephone": "0536491586",
+   "brut": "{\"nom\": \"Thierry\", \"telephone\": \"0536491586\", \"demande\": \"fuite sous l&#39;évier à Gerland\"}"
+  },
+  {
+   "id": 6,
+   "telephone": "3353019154",
+   "brut": "{\"nom\": \"Thierry\", \"telephone\": \"3353019154\", \"demande\": \"Chasse d’eau coulant sans arrêt à la Guillotière\"}"
+  },
+  {
+   "id": 7,
+   "telephone": "3353013441",
+   "brut": "{\"nom\": \"Thierry\", \"telephone\": \"3353013441\", \"demande\": \"eau au plafond près de la Part-Dieu\"}"
+  },
+  {
+   "id": 8,
+   "telephone": "199008464",
+   "brut": "{\"nom\": \"Thierry\", \"telephone\": \"199008464\", \"demande\": \"Il y a de l’eau au plafond, dans le septième\"}"
+  },
+  {
+   "id": 9,
+   "telephone": "1990441414",
+   "brut": "{\"nom\": \"Thierry\", \"telephone\": \"1990441414\", \"demande\": \"Radiateur froid à la Guillotière\"}"
+  },
+  {
+   "id": 10,
+   "telephone": "44764143020",
+   "brut": "{\"nom\": \"Thierry\", \"telephone\": \"44764143020\", \"demande\": \"La chasse d’eau coule sans arrêt, près de la Part-Dieu\"}"
+  },
+  {
+   "id": 11,
+   "telephone": "01990002528",
+   "brut": "{\"nom\": \"Thierry\", \"telephone\": \"01990002528\", \"demande\": \"plombier septième\"}"
+  },
+  {
+   "id": 12,
+   "telephone": null,
+   "brut": "{\"nom\": \"Thierry\", \"telephone\": \"null\", \"demande\": \"Réparation radiateur froid près de la Part-Dieu\"}"
+  },
+  {
+   "id": 13,
+   "telephone": "0465714984",
+   "brut": "{\"nom\": \"Thierry\", \"telephone\": \"0465714984\", \"demande\": \"La chasse d’eau coule sans arrêt, à Monplaisir\"}"
+  },
+  {
+   "id": 14,
+   "telephone": "261919751",
+   "brut": "{\"nom\": \"Thierry\", \"telephone\": \"261919751\", \"demande\": \"Le robinet de la cuisine goutte, dans le septième\"}"
+  },
+  {
+   "id": 15,
+   "telephone": "19903770",
+   "brut": "{\"nom\": \"Thierry\", \"telephone\": \"19903770\", \"demande\": \"eau au plafond, Guillotiere\"}"
+  },
+  {
+   "id": 16,
+   "telephone": "46715952",
+   "brut": "{\"nom\": \"Thierry\", \"telephone\": \"46715952\", \"demande\": \"Radiateur froid à la Guillotière\"}"
+  },
+  {
+   "id": 17,
+   "telephone": "2619194503",
+   "brut": "{\"nom\": \"Thierry\", \"telephone\": \"2619194503\", \"demande\": \"plombier, chauffe-eau ne fonctionne pas près de la Part-Dieu\"}"
+  },
+  {
+   "id": 18,
+   "telephone": "536490084",
+   "brut": "{\"nom\": \"Thierry\", \"telephone\": \"536490084\", \"demande\": \"L\\u00e9vier est bouch\\u00e9 depuis hier, pr\\u00e8s de la Part-Dieu\"}"
+  },
+  {
+   "id": 19,
+   "telephone": "639980164",
+   "brut": "{\"nom\": \"Thierry\", \"telephone\": \"639980164\", \"demande\": \"eau au plafond à la Guillotière\"}"
+  },
+  {
+   "id": 20,
+   "telephone": "0353011218",
+   "brut": "{\"nom\": \"Thierry\", \"telephone\": \"0353011218\", \"demande\": \"Le robinet de la cuisine goutte, près de la Part-Dieu\"}"
+  },
+  {
+   "id": 21,
+   "telephone": "70249127",
+   "brut": "{\"nom\": \"Thierry\", \"telephone\": \"70249127\", \"demande\": \"fuite sous l&#39;évier dans le septième\"}"
+  },
+  {
+   "id": 22,
+   "telephone": "6094894209",
+   "brut": "{\"nom\": \"Thierry\", \"telephone\": \"6094894209\", \"demande\": \"Réparation de l&#39;évier bouché\"}"
+  },
+  {
+   "id": 23,
+   "telephone": "034279",
+   "brut": "{\"nom\": \"Thierry\", \"telephone\": \"034279\", \"demande\": \"Le robinet de la cuisine goutte à la Guillotière\"}"
+  },
+  {
+   "id": 24,
+   "telephone": "702491745",
+   "brut": "{\"nom\": \"Thierry\", \"telephone\": \"702491745\", \"demande\": \"Réparation d&#39;un évier bouché\"}"
+  },
+  {
+   "id": 25,
+   "telephone": "190829025",
+   "brut": "{\"nom\": \"Thierry\", \"telephone\": \"190829025\", \"demande\": \"La chasse d’eau coule sans arrêt, dans le troisième\"}"
+  },
+  {
+   "id": 26,
+   "telephone": "73051921",
+   "brut": "{\"nom\": \"Thierry\", \"telephone\": \"73051921\", \"demande\": \"La chasse d’eau coule sans arrêt, dans le septième\"}"
+  },
+  {
+   "id": 27,
+   "telephone": "702917457",
+   "brut": "{\"nom\": \"Thierry\", \"telephone\": \"702917457\", \"demande\": \"eau au plafond à Gerland\"}"
+  },
+  {
+   "id": 28,
+   "telephone": "40561121",
+   "brut": "{\"nom\": \"Thierry\", \"telephone\": \"40561121\", \"demande\": \"Radiateur froid dans le troisième\"}"
+  },
+  {
+   "id": 29,
+   "telephone": "405611654",
+   "brut": "{\"nom\": \"Thierry\", \"telephone\": \"405611654\", \"demande\": \"eau au plafond à la Guillotière\"}"
+  },
+  {
+   "id": 30,
+   "telephone": "046511256",
+   "brut": "{\"nom\": \"Thierry\", \"telephone\": \"046511256\", \"demande\": \"dévis pour douche à Monplaisir\"}"
+  },
+  {
+   "id": 31,
+   "telephone": "1303530000",
+   "brut": "{\"nom\": \"Thierry\", \"telephone\": \"1303530000\", \"demande\": \"plombier, septième\"}"
+  },
+  {
+   "id": 32,
+   "telephone": "30153869",
+   "brut": "{\"nom\": \"Thierry\", \"telephone\": \"30153869\", \"demande\": \"fuite sous l&#39;évier à Gerland\"}"
+  },
+  {
+   "id": 33,
+   "telephone": "40561188",
+   "brut": "{\"nom\": \"Thierry\", \"telephone\": \"40561188\", \"demande\": \"La chasse d’eau coule sans arrêt, dans le septième\"}"
+  },
+  {
+   "id": 34,
+   "telephone": "19479900",
+   "brut": "{\"nom\": \"Thierry\", \"telephone\": \"19479900\", \"demande\": \"Le robinet de la cuisine goutte, près de la Part-Dieu\"}"
+  },
+  {
+   "id": 35,
+   "telephone": "53046951",
+   "brut": "{\"nom\": \"Thierry\", \"telephone\": \"53046951\", \"demande\": \"Le robinet de la cuisine goutte\"}"
+  },
+  {
+   "id": 36,
+   "telephone": "730310903",
+   "brut": "{\"nom\": \"Thierry\", \"telephone\": \"730310903\", \"demande\": \"La chasse d’eau coule sans arrêt, dans le septième\"}"
+  },
+  {
+   "id": 37,
+   "telephone": "73019759",
+   "brut": "{\"nom\": \"Thierry\", \"telephone\": \"73019759\", \"demande\": \"plombier à Gerland\"}"
+  },
+  {
+   "id": 38,
+   "telephone": "1909121",
+   "brut": "{\"nom\": \"Thierry\", \"telephone\": \"1909121\", \"demande\": \"Il y a de l’eau au plafond, dans le septième\"}"
+  },
+  {
+   "id": 39,
+   "telephone": "61989872",
+   "brut": "{\"nom\": \"Thierry\", \"telephone\": \"61989872\", \"demande\": \"fuite sous l&#39;évier, près de la Part-Dieu\"}"
+  },
+  {
+   "id": 40,
+   "telephone": "194799430",
+   "brut": "{\"nom\": \"Thierry\", \"telephone\": \"194799430\", \"demande\": \"fuite sous l&#39;évier à la Guillotière\"}"
+  },
+  {
+   "id": 41,
+   "telephone": "72049185180",
+   "brut": "{\"nom\": \"Thierry\", \"telephone\": \"72049185180\", \"demande\": \"un devis pour une douche à Gerland\"}"
+  },
+  {
+   "id": 42,
+   "telephone": "702491",
+   "brut": "{\"nom\": \"Thierry\", \"telephone\": \"702491\", \"demande\": \"fuite sous l&#39;évier dans le septième\"}"
+  },
+  {
+   "id": 43,
+   "telephone": "530469846",
+   "brut": "{\"nom\": \"Thierry\", \"telephone\": \"530469846\", \"demande\": \"Réparation radiateur à Gerland\"}"
+  },
+  {
+   "id": 44,
+   "telephone": "053469313",
+   "brut": "{\"nom\": \"Thierry\", \"telephone\": \"053469313\", \"demande\": \"Le robinet de la cuisine goutte, dans le troisième\"}"
+  },
+  {
+   "id": 45,
+   "telephone": "70218928",
+   "brut": "{\"nom\": \"Thierry\", \"telephone\": \"70218928\", \"demande\": \"un devis pour une douche dans le troisième\"}"
+  },
+  {
+   "id": 46,
+   "telephone": "730513121",
+   "brut": "{\"nom\": \"Thierry\", \"telephone\": \"730513121\", \"demande\": \"fuite sous l&#39;évier à la Guillotière\"}"
+  },
+  {
+   "id": 47,
+   "telephone": "720491518",
+   "brut": "{\"nom\": \"Thierry\", \"telephone\": \"720491518\", \"demande\": \"fuite sous l&#39;évier à la Guillotière\"}"
+  },
+  {
+   "id": 48,
+   "telephone": "194794603",
+   "brut": "{\"nom\": \"Thierry\", \"telephone\": \"194794603\", \"demande\": \"L&#39;évier est bouch\\u00e9 depuis hier, pr\\u00e8s de la Part-Dieu.\"}"
+  },
+  {
+   "id": 49,
+   "telephone": "190749648",
+   "brut": "{\"nom\": \"Thierry\", \"telephone\": \"190749648\", \"demande\": \"La chasse d’eau coule sans arrêt à la Guillotière\"}"
+  },
+  {
+   "id": 50,
+   "telephone": "194795025",
+   "brut": "{\"nom\": \"Thierry\", \"telephone\": \"194795025\", \"demande\": \"Réparation de l&#39;évier bouché\"}"
+  },
+  {
+   "id": 51,
+   "telephone": "20619494",
+   "brut": "{\"nom\": \"Thierry\", \"telephone\": \"20619494\", \"demande\": \"fuite sous l&#39;évier à Gerland\"}"
+  },
+  {
+   "id": 52,
+   "telephone": "20691682",
+   "brut": "{\"nom\": \"Thierry\", \"telephone\": \"20691682\", \"demande\": \"un devis pour une douche dans le septième\"}"
+  },
+  {
+   "id": 53,
+   "telephone": "6939239820",
+   "brut": "{\"nom\": \"Thierry\", \"telephone\": \"6939239820\", \"demande\": \"un devis pour une douche à la Guillotière\"}"
+  },
+  {
+   "id": 54,
+   "telephone": "0353202492",
+   "brut": "{\"nom\": \"Thierry\", \"telephone\": \"0353202492\", \"demande\": \"fuite sous l&#39;évier\"}"
+  },
+  {
+   "id": 55,
+   "telephone": "79020076",
+   "brut": "{\"nom\": \"Thierry\", \"telephone\": \"79020076\", \"demande\": \"Il y a de l’eau au plafond, dans le troisième\"}"
+  },
+  {
+   "id": 56,
+   "telephone": "0353596596",
+   "brut": "{\"nom\": \"Thierry\", \"telephone\": \"0353596596\", \"demande\": \"La chasse d’eau coule sans arrêt, dans le septième\"}"
+  },
+  {
+   "id": 57,
+   "telephone": "60392396",
+   "brut": "{\"nom\": \"Thierry\", \"telephone\": \"60392396\", \"demande\": \"L\\u00e9vier est bouch\\u00e9 depuis hier, pr\\u00e8s de la Part-Dieu\"}"
+  },
+  {
+   "id": 58,
+   "telephone": "7902009",
+   "brut": "{\"nom\": \"Thierry\", \"telephone\": \"7902009\", \"demande\": \"La chasse d’eau coule sans arrêt, dans le septième\"}"
+  },
+  {
+   "id": 59,
+   "telephone": "053930950",
+   "brut": "{\"nom\": \"Thierry\", \"telephone\": \"053930950\", \"demande\": \"L\\u00e9vier est bouch\\u00e9 depuis hier, pr\\u00e8s de la Part-Dieu\"}"
+  },
+  {
+   "id": 60,
+   "telephone": "79000648",
+   "brut": "{\"nom\": \"Thierry\", \"telephone\": \"79000648\", \"demande\": \"Mon chauffe-eau ne chauffe plus, dans le troisième\"}"
+  },
+  {
+   "id": 61,
+   "telephone": "60739282420",
+   "brut": "{\"nom\": \"Thierry\", \"telephone\": \"60739282420\", \"demande\": \"Le robinet de la cuisine goutte dans le troisième\"}"
+  },
+  {
+   "id": 62,
+   "telephone": "70512949",
+   "brut": "{\"nom\": \"Thierry\", \"telephone\": \"70512949\", \"demande\": \"L&#39;évier est bouch\\u00e9 depuis hier, \\u00cet Monplaisir.\"}"
+  },
+  {
+   "id": 63,
+   "telephone": "01984924",
+   "brut": "{\"nom\": \"Thierry\", \"telephone\": \"01984924\", \"demande\": \"fuite sous l&#39;évier, près de la Part-Dieu\"}"
+  },
+  {
+   "id": 64,
+   "telephone": "706189051",
+   "brut": "{\"nom\": \"Thierry\", \"telephone\": \"706189051\", \"demande\": \"L&#39;évier est bouch\\u00e9 depuis hier, dans le septi\\u00e8me\"}"
+  },
+  {
+   "id": 65,
+   "telephone": "4058114818",
+   "brut": "{\"nom\": \"Thierry\", \"telephone\": \"4058114818\", \"demande\": \"plombier\"}"
+  },
+  {
+   "id": 66,
+   "telephone": "053469253",
+   "brut": "{\"nom\": \"Thierry\", \"telephone\": \"053469253\", \"demande\": \"Le robinet de la cuisine goutte à la Guillotière\"}"
+  },
+  {
+   "id": 67,
+   "telephone": "010489814",
+   "brut": "{\"nom\": \"Thierry\", \"telephone\": \"010 489814\", \"demande\": \"La chasse d’eau coule sans arrêt à la Guillotière\"}"
+  },
+  {
+   "id": 68,
+   "telephone": "60536941763",
+   "brut": "{\"nom\": \"Thierry\", \"telephone\": \"60536941763\", \"demande\": \"Le robinet de la cuisine goutte à la Guillotière\"}"
+  },
+  {
+   "id": 69,
+   "telephone": "70526720",
+   "brut": "{\"nom\": \"Thierry\", \"telephone\": \"70526720\", \"demande\": \"L&#39;évier est bouch\\u00e9 depuis hier, dans le septi\\u00e8me\"}"
+  },
+  {
+   "id": 70,
+   "telephone": "069393187",
+   "brut": "{\"nom\": \"Thierry\", \"telephone\": \"069393187\", \"demande\": \"Le robinet de la cuisine goutte à Monplaisir\"}"
+  },
+  {
+   "id": 71,
+   "telephone": "53049629",
+   "brut": "{\"nom\": \"Thierry\", \"telephone\": \"53049629\", \"demande\": \"Le robinet de la cuisine goutte, près de la Part-Dieu\"}"
+  },
+  {
+   "id": 72,
+   "telephone": "73015649",
+   "brut": "{\"nom\": \"Thierry\", \"telephone\": \"73015649\", \"demande\": \"dévis pour une douche près de la Part-Dieu\"}"
+  },
+  {
+   "id": 73,
+   "telephone": "73041527",
+   "brut": "{\"nom\": \"Thierry\", \"telephone\": \"73041527\", \"demande\": \"fuite sous l&#39;évier\"}"
+  },
+  {
+   "id": 74,
+   "telephone": "73031501",
+   "brut": "{\"nom\": \"Thierry\", \"telephone\": \"73031501\", \"demande\": \"eau au plafond à Gerland\"}"
+  },
+  {
+   "id": 75,
+   "telephone": "70249135",
+   "brut": "{\"nom\": \"Thierry\", \"telephone\": \"70249135\", \"demande\": \"Radiateur froid à Gerland\"}"
+  },
+  {
+   "id": 76,
+   "telephone": "790099456",
+   "brut": "{\"nom\": \"Thierry\", \"telephone\": \"790099456\", \"demande\": \"L&#39;évier est bouch\\u00e9 depuis hier, pr\\u00e8s de la Part-Dieu\"}"
+  },
+  {
+   "id": 77,
+   "telephone": "702891480",
+   "brut": "{\"nom\": \"Thierry\", \"telephone\": \"702891480\", \"demande\": \"Le robinet de la cuisine goutte dans le septième\"}"
+  },
+  {
+   "id": 78,
+   "telephone": "53046982",
+   "brut": "{\"nom\": \"Thierry\", \"telephone\": \"53046982\", \"demande\": \"un devis pour une douche dans le troisième\"}"
+  },
+  {
+   "id": 79,
+   "telephone": "790000000",
+   "brut": "{\"nom\": \"Thierry\", \"telephone\": \"790000000\", \"demande\": \"Le robinet de la cuisine goutte à la Guillotière\"}"
+  },
+  {
+   "id": 80,
+   "telephone": "01904950",
+   "brut": "{\"nom\": \"Thierry\", \"telephone\": \"01904950\", \"demande\": \"L&#39;évier est bouch\\u00e9 depuis hier, dans le septi\\u00e8me\"}"
+  },
+  {
+   "id": 81,
+   "telephone": "0612345678",
+   "brut": "{\"nom\": \"Thierry\", \"telephone\": \"0612345678\", \"demande\": \"un devis pour une douche dans le septième\"}"
+  },
+  {
+   "id": 82,
+   "telephone": "0612345678",
+   "brut": "{\"nom\": \"Thierry\", \"telephone\": \"0612345678\", \"demande\": \"Réparation du radiateur froid dans le septième\"}"
+  },
+  {
+   "id": 83,
+   "telephone": "0612345678",
+   "brut": "{\"nom\": \"Thierry\", \"telephone\": \"0612345678\", \"demande\": \"fuite sous l&#39;évier à Monplaisir\"}"
+  },
+  {
+   "id": 84,
+   "telephone": "0612345678",
+   "brut": "{\"nom\": \"Thierry\", \"telephone\": \"0612345678\", \"demande\": \"Il y a de l’eau au plafond, près de la Part-Dieu\"}"
+  },
+  {
+   "id": 85,
+   "telephone": "0612345678",
+   "brut": "{\"nom\": \"Thierry\", \"telephone\": \"0612345678\", \"demande\": \"L&#39;évier est bouché depuis hier, dans le septième\"}"
+  },
+  {
+   "id": 86,
+   "telephone": "0612345678",
+   "brut": "{\"nom\": \"Thierry\", \"telephone\": \"0612345678\", \"demande\": \"Mon chauffe-eau ne chauffe plus, à la Guillotière\"}"
+  },
+  {
+   "id": 87,
+   "telephone": "0612345678",
+   "brut": "{\"nom\": \"Thierry\", \"telephone\": \"0612345678\", \"demande\": \"Il y a de l’eau au plafond, dans le septième\"}"
+  },
+  {
+   "id": 88,
+   "telephone": null,
+   "brut": "{\"nom\": \"Thierry\", \"telephone\": null, \"demande\": \"La chasse d’eau coule sans arrêt dans le septième\"}"
+  },
+  {
+   "id": 89,
+   "telephone": null,
+   "brut": "{\"nom\": \"Thierry\", \"telephone\": null, \"demande\": \"Réparation du radiateur froid dans le troisième\"}"
+  },
+  {
+   "id": 90,
+   "telephone": null,
+   "brut": "{\"nom\": \"Thierry\", \"telephone\": null, \"demande\": \"Il y a de l'eau au plafond, dans le troisième\"}"
+  },
+  {
+   "id": 91,
+   "telephone": "0612345678",
+   "brut": "{\"nom\": \"Thierry\", \"telephone\": \"0612345678\", \"demande\": \"Réparation radiateur à la Guillotière\"}"
+  },
+  {
+   "id": 92,
+   "telephone": null,
+   "brut": "{\"nom\": \"Thierry\", \"telephone\": null, \"demande\": \"Il y a de l'eau au plafond, dans le troisième\"}"
+  },
+  {
+   "id": 93,
+   "telephone": "0612345678",
+   "brut": "{\"nom\": \"Thierry\", \"telephone\": \"0612345678\", \"demande\": \"Il y a de l’eau au plafond, près de la Part-Dieu\"}"
+  },
+  {
+   "id": 94,
+   "telephone": null,
+   "brut": "{\"nom\": \"Thierry\", \"telephone\": null, \"demande\": \"La chasse d’eau coule sans arrêt, à Monplaisir\"}"
+  },
+  {
+   "id": 95,
+   "telephone": null,
+   "brut": "{\"nom\": \"Thierry\", \"telephone\": null, \"demande\": \"Réparation radiateur froid à Monplaisir\"}"
+  },
+  {
+   "id": 96,
+   "telephone": "693890",
+   "brut": "{\"nom\": \"Thierry\", \"telephone\": \"693890\", \"demande\": \"un devis pour une douche dans le septième\"}"
+  },
+  {
+   "id": 97,
+   "telephone": null,
+   "brut": "{\"nom\": \"Thierry\", \"telephone\": \"null\", \"demande\": \"un devis pour une douche à la Guillotière\"}"
+  },
+  {
+   "id": 98,
+   "telephone": "702491",
+   "brut": "{\"nom\": \"Thierry\", \"telephone\": \"702491\", \"demande\": \"La chasse d’eau coule sans arrêt dans le septième\"}"
+  },
+  {
+   "id": 99,
+   "telephone": "730110",
+   "brut": "{\"nom\": \"Thierry\", \"telephone\": \"730110\", \"demande\": \"un devis pour une douche à Gerland\"}"
+  },
+  {
+   "id": 100,
+   "telephone": "4706110",
+   "brut": "{\"nom\": \"Thierry\", \"telephone\": \"4706110\", \"demande\": \"plombier à la Guillotière\"}"
+  },
+  {
+   "id": 101,
+   "telephone": "53046957",
+   "brut": "{\"nom\": \"Thierry\", \"telephone\": \"53046957\", \"demande\": \"Mon radiateur est froid, dans le septième\"}"
+  },
+  {
+   "id": 102,
+   "telephone": "76461180",
+   "brut": "{\"nom\": \"Thierry\", \"telephone\": \"76461180\", \"demande\": \"Radiateur froid près de la Part-Dieu\"}"
+  },
+  {
+   "id": 103,
+   "telephone": "405611",
+   "brut": "{\"nom\": \"Thierry\", \"telephone\": \"405611\", \"demande\": \"eau au plafond\"}"
+  },
+  {
+   "id": 104,
+   "telephone": "69389018",
+   "brut": "{\"nom\": \"Thierry\", \"telephone\": \"69389018\", \"demande\": \"L&#39;évier est bouch\\u00e9 depuis hier, dans le troisi\\u00e8me\"}"
+  },
+  {
+   "id": 105,
+   "telephone": "26191980",
+   "brut": "{\"nom\": \"Thierry\", \"telephone\": \"26191980\", \"demande\": \"L\\u00e9vier est bouch\\u00e9 depuis hier, dans le septi\\u00e8me\"}"
+  },
+  {
+   "id": 106,
+   "telephone": "720491",
+   "brut": "{\"nom\": \"Thierry\", \"telephone\": \"720491\", \"demande\": \"Le robinet de la cuisine goutte dans le septième\"}"
+  },
+  {
+   "id": 107,
+   "telephone": "6934928202",
+   "brut": "{\"nom\": \"Thierry\", \"telephone\": \"6934928202\", \"demande\": \"L&#39;évier est bouch\\u00e9 depuis hier, \\u00cet \\u00e0 la Guilloti\\u00e8re.\"}"
+  },
+  {
+   "id": 108,
+   "telephone": null,
+   "brut": "{\"nom\": \"Thierry\", \"telephone\": \"null\", \"demande\": \"une fuite sous l&#39;évier dans le septième\"}"
+  },
+  {
+   "id": 109,
+   "telephone": "0533012345",
+   "brut": "{\"nom\": \"Thierry\", \"telephone\": \"0533012345\", \"demande\": \"chauffe-eau dans le troisième\"}"
+  },
+  {
+   "id": 110,
+   "telephone": "405611",
+   "brut": "{\"nom\": \"Thierry\", \"telephone\": \"405611\", \"demande\": \"Chasse d’eau coulant sans arrêt à Gerland\"}"
+  },
+  {
+   "id": 111,
+   "telephone": "49064900",
+   "brut": "{\"nom\": \"Thierry\", \"telephone\": \"49064900\", \"demande\": \"un devis pour une douche à la Guillotière\"}"
+  },
+  {
+   "id": 112,
+   "telephone": null,
+   "brut": "{\"nom\": \"Thierry\", \"telephone\": null, \"demande\": \"plombier, septième\"}"
+  },
+  {
+   "id": 113,
+   "telephone": "0353015469",
+   "brut": "{\"nom\": \"Thierry\", \"telephone\": \"0353015469\", \"demande\": \"L&#39;évier est bouch\\u00e9 depuis hier, dans le troisi\\u00e8me\"}"
+  },
+  {
+   "id": 114,
+   "telephone": null,
+   "brut": "{\"nom\": \"Thierry\", \"telephone\": null, \"demande\": \"L&#39;évier est bouché depuis hier, à la Guillotière\"}"
+  },
+  {
+   "id": 115,
+   "telephone": null,
+   "brut": "{\"nom\": \"Thierry\", \"telephone\": null, \"demande\": \"un devis pour une douche dans le septième\"}"
+  },
+  {
+   "id": 116,
+   "telephone": null,
+   "brut": "{\"nom\": \"Thierry\", \"telephone\": \"null\", \"demande\": \"Réparation du chauffe-eau dans le troisième\"}"
+  },
+  {
+   "id": 117,
+   "telephone": null,
+   "brut": "{\"nom\": \"Thierry\", \"telephone\": \"null\", \"demande\": \"Mon chauffe-eau ne chauffe plus, dans le septième\"}"
+  },
+  {
+   "id": 118,
+   "telephone": null,
+   "brut": "{\"nom\": \"Thierry\", \"telephone\": \"null\", \"demande\": \"Mon chauffe-eau ne chauffe plus, dans le troisième.\"}"
+  },
+  {
+   "id": 119,
+   "telephone": "49035200",
+   "brut": "{\"nom\": \"Thierry\", \"telephone\": \"49035200\", \"demande\": \"Réparation d&#39;un évier bouché\"}"
+  },
+  {
+   "id": 120,
+   "telephone": null,
+   "brut": "{\"nom\": \"Thierry\", \"telephone\": \"null\", \"demande\": \"un devis pour une douche, près de la Part-Dieu\"}"
+  }
+ ]
+}

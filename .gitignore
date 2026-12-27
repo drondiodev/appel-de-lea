@@ -1,0 +1,4 @@
+__pycache__/
+*.gguf
+essai.json
+mesure.json

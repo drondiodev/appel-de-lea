@@ -1,0 +1,489 @@
+{
+ "modele": "Qwen 3.5 4B",
+ "fichier": "Qwen3.5-4B-Q4_K_M.gguf",
+ "date": "2026-12-27",
+ "temperature": 0.7,
+ "secondes": 145.0,
+ "reponses": [
+  {
+   "id": 1,
+   "brut": "{\"nom\": \"Louis Caron\", \"telephone\": \"0199001132\", \"demande\": \"Chauffe-eau ne chauffe plus\"}"
+  },
+  {
+   "id": 2,
+   "brut": "{\"nom\": \"Inès Roussel\", \"telephone\": \"0465714126\", \"demande\": \"Robinet de cuisine qui goutte\"}"
+  },
+  {
+   "id": 3,
+   "brut": "{\"nom\": \"Marc Perrin\", \"telephone\": \"0536498843\", \"demande\": \"Robinet de cuisine qui goutte\"}"
+  },
+  {
+   "id": 4,
+   "brut": "{\"nom\": \"Marc Perrin\", \"telephone\": \"0465715461\", \"demande\": \"Chasse d'eau qui coule sans arrêt\"}"
+  },
+  {
+   "id": 5,
+   "brut": "{\"nom\": \"Omar Haddad\", \"telephone\": \"0536491586\", \"demande\": \"fuite sous l'évier à Gerland\"}"
+  },
+  {
+   "id": 6,
+   "brut": "{\"nom\": \"Marc Perrin\", \"telephone\": \"33353019154\", \"demande\": \"Chasse d'eau qui coule\"}"
+  },
+  {
+   "id": 7,
+   "brut": "{\"nom\": \"Paul Vasseur\", \"telephone\": \"33353013441\", \"demande\": \"Eau au plafond\"}"
+  },
+  {
+   "id": 8,
+   "brut": "{\"nom\": \"Zoé Lambert\", \"telephone\": \"0199008464\", \"demande\": \"Eau au plafond\"}"
+  },
+  {
+   "id": 9,
+   "brut": "{\"nom\": \"Sophie Girard\", \"telephone\": \"0199004414\", \"demande\": \"Radiateur froid\"}"
+  },
+  {
+   "id": 10,
+   "brut": "{\"nom\": \"Paul Vasseur\", \"telephone\": \"0465714320\", \"demande\": \"Chasse d'eau qui coule sans arrêt\"}"
+  },
+  {
+   "id": 11,
+   "brut": "{\"nom\": \"Julie Morel\", \"telephone\": \"0199002528\", \"demande\": \"Chauffe-eau ne chauffe plus\"}"
+  },
+  {
+   "id": 12,
+   "brut": "{\"nom\": \"Léa Martin\", \"telephone\": \"0465711758\", \"demande\": \"Radiateur froid\"}"
+  },
+  {
+   "id": 13,
+   "brut": "{\"nom\": \"Sophie Girard\", \"telephone\": \"0465714984\", \"demande\": \"Chasse d'eau qui coule\"}"
+  },
+  {
+   "id": 14,
+   "brut": "{\"nom\": \"Paul Vasseur\", \"telephone\": \"0261917851\", \"demande\": \"Robinet de cuisine qui goutte\"}"
+  },
+  {
+   "id": 15,
+   "brut": "{\"nom\": \"Louis Caron\", \"telephone\": \"0199003770\", \"demande\": \"Eau au plafond\"}"
+  },
+  {
+   "id": 16,
+   "brut": "{\"nom\": \"Léa Martin\", \"telephone\": \"0465715952\", \"demande\": \"Radiateur froid\"}"
+  },
+  {
+   "id": 17,
+   "brut": "{\"nom\": \"Julie Morel\", \"telephone\": \"0261914503\", \"demande\": \"Chauffe-eau qui ne chauffe plus\"}"
+  },
+  {
+   "id": 18,
+   "brut": "{\"nom\": \"Inès Roussel\", \"telephone\": \"0536490084\", \"demande\": \"bouchage évier\"}"
+  },
+  {
+   "id": 19,
+   "brut": "{\"nom\": \"Nadia Ferrand\", \"telephone\": \"0639980164\", \"demande\": \"Eau au plafond\"}"
+  },
+  {
+   "id": 20,
+   "brut": "{\"nom\": \"Léa Martin\", \"telephone\": \"0353011218\", \"demande\": \"Robinet de cuisine qui goutte\"}"
+  },
+  {
+   "id": 21,
+   "brut": "{\"nom\": \"Omar Haddad\", \"telephone\": \"0261482702\", \"demande\": \"Fuite sous l'évier dans le septième\"}"
+  },
+  {
+   "id": 22,
+   "brut": "{\"nom\": \"Léa Martin\", \"telephone\": \"0639484929\", \"demande\": \"Évier bouché\"}"
+  },
+  {
+   "id": 23,
+   "brut": "{\"nom\": \"Omar Haddad\", \"telephone\": \"035301877\", \"demande\": \"Robinet de cuisine qui goutte à la Guillotière\"}"
+  },
+  {
+   "id": 24,
+   "brut": "{\"nom\": \"Paul Vasseur\", \"telephone\": \"02614954\", \"demande\": \"Évier bouché\"}"
+  },
+  {
+   "id": 25,
+   "brut": "{\"nom\": \"Omar Haddad\", \"telephone\": \"0199004245\", \"demande\": \"Chasse d'eau qui coule sans arrêt\"}"
+  },
+  {
+   "id": 26,
+   "brut": "{\"nom\": \"Marc Perrin\", \"telephone\": \"035301279\", \"demande\": \"Chasse d'eau qui coule\"}"
+  },
+  {
+   "id": 27,
+   "brut": "{\"nom\": \"Sophie Girard\", \"telephone\": \"026149583\", \"demande\": \"Eau au plafond\"}"
+  },
+  {
+   "id": 28,
+   "brut": "{\"nom\": \"Nadia Ferrand\", \"telephone\": \"0465610231\", \"demande\": \"Radiateur froid\"}"
+  },
+  {
+   "id": 29,
+   "brut": "{\"nom\": \"Paul Vasseur\", \"telephone\": \"046561674\", \"demande\": \"eau au plafond\"}"
+  },
+  {
+   "id": 30,
+   "brut": "{\"nom\": \"Hugo Chevalier\", \"telephone\": \"04656256\", \"demande\": \"Devis pour une douche\"}"
+  },
+  {
+   "id": 31,
+   "brut": "{\"nom\": \"Zoé Lambert\", \"telephone\": \"03530025\", \"demande\": \"Chauffe-eau ne chauffe plus\"}"
+  },
+  {
+   "id": 32,
+   "brut": "{\"nom\": \"Marc Perrin\", \"telephone\": \"0353015869\", \"demande\": \"Fuite sous l'évier à Gerland\"}"
+  },
+  {
+   "id": 33,
+   "brut": "{\"nom\": \"Sophie Girard\", \"telephone\": \"0465611088\", \"demande\": \"Chasse d'eau qui coule\"}"
+  },
+  {
+   "id": 34,
+   "brut": "{\"nom\": \"Julie Morel\", \"telephone\": \"0149905490\", \"demande\": \"Robinet de cuisine qui goutte\"}"
+  },
+  {
+   "id": 35,
+   "brut": "{\"nom\": \"Inès Roussel\", \"telephone\": \"05364951\", \"demande\": \"Robinet de cuisine qui goutte\"}"
+  },
+  {
+   "id": 36,
+   "brut": "{\"nom\": \"Nadia Ferrand\", \"telephone\": \"035300908\", \"demande\": \"Chasse d'eau qui coule sans arrêt\"}"
+  },
+  {
+   "id": 37,
+   "brut": "{\"nom\": \"Inès Roussel\", \"telephone\": \"035300779\", \"demande\": \"Chauffe-eau qui ne chauffe plus\"}"
+  },
+  {
+   "id": 38,
+   "brut": "{\"nom\": \"Inès Roussel\", \"telephone\": \"01499001241\", \"demande\": \"Eau au plafond\"}"
+  },
+  {
+   "id": 39,
+   "brut": "{\"nom\": \"Inès Roussel\", \"telephone\": \"0639481251\", \"demande\": \"fuite sous l'évier\"}"
+  },
+  {
+   "id": 40,
+   "brut": "{\"nom\": \"Nadia Ferrand\", \"telephone\": \"0149003943\", \"demande\": \"fuite sous l'évier\"}"
+  },
+  {
+   "id": 41,
+   "brut": "{\"nom\": \"Louis Caron\", \"telephone\": \"02614950\", \"demande\": \"Devis pour une douche\"}"
+  },
+  {
+   "id": 42,
+   "brut": "{\"nom\": \"Marc Perrin\", \"telephone\": \"0261890849\", \"demande\": \"Fuite sous l'évier\"}"
+  },
+  {
+   "id": 43,
+   "brut": "{\"nom\": \"Sophie Girard\", \"telephone\": \"0536498608\", \"demande\": \"Radiateur froid à Gerland\"}"
+  },
+  {
+   "id": 44,
+   "brut": "{\"nom\": \"Omar Haddad\", \"telephone\": \"0536495313\", \"demande\": \"Robinet de cuisine qui goutte\"}"
+  },
+  {
+   "id": 45,
+   "brut": "{\"nom\": \"Julie Morel\", \"telephone\": \"026148299\", \"demande\": \"Devis pour une douche\"}"
+  },
+  {
+   "id": 46,
+   "brut": "{\"nom\": \"Sophie Girard\", \"telephone\": \"035305142\", \"demande\": \"Fuite sous l'évier\"}"
+  },
+  {
+   "id": 47,
+   "brut": "{\"nom\": \"Sophie Girard\", \"telephone\": \"0261495148\", \"demande\": \"Fuite sous l'évier\"}"
+  },
+  {
+   "id": 48,
+   "brut": "{\"nom\": \"Omar Haddad\", \"telephone\": \"01499006453\", \"demande\": \"bouchage évier\"}"
+  },
+  {
+   "id": 49,
+   "brut": "{\"nom\": \"Hugo Chevalier\", \"telephone\": \"0149006478\", \"demande\": \"Chasse d'eau qui coule\"}"
+  },
+  {
+   "id": 50,
+   "brut": "{\"nom\": \"Louis Caron\", \"telephone\": \"014900467\", \"demande\": \"évier bouché\"}"
+  },
+  {
+   "id": 51,
+   "brut": "{\"nom\": \"Karim Benali\", \"telephone\": \"026191449\", \"demande\": \"fuite sous l'évier\"}"
+  },
+  {
+   "id": 52,
+   "brut": "{\"nom\": \"Omar Haddad\", \"telephone\": \"0261917682\", \"demande\": \"Devis pour une douche\"}"
+  },
+  {
+   "id": 53,
+   "brut": "{\"nom\": \"Zoé Lambert\", \"telephone\": \"0639980992\", \"demande\": \"Devis pour une douche\"}"
+  },
+  {
+   "id": 54,
+   "brut": "{\"nom\": \"Zoé Lambert\", \"telephone\": \"0353014229\", \"demande\": \"Fuite sous l'évier\"}"
+  },
+  {
+   "id": 55,
+   "brut": "{\"nom\": \"Inès Roussel\", \"telephone\": \"0199001276\", \"demande\": \"Eau au plafond\"}"
+  },
+  {
+   "id": 56,
+   "brut": "{\"nom\": \"Louis Caron\", \"telephone\": \"035301959\", \"demande\": \"Chasse d'eau qui coule sans arrêt dans le septième\"}"
+  },
+  {
+   "id": 57,
+   "brut": "{\"nom\": \"Hugo Chevalier\", \"telephone\": \"0639984136\", \"demande\": \"Évier bouché\"}"
+  },
+  {
+   "id": 58,
+   "brut": "{\"nom\": \"Hugo Chevalier\", \"telephone\": \"019900129\", \"demande\": \"Chasse d'eau qui coule\"}"
+  },
+  {
+   "id": 59,
+   "brut": "{\"nom\": \"Zoé Lambert\", \"telephone\": \"0536493905\", \"demande\": \"Évier bouché\"}"
+  },
+  {
+   "id": 60,
+   "brut": "{\"nom\": \"Inès Roussel\", \"telephone\": \"0199000486\", \"demande\": \"Chauffe-eau ne chauffe plus\"}"
+  },
+  {
+   "id": 61,
+   "brut": "{\"nom\": \"Louis Caron\", \"telephone\": \"0639482410\", \"demande\": \"Robinet de cuisine qui goutte\"}"
+  },
+  {
+   "id": 62,
+   "brut": "{\"nom\": \"Louis Caron\", \"telephone\": \"053649223\", \"demande\": \"évier bouché\"}"
+  },
+  {
+   "id": 63,
+   "brut": "{\"nom\": \"Marc Perrin\", \"telephone\": \"01490035\", \"demande\": \"Fuite sous l'évier\"}"
+  },
+  {
+   "id": 64,
+   "brut": "{\"nom\": \"Inès Roussel\", \"telephone\": \"063998705\", \"demande\": \"Évier bouché\"}"
+  },
+  {
+   "id": 65,
+   "brut": "{\"nom\": \"Paul Vasseur\", \"telephone\": \"0465614962\", \"demande\": \"Chauffe-eau ne chauffe plus dans le troisième\"}"
+  },
+  {
+   "id": 66,
+   "brut": "{\"nom\": \"Hugo Chevalier\", \"telephone\": \"0536495325\", \"demande\": \"Robinet de cuisine qui goutte\"}"
+  },
+  {
+   "id": 67,
+   "brut": "{\"nom\": \"Omar Haddad\", \"telephone\": \"019002562\", \"demande\": \"Chasse d'eau qui coule sans arrêt\"}"
+  },
+  {
+   "id": 68,
+   "brut": "{\"nom\": \"Léa Martin\", \"telephone\": \"053649763\", \"demande\": \"Robinet de cuisine qui goutte\"}"
+  },
+  {
+   "id": 69,
+   "brut": "{\"nom\": \"Karim Benali\", \"telephone\": \"0536495477\", \"demande\": \"Évier bouché\"}"
+  },
+  {
+   "id": 70,
+   "brut": "{\"nom\": \"Marc Perrin\", \"telephone\": \"0639488497\", \"demande\": \"Robinet de cuisine qui goutte\"}"
+  },
+  {
+   "id": 71,
+   "brut": "{\"nom\": \"Inès Roussel\", \"telephone\": \"0536492935\", \"demande\": \"Robinet de cuisine qui goutte\"}"
+  },
+  {
+   "id": 72,
+   "brut": "{\"nom\": \"Inès Roussel\", \"telephone\": \"0353015649\", \"demande\": \"Devis pour une douche\"}"
+  },
+  {
+   "id": 73,
+   "brut": "{\"nom\": \"Marc Perrin\", \"telephone\": \"035308527\", \"demande\": \"fuite sous l'évier\"}"
+  },
+  {
+   "id": 74,
+   "brut": "{\"nom\": \"Marc Perrin\", \"telephone\": \"035305365\", \"demande\": \"eau au plafond\"}"
+  },
+  {
+   "id": 75,
+   "brut": "{\"nom\": \"Zoé Lambert\", \"telephone\": \"026149203517\", \"demande\": \"Radiateur froid à Gerland\"}"
+  },
+  {
+   "id": 76,
+   "brut": "{\"nom\": \"Hugo Chevalier\", \"telephone\": \"0199009856\", \"demande\": \"Évier bouché\"}"
+  },
+  {
+   "id": 77,
+   "brut": "{\"nom\": \"Hugo Chevalier\", \"telephone\": \"026149870\", \"demande\": \"Robinet de cuisine goutte\"}"
+  },
+  {
+   "id": 78,
+   "brut": "{\"nom\": \"Hugo Chevalier\", \"telephone\": \"0536498283\", \"demande\": \"Devis pour une douche\"}"
+  },
+  {
+   "id": 79,
+   "brut": "{\"nom\": \"Hugo Chevalier\", \"telephone\": \"0149000768\", \"demande\": \"Robinet de cuisine qui goutte\"}"
+  },
+  {
+   "id": 80,
+   "brut": "{\"nom\": \"Paul Vasseur\", \"telephone\": \"0199005038\", \"demande\": \"Évier bouché\"}"
+  },
+  {
+   "id": 81,
+   "brut": "{\"nom\": \"Hugo Chevalier\", \"telephone\": null, \"demande\": \"Devis pour une douche\"}"
+  },
+  {
+   "id": 82,
+   "brut": "{\"nom\": \"Sophie Girard\", \"telephone\": null, \"demande\": \"radiateur froid septième\"}"
+  },
+  {
+   "id": 83,
+   "brut": "{\"nom\": \"Paul Vasseur\", \"telephone\": null, \"demande\": \"Fuite sous l'évier\"}"
+  },
+  {
+   "id": 84,
+   "brut": "{\"nom\": \"Sophie Girard\", \"telephone\": null, \"demande\": \"Recherche fuite eau plafond\"}"
+  },
+  {
+   "id": 85,
+   "brut": "{\"nom\": \"Karim Benali\", \"telephone\": null, \"demande\": \"Bouchon d'évier\"}"
+  },
+  {
+   "id": 86,
+   "brut": "{\"nom\": \"Omar Haddad\", \"telephone\": null, \"demande\": \"Chauffe-eau ne chauffe plus\"}"
+  },
+  {
+   "id": 87,
+   "brut": "{\"nom\": \"Karim Benali\", \"telephone\": null, \"demande\": \"Problème d'eau au plafond\"}"
+  },
+  {
+   "id": 88,
+   "brut": "{\"nom\": \"Marc Perrin\", \"telephone\": null, \"demande\": \"Chasse d'eau qui coule sans arrêt\"}"
+  },
+  {
+   "id": 89,
+   "brut": "{\"nom\": \"Sophie Girard\", \"telephone\": null, \"demande\": \"Problème radiateur froid\"}"
+  },
+  {
+   "id": 90,
+   "brut": "{\"nom\": \"Omar Haddad\", \"telephone\": null, \"demande\": \"Eau au plafond\"}"
+  },
+  {
+   "id": 91,
+   "brut": "{\"nom\": \"Marc Perrin\", \"telephone\": null, \"demande\": \"Radiateur froid\"}"
+  },
+  {
+   "id": 92,
+   "brut": "{\"nom\": \"Karim Benali\", \"telephone\": null, \"demande\": \"Réparation fuite d'eau au plafond\"}"
+  },
+  {
+   "id": 93,
+   "brut": "{\"nom\": \"Sophie Girard\", \"telephone\": null, \"demande\": \"réparation fuite eau plafond\"}"
+  },
+  {
+   "id": 94,
+   "brut": "{\"nom\": \"Inès Roussel\", \"telephone\": null, \"demande\": \"chasse d'eau qui coule\"}"
+  },
+  {
+   "id": 95,
+   "brut": "{\"nom\": \"Omar Haddad\", \"telephone\": null, \"demande\": \"Radiateur froid\"}"
+  },
+  {
+   "id": 96,
+   "brut": "{\"nom\": \"Léa Martin\", \"telephone\": null, \"demande\": \"un devis pour une douche\"}"
+  },
+  {
+   "id": 97,
+   "brut": "{\"nom\": \"Julie Morel\", \"telephone\": null, \"demande\": \"devis pour une douche\"}"
+  },
+  {
+   "id": 98,
+   "brut": "{\"nom\": \"Marc Perrin\", \"telephone\": null, \"demande\": \"Chasse d'eau qui coule sans arrêt\"}"
+  },
+  {
+   "id": 99,
+   "brut": "{\"nom\": \"Hugo Chevalier\", \"telephone\": \"35301\", \"demande\": \"Devis pour une douche à Gerland\"}"
+  },
+  {
+   "id": 100,
+   "brut": "{\"nom\": \"Inès Roussel\", \"telephone\": null, \"demande\": \"chauffe-eau ne chauffe plus\"}"
+  },
+  {
+   "id": 101,
+   "brut": "{\"nom\": \"Louis Caron\", \"telephone\": null, \"demande\": \"Radiateur froid\"}"
+  },
+  {
+   "id": 102,
+   "brut": "{\"nom\": \"Zoé Lambert\", \"telephone\": \"04656178\", \"demande\": \"Radiateur froid\"}"
+  },
+  {
+   "id": 103,
+   "brut": "{\"nom\": \"Nadia Ferrand\", \"telephone\": null, \"demande\": \"Dépannage fuite eau au plafond\"}"
+  },
+  {
+   "id": 104,
+   "brut": "{\"nom\": \"Nadia Ferrand\", \"telephone\": null, \"demande\": \"Bouchon d'évier\"}"
+  },
+  {
+   "id": 105,
+   "brut": "{\"nom\": \"Louis Caron\", \"telephone\": null, \"demande\": \"Évier bouché\"}"
+  },
+  {
+   "id": 106,
+   "brut": "{\"nom\": \"Nadia Ferrand\", \"telephone\": null, \"demande\": \"Réparation robinet cuisine\"}"
+  },
+  {
+   "id": 107,
+   "brut": "{\"nom\": \"Zoé Lambert\", \"telephone\": null, \"demande\": \"Évier bouché\"}"
+  },
+  {
+   "id": 108,
+   "brut": "{\"nom\": \"Inès Roussel\", \"telephone\": null, \"demande\": \"fuite sous l'évier\"}"
+  },
+  {
+   "id": 109,
+   "brut": "{\"nom\": \"Hugo Chevalier\", \"telephone\": null, \"demande\": \"Chauffe-eau ne chauffe plus\"}"
+  },
+  {
+   "id": 110,
+   "brut": "{\"nom\": \"Inès Roussel\", \"telephone\": null, \"demande\": \"La chasse d'eau coule sans arrêt\"}"
+  },
+  {
+   "id": 111,
+   "brut": "{\"nom\": \"Louis Caron\", \"telephone\": null, \"demande\": \"Devis pour une douche\"}"
+  },
+  {
+   "id": 112,
+   "brut": "{\"nom\": \"Nadia Ferrand\", \"telephone\": null, \"demande\": \"Réparation chauffe-eau\"}"
+  },
+  {
+   "id": 113,
+   "brut": "{\"nom\": \"Zoé Lambert\", \"telephone\": null, \"demande\": \"Évier bouché\"}"
+  },
+  {
+   "id": 114,
+   "brut": "{\"nom\": \"Paul Vasseur\", \"telephone\": null, \"demande\": \"Évier bouché\"}"
+  },
+  {
+   "id": 115,
+   "brut": "{\"nom\": \"Hugo Chevalier\", \"telephone\": null, \"demande\": \"Devis pour une douche\"}"
+  },
+  {
+   "id": 116,
+   "brut": "{\"nom\": \"Léa Martin\", \"telephone\": null, \"demande\": \"Réparation chauffe-eau\"}"
+  },
+  {
+   "id": 117,
+   "brut": "{\"nom\": \"Marc Perrin\", \"telephone\": null, \"demande\": \"Chauffe-eau ne chauffe plus\"}"
+  },
+  {
+   "id": 118,
+   "brut": "{\"nom\": \"Inès Roussel\", \"telephone\": null, \"demande\": \"chauffe-eau ne chauffe plus\"}"
+  },
+  {
+   "id": 119,
+   "brut": "{\"nom\": \"Inès Roussel\", \"telephone\": null, \"demande\": \"Evier bouché\"}"
+  },
+  {
+   "id": 120,
+   "brut": "{\"nom\": \"Léa Martin\", \"telephone\": null, \"demande\": \"un devis pour une douche\"}"
+  }
+ ]
+}

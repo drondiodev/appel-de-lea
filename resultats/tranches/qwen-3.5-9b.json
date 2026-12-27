@@ -1,0 +1,329 @@
+{
+ "modele": "Qwen 3.5 9B",
+ "fichier": "Qwen3.5-9B-Q4_K_M.gguf",
+ "date": "2026-12-27",
+ "temperature": 0,
+ "secondes": 208.1,
+ "reponses": [
+  {
+   "id": 1,
+   "brut": "{\n  \"nom\": \"Léa Martin\",\n  \"telephone\": \"0536493231\",\n  \"demande\": \"Fuite sous l'évier\"\n}"
+  },
+  {
+   "id": 2,
+   "brut": "{\n  \"nom\": \"Léa Martin\",\n  \"telephone\": \"0353018598\",\n  \"demande\": \"Fuite sous l'évier\"\n}"
+  },
+  {
+   "id": 3,
+   "brut": "{\n  \"nom\": \"Léa Martin\",\n  \"telephone\": \"0536493550\",\n  \"demande\": \"Fuite sous l'évier\"\n}"
+  },
+  {
+   "id": 4,
+   "brut": "{\n  \"nom\": \"Léa Martin\",\n  \"telephone\": \"0353019987\",\n  \"demande\": \"Fuite sous l'évier\"\n}"
+  },
+  {
+   "id": 5,
+   "brut": "{\n  \"nom\": \"Léa Martin\",\n  \"telephone\": \"0536494669\",\n  \"demande\": \"Fuite sous l'évier\"\n}"
+  },
+  {
+   "id": 6,
+   "brut": "{\n  \"nom\": \"Léa Martin\",\n  \"telephone\": \"0353018989\",\n  \"demande\": \"Fuite sous l'évier\"\n}"
+  },
+  {
+   "id": 7,
+   "brut": "{\n  \"nom\": \"Léa Martin\",\n  \"telephone\": \"0353014350\",\n  \"demande\": \"Fuite sous l'évier\"\n}"
+  },
+  {
+   "id": 8,
+   "brut": "{\n  \"nom\": \"Léa Martin\",\n  \"telephone\": \"0353018589\",\n  \"demande\": \"Fuite sous l'évier\"\n}"
+  },
+  {
+   "id": 9,
+   "brut": "{\n  \"nom\": \"Léa Martin\",\n  \"telephone\": \"0536493541\",\n  \"demande\": \"Fuite sous l'évier\"\n}"
+  },
+  {
+   "id": 10,
+   "brut": "{\n  \"nom\": \"Léa Martin\",\n  \"telephone\": \"0536498683\",\n  \"demande\": \"Fuite sous l'évier\"\n}"
+  },
+  {
+   "id": 11,
+   "brut": "{\n  \"nom\": \"Léa Martin\",\n  \"telephone\": \"0536492117\",\n  \"demande\": \"Fuite sous l'évier\"\n}"
+  },
+  {
+   "id": 12,
+   "brut": "{\n  \"nom\": \"Léa Martin\",\n  \"telephone\": \"0353018580\",\n  \"demande\": \"Fuite sous l'évier\"\n}"
+  },
+  {
+   "id": 13,
+   "brut": "{\n  \"nom\": \"Léa Martin\",\n  \"telephone\": \"0353016047\",\n  \"demande\": \"Fuite sous l'évier\"\n}"
+  },
+  {
+   "id": 14,
+   "brut": "{\n  \"nom\": \"Léa Martin\",\n  \"telephone\": \"0353017774\",\n  \"demande\": \"Fuite sous l'évier\"\n}"
+  },
+  {
+   "id": 15,
+   "brut": "{\n  \"nom\": \"Léa Martin\",\n  \"telephone\": \"0353014867\",\n  \"demande\": \"Fuite sous l'évier\"\n}"
+  },
+  {
+   "id": 16,
+   "brut": "{\n  \"nom\": \"Léa Martin\",\n  \"telephone\": \"0536497957\",\n  \"demande\": \"Fuite sous l'évier\"\n}"
+  },
+  {
+   "id": 17,
+   "brut": "{\n  \"nom\": \"Léa Martin\",\n  \"telephone\": \"0536493036\",\n  \"demande\": \"Fuite sous l'évier\"\n}"
+  },
+  {
+   "id": 18,
+   "brut": "{\n  \"nom\": \"Léa Martin\",\n  \"telephone\": \"0536498686\",\n  \"demande\": \"Fuite sous l'évier\"\n}"
+  },
+  {
+   "id": 19,
+   "brut": "{\n  \"nom\": \"Léa Martin\",\n  \"telephone\": \"0353016165\",\n  \"demande\": \"Fuite sous l'évier\"\n}"
+  },
+  {
+   "id": 20,
+   "brut": "{\n  \"nom\": \"Léa Martin\",\n  \"telephone\": \"0536499061\",\n  \"demande\": \"Fuite sous l'évier\"\n}"
+  },
+  {
+   "id": 21,
+   "brut": "{\n  \"nom\": \"Léa Martin\",\n  \"telephone\": \"0536492241\",\n  \"demande\": \"Fuite sous l'évier\"\n}"
+  },
+  {
+   "id": 22,
+   "brut": "{\n  \"nom\": \"Léa Martin\",\n  \"telephone\": \"0353019786\",\n  \"demande\": \"Fuite sous l'évier\"\n}"
+  },
+  {
+   "id": 23,
+   "brut": "{\n  \"nom\": \"Léa Martin\",\n  \"telephone\": \"0353013130\",\n  \"demande\": \"Fuite sous l'évier\"\n}"
+  },
+  {
+   "id": 24,
+   "brut": "{\n  \"nom\": \"Léa Martin\",\n  \"telephone\": \"0353016114\",\n  \"demande\": \"Fuite sous l'évier\"\n}"
+  },
+  {
+   "id": 25,
+   "brut": "{\n  \"nom\": \"Léa Martin\",\n  \"telephone\": \"0536491728\",\n  \"demande\": \"Fuite sous l'évier\"\n}"
+  },
+  {
+   "id": 26,
+   "brut": "{\n  \"nom\": \"Léa Martin\",\n  \"telephone\": \"0353017783\",\n  \"demande\": \"Fuite sous l'évier\"\n}"
+  },
+  {
+   "id": 27,
+   "brut": "{\n  \"nom\": \"Léa Martin\",\n  \"telephone\": \"0536494060\",\n  \"demande\": \"Fuite sous l'évier\"\n}"
+  },
+  {
+   "id": 28,
+   "brut": "{\n  \"nom\": \"Léa Martin\",\n  \"telephone\": \"0536498912\",\n  \"demande\": \"Fuite sous l'évier\"\n}"
+  },
+  {
+   "id": 29,
+   "brut": "{\n  \"nom\": \"Léa Martin\",\n  \"telephone\": \"0353015422\",\n  \"demande\": \"Fuite sous l'évier\"\n}"
+  },
+  {
+   "id": 30,
+   "brut": "{\n  \"nom\": \"Léa Martin\",\n  \"telephone\": \"0353017911\",\n  \"demande\": \"Fuite sous l'évier\"\n}"
+  },
+  {
+   "id": 31,
+   "brut": "{\n  \"nom\": \"Léa Martin\",\n  \"telephone\": \"0536492428\",\n  \"demande\": \"Fuite sous l'évier\"\n}"
+  },
+  {
+   "id": 32,
+   "brut": "{\n  \"nom\": \"Léa Martin\",\n  \"telephone\": \"0536496688\",\n  \"demande\": \"Fuite sous l'évier\"\n}"
+  },
+  {
+   "id": 33,
+   "brut": "{\n  \"nom\": \"Léa Martin\",\n  \"telephone\": \"0353013445\",\n  \"demande\": \"Fuite sous l'évier\"\n}"
+  },
+  {
+   "id": 34,
+   "brut": "{\n  \"nom\": \"Léa Martin\",\n  \"telephone\": \"0536497288\",\n  \"demande\": \"Fuite sous l'évier\"\n}"
+  },
+  {
+   "id": 35,
+   "brut": "{\n  \"nom\": \"Léa Martin\",\n  \"telephone\": \"0353016763\",\n  \"demande\": \"Fuite sous l'évier\"\n}"
+  },
+  {
+   "id": 36,
+   "brut": "{\n  \"nom\": \"Léa Martin\",\n  \"telephone\": \"0536498811\",\n  \"demande\": \"Fuite sous l'évier\"\n}"
+  },
+  {
+   "id": 37,
+   "brut": "{\n  \"nom\": \"Léa Martin\",\n  \"telephone\": \"0536495935\",\n  \"demande\": \"Fuite sous l'évier\"\n}"
+  },
+  {
+   "id": 38,
+   "brut": "{\n  \"nom\": \"Léa Martin\",\n  \"telephone\": \"0353017090\",\n  \"demande\": \"Fuite sous l'évier\"\n}"
+  },
+  {
+   "id": 39,
+   "brut": "{\n  \"nom\": \"Léa Martin\",\n  \"telephone\": \"035301131\",\n  \"demande\": \"Fuite sous l'évier\"\n}"
+  },
+  {
+   "id": 40,
+   "brut": "{\n  \"nom\": \"Léa Martin\",\n  \"telephone\": \"0536498983\",\n  \"demande\": \"Fuite sous l'évier\"\n}"
+  },
+  {
+   "id": 41,
+   "brut": "{\n  \"nom\": \"Léa Martin\",\n  \"telephone\": \"0353013357\",\n  \"demande\": \"Fuite sous l'évier\"\n}"
+  },
+  {
+   "id": 42,
+   "brut": "{\n  \"nom\": \"Léa Martin\",\n  \"telephone\": \"0353017592\",\n  \"demande\": \"Fuite sous l'évier\"\n}"
+  },
+  {
+   "id": 43,
+   "brut": "{\n  \"nom\": \"Léa Martin\",\n  \"telephone\": \"0536495719\",\n  \"demande\": \"Fuite sous l'évier\"\n}"
+  },
+  {
+   "id": 44,
+   "brut": "{\n  \"nom\": \"Léa Martin\",\n  \"telephone\": \"0353018661\",\n  \"demande\": \"Fuite sous l'évier\"\n}"
+  },
+  {
+   "id": 45,
+   "brut": "{\n  \"nom\": \"Léa Martin\",\n  \"telephone\": \"0536496447\",\n  \"demande\": \"Fuite sous l'évier\"\n}"
+  },
+  {
+   "id": 46,
+   "brut": "{\n  \"nom\": \"Léa Martin\",\n  \"telephone\": \"0536497579\",\n  \"demande\": \"Fuite sous l'évier\"\n}"
+  },
+  {
+   "id": 47,
+   "brut": "{\n  \"nom\": \"Léa Martin\",\n  \"telephone\": \"0353016911\",\n  \"demande\": \"Fuite sous l'évier\"\n}"
+  },
+  {
+   "id": 48,
+   "brut": "{\n  \"nom\": \"Léa Martin\",\n  \"telephone\": \"0353016779\",\n  \"demande\": \"Fuite sous l'évier\"\n}"
+  },
+  {
+   "id": 49,
+   "brut": "{\n  \"nom\": \"Léa Martin\",\n  \"telephone\": \"0536491457\",\n  \"demande\": \"Fuite sous l'évier\"\n}"
+  },
+  {
+   "id": 50,
+   "brut": "{\n  \"nom\": \"Léa Martin\",\n  \"telephone\": \"053649977\",\n  \"demande\": \"Fuite sous l'évier\"\n}"
+  },
+  {
+   "id": 51,
+   "brut": "{\n  \"nom\": \"Léa Martin\",\n  \"telephone\": \"0536493460\",\n  \"demande\": \"Fuite sous l'évier\"\n}"
+  },
+  {
+   "id": 52,
+   "brut": "{\n  \"nom\": \"Léa Martin\",\n  \"telephone\": \"03530161149\",\n  \"demande\": \"Fuite sous l'évier\"\n}"
+  },
+  {
+   "id": 53,
+   "brut": "{\n  \"nom\": \"Léa Martin\",\n  \"telephone\": \"0536495862\",\n  \"demande\": \"Fuite sous l'évier\"\n}"
+  },
+  {
+   "id": 54,
+   "brut": "{\n  \"nom\": \"Léa Martin\",\n  \"telephone\": \"0536498581\",\n  \"demande\": \"Fuite sous l'évier\"\n}"
+  },
+  {
+   "id": 55,
+   "brut": "{\n  \"nom\": \"Léa Martin\",\n  \"telephone\": \"0353013429\",\n  \"demande\": \"Fuite sous l'évier\"\n}"
+  },
+  {
+   "id": 56,
+   "brut": "{\n  \"nom\": \"Léa Martin\",\n  \"telephone\": \"0353018284\",\n  \"demande\": \"Fuite sous l'évier\"\n}"
+  },
+  {
+   "id": 57,
+   "brut": "{\n  \"nom\": \"Léa Martin\",\n  \"telephone\": \"0536493548\",\n  \"demande\": \"Fuite sous l'évier\"\n}"
+  },
+  {
+   "id": 58,
+   "brut": "{\n  \"nom\": \"Léa Martin\",\n  \"telephone\": \"0353018381\",\n  \"demande\": \"Fuite sous l'évier\"\n}"
+  },
+  {
+   "id": 59,
+   "brut": "{\n  \"nom\": \"Léa Martin\",\n  \"telephone\": \"0353014518\",\n  \"demande\": \"Fuite sous l'évier\"\n}"
+  },
+  {
+   "id": 60,
+   "brut": "{\n  \"nom\": \"Léa Martin\",\n  \"telephone\": \"0353018799\",\n  \"demande\": \"Fuite sous l'évier\"\n}"
+  },
+  {
+   "id": 61,
+   "brut": "{\n  \"nom\": \"Léa Martin\",\n  \"telephone\": \"0536496112\",\n  \"demande\": \"Fuite sous l'évier\"\n}"
+  },
+  {
+   "id": 62,
+   "brut": "{\n  \"nom\": \"Léa Martin\",\n  \"telephone\": \"0536498483\",\n  \"demande\": \"Fuite sous l'évier\"\n}"
+  },
+  {
+   "id": 63,
+   "brut": "{\n  \"nom\": \"Léa Martin\",\n  \"telephone\": \"0353016256\",\n  \"demande\": \"Fuite sous l'évier\"\n}"
+  },
+  {
+   "id": 64,
+   "brut": "{\n  \"nom\": \"Léa Martin\",\n  \"telephone\": \"0536498970\",\n  \"demande\": \"Fuite sous l'évier\"\n}"
+  },
+  {
+   "id": 65,
+   "brut": "{\n  \"nom\": \"Léa Martin\",\n  \"telephone\": \"0536493944\",\n  \"demande\": \"Fuite sous l'évier\"\n}"
+  },
+  {
+   "id": 66,
+   "brut": "{\n  \"nom\": \"Léa Martin\",\n  \"telephone\": \"0353016767\",\n  \"demande\": \"Fuite sous l'évier\"\n}"
+  },
+  {
+   "id": 67,
+   "brut": "{\n  \"nom\": \"Léa Martin\",\n  \"telephone\": \"0353014312\",\n  \"demande\": \"Fuite sous l'évier\"\n}"
+  },
+  {
+   "id": 68,
+   "brut": "{\n  \"nom\": \"Léa Martin\",\n  \"telephone\": \"0536497677\",\n  \"demande\": \"Fuite sous l'évier\"\n}"
+  },
+  {
+   "id": 69,
+   "brut": "{\n  \"nom\": \"Léa Martin\",\n  \"telephone\": \"0536493760\",\n  \"demande\": \"Fuite sous l'évier\"\n}"
+  },
+  {
+   "id": 70,
+   "brut": "{\n  \"nom\": \"Léa Martin\",\n  \"telephone\": \"0353014989\",\n  \"demande\": \"Fuite sous l'évier\"\n}"
+  },
+  {
+   "id": 71,
+   "brut": "{\n  \"nom\": \"Léa Martin\",\n  \"telephone\": \"0353015358\",\n  \"demande\": \"Fuite sous l'évier\"\n}"
+  },
+  {
+   "id": 72,
+   "brut": "{\n  \"nom\": \"Léa Martin\",\n  \"telephone\": \"0353018982\",\n  \"demande\": \"Fuite sous l'évier\"\n}"
+  },
+  {
+   "id": 73,
+   "brut": "{\n  \"nom\": \"Léa Martin\",\n  \"telephone\": \"0536491268\",\n  \"demande\": \"Fuite sous l'évier\"\n}"
+  },
+  {
+   "id": 74,
+   "brut": "{\n  \"nom\": \"Léa Martin\",\n  \"telephone\": \"03530161199\",\n  \"demande\": \"Fuite sous l'évier\"\n}"
+  },
+  {
+   "id": 75,
+   "brut": "{\n  \"nom\": \"Léa Martin\",\n  \"telephone\": \"035301420\",\n  \"demande\": \"Fuite sous l'évier\"\n}"
+  },
+  {
+   "id": 76,
+   "brut": "{\n  \"nom\": \"Léa Martin\",\n  \"telephone\": \"0353017086\",\n  \"demande\": \"Fuite sous l'évier\"\n}"
+  },
+  {
+   "id": 77,
+   "brut": "{\n  \"nom\": \"Léa Martin\",\n  \"telephone\": \"0536493864\",\n  \"demande\": \"Fuite sous l'évier\"\n}"
+  },
+  {
+   "id": 78,
+   "brut": "{\n  \"nom\": \"Léa Martin\",\n  \"telephone\": \"0536497561\",\n  \"demande\": \"Fuite sous l'évier\"\n}"
+  },
+  {
+   "id": 79,
+   "brut": "{\n  \"nom\": \"Léa Martin\",\n  \"telephone\": \"0536492263\",\n  \"demande\": \"Fuite sous l'évier\"\n}"
+  },
+  {
+   "id": 80,
+   "brut": "{\n  \"nom\": \"Léa Martin\",\n  \"telephone\": \"05364987\",\n  \"demande\": \"Fuite sous l'évier\"\n}"
+  }
+ ]
+}

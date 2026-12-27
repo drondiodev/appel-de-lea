@@ -1,0 +1,722 @@
+[
+ {
+  "id": 1,
+  "genre": "en chiffres",
+  "transcription": "Assistant : Bonjour, vous êtes bien chez Thierry, plombier. Que puis-je noter ?\nAppelant : Bonjour, Louis Caron. Mon chauffe-eau ne chauffe plus, à la Guillotière.\nAssistant : À quel numéro Thierry peut-il vous rappeler ?\nAppelant : 0199001132.",
+  "telephone": "0199001132"
+ },
+ {
+  "id": 2,
+  "genre": "en chiffres",
+  "transcription": "Assistant : Bonjour, vous êtes bien chez Thierry, plombier. Que puis-je noter ?\nAppelant : Bonjour, Inès Roussel. Le robinet de la cuisine goutte, à Monplaisir.\nAssistant : À quel numéro Thierry peut-il vous rappeler ?\nAppelant : C’est le 04.65.71.41.26.",
+  "telephone": "0465714126"
+ },
+ {
+  "id": 3,
+  "genre": "en chiffres",
+  "transcription": "Assistant : Bonjour, vous êtes bien chez Thierry, plombier. Que puis-je noter ?\nAppelant : Bonjour, Marc Perrin. Le robinet de la cuisine goutte, à Gerland.\nAssistant : À quel numéro Thierry peut-il vous rappeler ?\nAppelant : Au 05 36 49 88 43, merci.",
+  "telephone": "0536498843"
+ },
+ {
+  "id": 4,
+  "genre": "en chiffres",
+  "transcription": "Assistant : Bonjour, vous êtes bien chez Thierry, plombier. Que puis-je noter ?\nAppelant : Bonjour, Marc Perrin. La chasse d’eau coule sans arrêt, dans le troisième.\nAssistant : À quel numéro Thierry peut-il vous rappeler ?\nAppelant : Au 04-65-71-54-61, merci.",
+  "telephone": "0465715461"
+ },
+ {
+  "id": 5,
+  "genre": "en chiffres",
+  "transcription": "Assistant : Bonjour, vous êtes bien chez Thierry, plombier. Que puis-je noter ?\nAppelant : Bonjour, Omar Haddad. J’ai une fuite sous l’évier, à Gerland.\nAssistant : À quel numéro Thierry peut-il vous rappeler ?\nAppelant : Au 0536491586, merci.",
+  "telephone": "0536491586"
+ },
+ {
+  "id": 6,
+  "genre": "en chiffres",
+  "transcription": "Assistant : Bonjour, vous êtes bien chez Thierry, plombier. Que puis-je noter ?\nAppelant : Bonjour, Marc Perrin. La chasse d’eau coule sans arrêt, à la Guillotière.\nAssistant : À quel numéro Thierry peut-il vous rappeler ?\nAppelant : Au +33 3 53 01 91 54, merci.",
+  "telephone": "0353019154"
+ },
+ {
+  "id": 7,
+  "genre": "en chiffres",
+  "transcription": "Assistant : Bonjour, vous êtes bien chez Thierry, plombier. Que puis-je noter ?\nAppelant : Bonjour, Paul Vasseur. Il y a de l’eau au plafond, près de la Part-Dieu.\nAssistant : À quel numéro Thierry peut-il vous rappeler ?\nAppelant : +33 3 53 01 34 41.",
+  "telephone": "0353013441"
+ },
+ {
+  "id": 8,
+  "genre": "en chiffres",
+  "transcription": "Assistant : Bonjour, vous êtes bien chez Thierry, plombier. Que puis-je noter ?\nAppelant : Bonjour, Zoé Lambert. Il y a de l’eau au plafond, dans le septième.\nAssistant : À quel numéro Thierry peut-il vous rappeler ?\nAppelant : C’est le 01 99 00 84 64.",
+  "telephone": "0199008464"
+ },
+ {
+  "id": 9,
+  "genre": "en chiffres",
+  "transcription": "Assistant : Bonjour, vous êtes bien chez Thierry, plombier. Que puis-je noter ?\nAppelant : Bonjour, Sophie Girard. Mon radiateur est froid, à la Guillotière.\nAssistant : À quel numéro Thierry peut-il vous rappeler ?\nAppelant : Au 01-99-00-44-14, merci.",
+  "telephone": "0199004414"
+ },
+ {
+  "id": 10,
+  "genre": "en chiffres",
+  "transcription": "Assistant : Bonjour, vous êtes bien chez Thierry, plombier. Que puis-je noter ?\nAppelant : Bonjour, Paul Vasseur. La chasse d’eau coule sans arrêt, près de la Part-Dieu.\nAssistant : À quel numéro Thierry peut-il vous rappeler ?\nAppelant : 04-65-71-43-20.",
+  "telephone": "0465714320"
+ },
+ {
+  "id": 11,
+  "genre": "en chiffres",
+  "transcription": "Assistant : Bonjour, vous êtes bien chez Thierry, plombier. Que puis-je noter ?\nAppelant : Bonjour, Julie Morel. Mon chauffe-eau ne chauffe plus, dans le septième.\nAssistant : À quel numéro Thierry peut-il vous rappeler ?\nAppelant : Au 01.99.00.25.28, merci.",
+  "telephone": "0199002528"
+ },
+ {
+  "id": 12,
+  "genre": "en chiffres",
+  "transcription": "Assistant : Bonjour, vous êtes bien chez Thierry, plombier. Que puis-je noter ?\nAppelant : Bonjour, Léa Martin. Mon radiateur est froid, près de la Part-Dieu.\nAssistant : À quel numéro Thierry peut-il vous rappeler ?\nAppelant : C’est le 04.65.71.17.58.",
+  "telephone": "0465711758"
+ },
+ {
+  "id": 13,
+  "genre": "en chiffres",
+  "transcription": "Assistant : Bonjour, vous êtes bien chez Thierry, plombier. Que puis-je noter ?\nAppelant : Bonjour, Sophie Girard. La chasse d’eau coule sans arrêt, à Monplaisir.\nAssistant : À quel numéro Thierry peut-il vous rappeler ?\nAppelant : Au 0465714984, merci.",
+  "telephone": "0465714984"
+ },
+ {
+  "id": 14,
+  "genre": "en chiffres",
+  "transcription": "Assistant : Bonjour, vous êtes bien chez Thierry, plombier. Que puis-je noter ?\nAppelant : Bonjour, Paul Vasseur. Le robinet de la cuisine goutte, dans le septième.\nAssistant : À quel numéro Thierry peut-il vous rappeler ?\nAppelant : 02 61 91 78 51.",
+  "telephone": "0261917851"
+ },
+ {
+  "id": 15,
+  "genre": "en chiffres",
+  "transcription": "Assistant : Bonjour, vous êtes bien chez Thierry, plombier. Que puis-je noter ?\nAppelant : Bonjour, Louis Caron. Il y a de l’eau au plafond, à la Guillotière.\nAssistant : À quel numéro Thierry peut-il vous rappeler ?\nAppelant : C’est le 01 99 00 37 70.",
+  "telephone": "0199003770"
+ },
+ {
+  "id": 16,
+  "genre": "en chiffres",
+  "transcription": "Assistant : Bonjour, vous êtes bien chez Thierry, plombier. Que puis-je noter ?\nAppelant : Bonjour, Léa Martin. Mon radiateur est froid, à la Guillotière.\nAssistant : À quel numéro Thierry peut-il vous rappeler ?\nAppelant : 04 65 71 59 52.",
+  "telephone": "0465715952"
+ },
+ {
+  "id": 17,
+  "genre": "en chiffres",
+  "transcription": "Assistant : Bonjour, vous êtes bien chez Thierry, plombier. Que puis-je noter ?\nAppelant : Bonjour, Julie Morel. Mon chauffe-eau ne chauffe plus, près de la Part-Dieu.\nAssistant : À quel numéro Thierry peut-il vous rappeler ?\nAppelant : 02.61.91.45.03.",
+  "telephone": "0261914503"
+ },
+ {
+  "id": 18,
+  "genre": "en chiffres",
+  "transcription": "Assistant : Bonjour, vous êtes bien chez Thierry, plombier. Que puis-je noter ?\nAppelant : Bonjour, Inès Roussel. L’évier est bouché depuis hier, près de la Part-Dieu.\nAssistant : À quel numéro Thierry peut-il vous rappeler ?\nAppelant : 05.36.49.00.84.",
+  "telephone": "0536490084"
+ },
+ {
+  "id": 19,
+  "genre": "en chiffres",
+  "transcription": "Assistant : Bonjour, vous êtes bien chez Thierry, plombier. Que puis-je noter ?\nAppelant : Bonjour, Nadia Ferrand. Il y a de l’eau au plafond, à la Guillotière.\nAssistant : À quel numéro Thierry peut-il vous rappeler ?\nAppelant : C’est le 06.39.98.01.64.",
+  "telephone": "0639980164"
+ },
+ {
+  "id": 20,
+  "genre": "en chiffres",
+  "transcription": "Assistant : Bonjour, vous êtes bien chez Thierry, plombier. Que puis-je noter ?\nAppelant : Bonjour, Léa Martin. Le robinet de la cuisine goutte, près de la Part-Dieu.\nAssistant : À quel numéro Thierry peut-il vous rappeler ?\nAppelant : Au 0353011218, merci.",
+  "telephone": "0353011218"
+ },
+ {
+  "id": 21,
+  "genre": "dicté en mots",
+  "transcription": "Assistant : Bonjour, vous êtes bien chez Thierry, plombier. Que puis-je noter ?\nAppelant : Bonjour, Omar Haddad. J’ai une fuite sous l’évier, dans le septième.\nAssistant : À quel numéro Thierry peut-il vous rappeler ?\nAppelant : Alors, zéro deux, soixante et un, quatre-vingt-onze, vingt-sept, euh, zéro deux.",
+  "telephone": "0261912702"
+ },
+ {
+  "id": 22,
+  "genre": "dicté en mots",
+  "transcription": "Assistant : Bonjour, vous êtes bien chez Thierry, plombier. Que puis-je noter ?\nAppelant : Bonjour, Léa Martin. L’évier est bouché depuis hier, à la Guillotière.\nAssistant : À quel numéro Thierry peut-il vous rappeler ?\nAppelant : C’est le zéro six, trente-neuf, quatre-vingt-dix-huit, quarante-neuf, vingt-neuf.",
+  "telephone": "0639984929"
+ },
+ {
+  "id": 23,
+  "genre": "dicté en mots",
+  "transcription": "Assistant : Bonjour, vous êtes bien chez Thierry, plombier. Que puis-je noter ?\nAppelant : Bonjour, Omar Haddad. Le robinet de la cuisine goutte, à la Guillotière.\nAssistant : À quel numéro Thierry peut-il vous rappeler ?\nAppelant : C’est le zéro trois, cinquante-trois, zéro un, quatre-vingt-neuf, soixante-dix-sept.",
+  "telephone": "0353018977"
+ },
+ {
+  "id": 24,
+  "genre": "dicté en mots",
+  "transcription": "Assistant : Bonjour, vous êtes bien chez Thierry, plombier. Que puis-je noter ?\nAppelant : Bonjour, Paul Vasseur. L’évier est bouché depuis hier, à Monplaisir.\nAssistant : À quel numéro Thierry peut-il vous rappeler ?\nAppelant : Alors, zéro deux, soixante et un, quatre-vingt-onze, cinquante, quatre-vingt-quinze.",
+  "telephone": "0261915095"
+ },
+ {
+  "id": 25,
+  "genre": "dicté en mots",
+  "transcription": "Assistant : Bonjour, vous êtes bien chez Thierry, plombier. Que puis-je noter ?\nAppelant : Bonjour, Omar Haddad. La chasse d’eau coule sans arrêt, dans le troisième.\nAssistant : À quel numéro Thierry peut-il vous rappeler ?\nAppelant : C’est le zéro un, quatre-vingt-dix-neuf, zéro zéro, quatre-vingt-deux, quarante-cinq.",
+  "telephone": "0199008245"
+ },
+ {
+  "id": 26,
+  "genre": "dicté en mots",
+  "transcription": "Assistant : Bonjour, vous êtes bien chez Thierry, plombier. Que puis-je noter ?\nAppelant : Bonjour, Marc Perrin. La chasse d’eau coule sans arrêt, dans le septième.\nAssistant : À quel numéro Thierry peut-il vous rappeler ?\nAppelant : Oui, zéro trois, cinquante-trois, zéro un, vingt, soixante-neuf.",
+  "telephone": "0353012069"
+ },
+ {
+  "id": 27,
+  "genre": "dicté en mots",
+  "transcription": "Assistant : Bonjour, vous êtes bien chez Thierry, plombier. Que puis-je noter ?\nAppelant : Bonjour, Sophie Girard. Il y a de l’eau au plafond, à Gerland.\nAssistant : À quel numéro Thierry peut-il vous rappeler ?\nAppelant : Alors, zéro deux, soixante et un, quatre-vingt-onze, cinquante-sept, quatre-vingt-trois.",
+  "telephone": "0261915783"
+ },
+ {
+  "id": 28,
+  "genre": "dicté en mots",
+  "transcription": "Assistant : Bonjour, vous êtes bien chez Thierry, plombier. Que puis-je noter ?\nAppelant : Bonjour, Nadia Ferrand. Mon radiateur est froid, dans le troisième.\nAssistant : À quel numéro Thierry peut-il vous rappeler ?\nAppelant : Oui, zéro quatre, soixante-cinq, soixante et onze, zéro deux, trente et un.",
+  "telephone": "0465710231"
+ },
+ {
+  "id": 29,
+  "genre": "dicté en mots",
+  "transcription": "Assistant : Bonjour, vous êtes bien chez Thierry, plombier. Que puis-je noter ?\nAppelant : Bonjour, Paul Vasseur. Il y a de l’eau au plafond, à la Guillotière.\nAssistant : À quel numéro Thierry peut-il vous rappeler ?\nAppelant : Oui, zéro quatre, soixante-cinq, soixante et onze, soixante-quatre, soixante-dix.",
+  "telephone": "0465716470"
+ },
+ {
+  "id": 30,
+  "genre": "dicté en mots",
+  "transcription": "Assistant : Bonjour, vous êtes bien chez Thierry, plombier. Que puis-je noter ?\nAppelant : Bonjour, Hugo Chevalier. Je voudrais un devis pour une douche, à Monplaisir.\nAssistant : À quel numéro Thierry peut-il vous rappeler ?\nAppelant : Alors, zéro quatre, soixante-cinq, soixante et onze, vingt, cinquante-six.",
+  "telephone": "0465712056"
+ },
+ {
+  "id": 31,
+  "genre": "dicté en mots",
+  "transcription": "Assistant : Bonjour, vous êtes bien chez Thierry, plombier. Que puis-je noter ?\nAppelant : Bonjour, Zoé Lambert. Mon chauffe-eau ne chauffe plus, dans le septième.\nAssistant : À quel numéro Thierry peut-il vous rappeler ?\nAppelant : Alors, zéro trois, cinquante-trois, euh, zéro un, zéro zéro, vingt-cinq.",
+  "telephone": "0353010025"
+ },
+ {
+  "id": 32,
+  "genre": "dicté en mots",
+  "transcription": "Assistant : Bonjour, vous êtes bien chez Thierry, plombier. Que puis-je noter ?\nAppelant : Bonjour, Marc Perrin. J’ai une fuite sous l’évier, à Gerland.\nAssistant : À quel numéro Thierry peut-il vous rappeler ?\nAppelant : Oui, zéro trois, cinquante-trois, euh, zéro un, cinquante-huit, soixante-neuf.",
+  "telephone": "0353015869"
+ },
+ {
+  "id": 33,
+  "genre": "dicté en mots",
+  "transcription": "Assistant : Bonjour, vous êtes bien chez Thierry, plombier. Que puis-je noter ?\nAppelant : Bonjour, Sophie Girard. La chasse d’eau coule sans arrêt, dans le septième.\nAssistant : À quel numéro Thierry peut-il vous rappeler ?\nAppelant : C’est le zéro quatre, soixante-cinq, soixante et onze, euh, zéro huit, quatre-vingt-huit.",
+  "telephone": "0465710888"
+ },
+ {
+  "id": 34,
+  "genre": "dicté en mots",
+  "transcription": "Assistant : Bonjour, vous êtes bien chez Thierry, plombier. Que puis-je noter ?\nAppelant : Bonjour, Julie Morel. Le robinet de la cuisine goutte, près de la Part-Dieu.\nAssistant : À quel numéro Thierry peut-il vous rappeler ?\nAppelant : Alors, zéro un, euh, quatre-vingt-dix-neuf, zéro zéro, cinquante, quatre-vingt-dix.",
+  "telephone": "0199005090"
+ },
+ {
+  "id": 35,
+  "genre": "dicté en mots",
+  "transcription": "Assistant : Bonjour, vous êtes bien chez Thierry, plombier. Que puis-je noter ?\nAppelant : Bonjour, Inès Roussel. Le robinet de la cuisine goutte, à Monplaisir.\nAssistant : À quel numéro Thierry peut-il vous rappeler ?\nAppelant : Alors, zéro cinq, trente-six, quarante-neuf, cinquante et un, quatre-vingt-un.",
+  "telephone": "0536495181"
+ },
+ {
+  "id": 36,
+  "genre": "dicté en mots",
+  "transcription": "Assistant : Bonjour, vous êtes bien chez Thierry, plombier. Que puis-je noter ?\nAppelant : Bonjour, Nadia Ferrand. La chasse d’eau coule sans arrêt, dans le septième.\nAssistant : À quel numéro Thierry peut-il vous rappeler ?\nAppelant : Alors, zéro trois, cinquante-trois, zéro un, zéro neuf, zéro huit.",
+  "telephone": "0353010908"
+ },
+ {
+  "id": 37,
+  "genre": "dicté en mots",
+  "transcription": "Assistant : Bonjour, vous êtes bien chez Thierry, plombier. Que puis-je noter ?\nAppelant : Bonjour, Inès Roussel. Mon chauffe-eau ne chauffe plus, à Gerland.\nAssistant : À quel numéro Thierry peut-il vous rappeler ?\nAppelant : Alors, zéro trois, cinquante-trois, zéro un, zéro sept, soixante-dix-neuf.",
+  "telephone": "0353010779"
+ },
+ {
+  "id": 38,
+  "genre": "dicté en mots",
+  "transcription": "Assistant : Bonjour, vous êtes bien chez Thierry, plombier. Que puis-je noter ?\nAppelant : Bonjour, Inès Roussel. Il y a de l’eau au plafond, dans le septième.\nAssistant : À quel numéro Thierry peut-il vous rappeler ?\nAppelant : Alors, zéro un, quatre-vingt-dix-neuf, zéro zéro, douze, quarante et un.",
+  "telephone": "0199001241"
+ },
+ {
+  "id": 39,
+  "genre": "dicté en mots",
+  "transcription": "Assistant : Bonjour, vous êtes bien chez Thierry, plombier. Que puis-je noter ?\nAppelant : Bonjour, Inès Roussel. J’ai une fuite sous l’évier, près de la Part-Dieu.\nAssistant : À quel numéro Thierry peut-il vous rappeler ?\nAppelant : Oui, zéro six, trente-neuf, quatre-vingt-dix-huit, quatre-vingt-douze, euh, cinquante et un.",
+  "telephone": "0639989251"
+ },
+ {
+  "id": 40,
+  "genre": "dicté en mots",
+  "transcription": "Assistant : Bonjour, vous êtes bien chez Thierry, plombier. Que puis-je noter ?\nAppelant : Bonjour, Nadia Ferrand. J’ai une fuite sous l’évier, à la Guillotière.\nAssistant : À quel numéro Thierry peut-il vous rappeler ?\nAppelant : Alors, zéro un, quatre-vingt-dix-neuf, zéro zéro, trente-neuf, quarante-trois.",
+  "telephone": "0199003943"
+ },
+ {
+  "id": 41,
+  "genre": "dicté en mots",
+  "transcription": "Assistant : Bonjour, vous êtes bien chez Thierry, plombier. Que puis-je noter ?\nAppelant : Bonjour, Louis Caron. Je voudrais un devis pour une douche, à Gerland.\nAssistant : À quel numéro Thierry peut-il vous rappeler ?\nAppelant : Oui, zéro deux, soixante et un, quatre-vingt-onze, cinquante et un, quatre-vingts.",
+  "telephone": "0261915180"
+ },
+ {
+  "id": 42,
+  "genre": "dicté en mots",
+  "transcription": "Assistant : Bonjour, vous êtes bien chez Thierry, plombier. Que puis-je noter ?\nAppelant : Bonjour, Marc Perrin. J’ai une fuite sous l’évier, dans le septième.\nAssistant : À quel numéro Thierry peut-il vous rappeler ?\nAppelant : Alors, zéro deux, soixante et un, euh, quatre-vingt-onze, zéro huit, quatre-vingt-onze.",
+  "telephone": "0261910891"
+ },
+ {
+  "id": 43,
+  "genre": "dicté en mots",
+  "transcription": "Assistant : Bonjour, vous êtes bien chez Thierry, plombier. Que puis-je noter ?\nAppelant : Bonjour, Sophie Girard. Mon radiateur est froid, à Gerland.\nAssistant : À quel numéro Thierry peut-il vous rappeler ?\nAppelant : Oui, zéro cinq, trente-six, quarante-neuf, quatre-vingt-six, zéro huit.",
+  "telephone": "0536498608"
+ },
+ {
+  "id": 44,
+  "genre": "dicté en mots",
+  "transcription": "Assistant : Bonjour, vous êtes bien chez Thierry, plombier. Que puis-je noter ?\nAppelant : Bonjour, Omar Haddad. Le robinet de la cuisine goutte, dans le troisième.\nAssistant : À quel numéro Thierry peut-il vous rappeler ?\nAppelant : Oui, zéro cinq, trente-six, quarante-neuf, cinquante-trois, treize.",
+  "telephone": "0536495313"
+ },
+ {
+  "id": 45,
+  "genre": "dicté en mots",
+  "transcription": "Assistant : Bonjour, vous êtes bien chez Thierry, plombier. Que puis-je noter ?\nAppelant : Bonjour, Julie Morel. Je voudrais un devis pour une douche, dans le troisième.\nAssistant : À quel numéro Thierry peut-il vous rappeler ?\nAppelant : C’est le zéro deux, euh, soixante et un, quatre-vingt-onze, vingt-huit, quatre-vingt-dix-neuf.",
+  "telephone": "0261912899"
+ },
+ {
+  "id": 46,
+  "genre": "dicté en mots",
+  "transcription": "Assistant : Bonjour, vous êtes bien chez Thierry, plombier. Que puis-je noter ?\nAppelant : Bonjour, Sophie Girard. J’ai une fuite sous l’évier, à la Guillotière.\nAssistant : À quel numéro Thierry peut-il vous rappeler ?\nAppelant : Alors, zéro trois, euh, cinquante-trois, zéro un, cinquante et un, quatre-vingt-douze.",
+  "telephone": "0353015192"
+ },
+ {
+  "id": 47,
+  "genre": "dicté en mots",
+  "transcription": "Assistant : Bonjour, vous êtes bien chez Thierry, plombier. Que puis-je noter ?\nAppelant : Bonjour, Sophie Girard. J’ai une fuite sous l’évier, à la Guillotière.\nAssistant : À quel numéro Thierry peut-il vous rappeler ?\nAppelant : C’est le zéro deux, soixante et un, quatre-vingt-onze, cinquante et un, quatre-vingt-dix-huit.",
+  "telephone": "0261915198"
+ },
+ {
+  "id": 48,
+  "genre": "dicté en mots",
+  "transcription": "Assistant : Bonjour, vous êtes bien chez Thierry, plombier. Que puis-je noter ?\nAppelant : Bonjour, Omar Haddad. L’évier est bouché depuis hier, près de la Part-Dieu.\nAssistant : À quel numéro Thierry peut-il vous rappeler ?\nAppelant : Alors, zéro un, quatre-vingt-dix-neuf, zéro zéro, soixante-quatre, cinquante-trois.",
+  "telephone": "0199006453"
+ },
+ {
+  "id": 49,
+  "genre": "dicté en mots",
+  "transcription": "Assistant : Bonjour, vous êtes bien chez Thierry, plombier. Que puis-je noter ?\nAppelant : Bonjour, Hugo Chevalier. La chasse d’eau coule sans arrêt, à la Guillotière.\nAssistant : À quel numéro Thierry peut-il vous rappeler ?\nAppelant : Oui, zéro un, quatre-vingt-dix-neuf, euh, zéro zéro, soixante-quatre, soixante-dix-huit.",
+  "telephone": "0199006478"
+ },
+ {
+  "id": 50,
+  "genre": "dicté en mots",
+  "transcription": "Assistant : Bonjour, vous êtes bien chez Thierry, plombier. Que puis-je noter ?\nAppelant : Bonjour, Louis Caron. L’évier est bouché depuis hier, à Monplaisir.\nAssistant : À quel numéro Thierry peut-il vous rappeler ?\nAppelant : Oui, zéro un, quatre-vingt-dix-neuf, zéro zéro, quatre-vingt-cinq, soixante-sept.",
+  "telephone": "0199008567"
+ },
+ {
+  "id": 51,
+  "genre": "un par un",
+  "transcription": "Assistant : Bonjour, vous êtes bien chez Thierry, plombier. Que puis-je noter ?\nAppelant : Bonjour, Karim Benali. J’ai une fuite sous l’évier, à Gerland.\nAssistant : À quel numéro Thierry peut-il vous rappeler ?\nAppelant : Je vous le dis chiffre par chiffre : zéro, deux, six, un, neuf, un, un, quatre, quatre, neuf.",
+  "telephone": "0261911449"
+ },
+ {
+  "id": 52,
+  "genre": "un par un",
+  "transcription": "Assistant : Bonjour, vous êtes bien chez Thierry, plombier. Que puis-je noter ?\nAppelant : Bonjour, Omar Haddad. Je voudrais un devis pour une douche, dans le septième.\nAssistant : À quel numéro Thierry peut-il vous rappeler ?\nAppelant : Je vous le dis chiffre par chiffre : zéro, deux, six, un, neuf, un, sept, six, huit, deux.",
+  "telephone": "0261917682"
+ },
+ {
+  "id": 53,
+  "genre": "un par un",
+  "transcription": "Assistant : Bonjour, vous êtes bien chez Thierry, plombier. Que puis-je noter ?\nAppelant : Bonjour, Zoé Lambert. Je voudrais un devis pour une douche, à la Guillotière.\nAssistant : À quel numéro Thierry peut-il vous rappeler ?\nAppelant : Je vous le dis chiffre par chiffre : zéro, six, trois, neuf, neuf, huit, zéro, neuf, neuf, deux.",
+  "telephone": "0639980992"
+ },
+ {
+  "id": 54,
+  "genre": "un par un",
+  "transcription": "Assistant : Bonjour, vous êtes bien chez Thierry, plombier. Que puis-je noter ?\nAppelant : Bonjour, Zoé Lambert. J’ai une fuite sous l’évier, à Monplaisir.\nAssistant : À quel numéro Thierry peut-il vous rappeler ?\nAppelant : Je vous le dis chiffre par chiffre : zéro, trois, cinq, trois, zéro, un, quatre, deux, deux, neuf.",
+  "telephone": "0353014229"
+ },
+ {
+  "id": 55,
+  "genre": "un par un",
+  "transcription": "Assistant : Bonjour, vous êtes bien chez Thierry, plombier. Que puis-je noter ?\nAppelant : Bonjour, Inès Roussel. Il y a de l’eau au plafond, dans le troisième.\nAssistant : À quel numéro Thierry peut-il vous rappeler ?\nAppelant : Je vous le dis chiffre par chiffre : zéro, un, neuf, neuf, zéro, zéro, un, deux, sept, six.",
+  "telephone": "0199001276"
+ },
+ {
+  "id": 56,
+  "genre": "un par un",
+  "transcription": "Assistant : Bonjour, vous êtes bien chez Thierry, plombier. Que puis-je noter ?\nAppelant : Bonjour, Louis Caron. La chasse d’eau coule sans arrêt, dans le septième.\nAssistant : À quel numéro Thierry peut-il vous rappeler ?\nAppelant : Je vous le dis chiffre par chiffre : zéro, trois, cinq, trois, zéro, un, neuf, cinq, six, neuf.",
+  "telephone": "0353019569"
+ },
+ {
+  "id": 57,
+  "genre": "un par un",
+  "transcription": "Assistant : Bonjour, vous êtes bien chez Thierry, plombier. Que puis-je noter ?\nAppelant : Bonjour, Hugo Chevalier. L’évier est bouché depuis hier, près de la Part-Dieu.\nAssistant : À quel numéro Thierry peut-il vous rappeler ?\nAppelant : Je vous le dis chiffre par chiffre : zéro, six, trois, neuf, neuf, huit, quatre, un, trois, six.",
+  "telephone": "0639984136"
+ },
+ {
+  "id": 58,
+  "genre": "un par un",
+  "transcription": "Assistant : Bonjour, vous êtes bien chez Thierry, plombier. Que puis-je noter ?\nAppelant : Bonjour, Hugo Chevalier. La chasse d’eau coule sans arrêt, dans le septième.\nAssistant : À quel numéro Thierry peut-il vous rappeler ?\nAppelant : Je vous le dis chiffre par chiffre : zéro, un, neuf, neuf, zéro, zéro, un, deux, un, neuf.",
+  "telephone": "0199001219"
+ },
+ {
+  "id": 59,
+  "genre": "un par un",
+  "transcription": "Assistant : Bonjour, vous êtes bien chez Thierry, plombier. Que puis-je noter ?\nAppelant : Bonjour, Zoé Lambert. L’évier est bouché depuis hier, près de la Part-Dieu.\nAssistant : À quel numéro Thierry peut-il vous rappeler ?\nAppelant : Je vous le dis chiffre par chiffre : zéro, cinq, trois, six, quatre, neuf, trois, neuf, zéro, cinq.",
+  "telephone": "0536493905"
+ },
+ {
+  "id": 60,
+  "genre": "un par un",
+  "transcription": "Assistant : Bonjour, vous êtes bien chez Thierry, plombier. Que puis-je noter ?\nAppelant : Bonjour, Inès Roussel. Mon chauffe-eau ne chauffe plus, dans le troisième.\nAssistant : À quel numéro Thierry peut-il vous rappeler ?\nAppelant : Je vous le dis chiffre par chiffre : zéro, un, neuf, neuf, zéro, zéro, zéro, quatre, huit, six.",
+  "telephone": "0199000486"
+ },
+ {
+  "id": 61,
+  "genre": "ancien puis bon",
+  "transcription": "Assistant : Bonjour, vous êtes bien chez Thierry, plombier. Que puis-je noter ?\nAppelant : Bonjour, Louis Caron. Le robinet de la cuisine goutte, dans le troisième.\nAssistant : À quel numéro Thierry peut-il vous rappeler ?\nAppelant : C’est le zéro trois, cinquante-trois, zéro un, quatre-vingt-douze, seize. Non, pardon, ça c’est l’ancien. Le bon, c’est zéro six, trente-neuf, quatre-vingt-dix-huit, vingt-quatre, dix.",
+  "telephone": "0639982410"
+ },
+ {
+  "id": 62,
+  "genre": "ancien puis bon",
+  "transcription": "Assistant : Bonjour, vous êtes bien chez Thierry, plombier. Que puis-je noter ?\nAppelant : Bonjour, Louis Caron. L’évier est bouché depuis hier, à Monplaisir.\nAssistant : À quel numéro Thierry peut-il vous rappeler ?\nAppelant : C’est le zéro un, quatre-vingt-dix-neuf, euh, zéro zéro, soixante et un, quatre-vingt-dix-neuf. Non, pardon, ça c’est l’ancien. Le bon, c’est zéro cinq, trente-six, quarante-neuf, vingt, vingt-trois.",
+  "telephone": "0536492023"
+ },
+ {
+  "id": 63,
+  "genre": "ancien puis bon",
+  "transcription": "Assistant : Bonjour, vous êtes bien chez Thierry, plombier. Que puis-je noter ?\nAppelant : Bonjour, Marc Perrin. J’ai une fuite sous l’évier, près de la Part-Dieu.\nAssistant : À quel numéro Thierry peut-il vous rappeler ?\nAppelant : C’est le zéro six, trente-neuf, quatre-vingt-dix-huit, euh, vingt-quatre, quarante et un. Non, pardon, ça c’est l’ancien. Le bon, c’est zéro un, euh, quatre-vingt-dix-neuf, zéro zéro, zéro six, trente-cinq.",
+  "telephone": "0199000635"
+ },
+ {
+  "id": 64,
+  "genre": "ancien puis bon",
+  "transcription": "Assistant : Bonjour, vous êtes bien chez Thierry, plombier. Que puis-je noter ?\nAppelant : Bonjour, Inès Roussel. L’évier est bouché depuis hier, dans le septième.\nAssistant : À quel numéro Thierry peut-il vous rappeler ?\nAppelant : C’est le zéro deux, soixante et un, quatre-vingt-onze, soixante et onze, zéro deux. Non, pardon, ça c’est l’ancien. Le bon, c’est zéro six, trente-neuf, quatre-vingt-dix-huit, soixante-quinze, zéro cinq.",
+  "telephone": "0639987505"
+ },
+ {
+  "id": 65,
+  "genre": "ancien puis bon",
+  "transcription": "Assistant : Bonjour, vous êtes bien chez Thierry, plombier. Que puis-je noter ?\nAppelant : Bonjour, Paul Vasseur. Mon chauffe-eau ne chauffe plus, dans le troisième.\nAssistant : À quel numéro Thierry peut-il vous rappeler ?\nAppelant : C’est le zéro quatre, soixante-cinq, soixante et onze, cinquante et un, cinquante et un. Non, pardon, ça c’est l’ancien. Le bon, c’est zéro quatre, soixante-cinq, soixante et onze, quatre-vingt-dix-huit, soixante-douze.",
+  "telephone": "0465719872"
+ },
+ {
+  "id": 66,
+  "genre": "ancien puis bon",
+  "transcription": "Assistant : Bonjour, vous êtes bien chez Thierry, plombier. Que puis-je noter ?\nAppelant : Bonjour, Hugo Chevalier. Le robinet de la cuisine goutte, à la Guillotière.\nAssistant : À quel numéro Thierry peut-il vous rappeler ?\nAppelant : C’est le zéro cinq, trente-six, quarante-neuf, quatre-vingt-onze, dix-sept. Non, pardon, ça c’est l’ancien. Le bon, c’est zéro cinq, euh, trente-six, quarante-neuf, cinquante-trois, vingt-cinq.",
+  "telephone": "0536495325"
+ },
+ {
+  "id": 67,
+  "genre": "ancien puis bon",
+  "transcription": "Assistant : Bonjour, vous êtes bien chez Thierry, plombier. Que puis-je noter ?\nAppelant : Bonjour, Omar Haddad. La chasse d’eau coule sans arrêt, à la Guillotière.\nAssistant : À quel numéro Thierry peut-il vous rappeler ?\nAppelant : C’est le zéro quatre, soixante-cinq, soixante et onze, quatre-vingt-quatorze, zéro sept. Non, pardon, ça c’est l’ancien. Le bon, c’est zéro un, quatre-vingt-dix-neuf, zéro zéro, vingt-cinq, euh, soixante-douze.",
+  "telephone": "0199002572"
+ },
+ {
+  "id": 68,
+  "genre": "ancien puis bon",
+  "transcription": "Assistant : Bonjour, vous êtes bien chez Thierry, plombier. Que puis-je noter ?\nAppelant : Bonjour, Léa Martin. Le robinet de la cuisine goutte, à la Guillotière.\nAssistant : À quel numéro Thierry peut-il vous rappeler ?\nAppelant : C’est le zéro six, euh, trente-neuf, quatre-vingt-dix-huit, vingt-trois, vingt. Non, pardon, ça c’est l’ancien. Le bon, c’est zéro cinq, trente-six, euh, quarante-neuf, dix-sept, soixante-trois.",
+  "telephone": "0536491763"
+ },
+ {
+  "id": 69,
+  "genre": "ancien puis bon",
+  "transcription": "Assistant : Bonjour, vous êtes bien chez Thierry, plombier. Que puis-je noter ?\nAppelant : Bonjour, Karim Benali. L’évier est bouché depuis hier, dans le septième.\nAssistant : À quel numéro Thierry peut-il vous rappeler ?\nAppelant : C’est le zéro quatre, soixante-cinq, euh, soixante et onze, soixante-dix, vingt-six. Non, pardon, ça c’est l’ancien. Le bon, c’est zéro cinq, trente-six, quarante-neuf, cinquante-quatre, soixante-dix-sept.",
+  "telephone": "0536495477"
+ },
+ {
+  "id": 70,
+  "genre": "ancien puis bon",
+  "transcription": "Assistant : Bonjour, vous êtes bien chez Thierry, plombier. Que puis-je noter ?\nAppelant : Bonjour, Marc Perrin. Le robinet de la cuisine goutte, à Monplaisir.\nAssistant : À quel numéro Thierry peut-il vous rappeler ?\nAppelant : C’est le zéro deux, euh, soixante et un, quatre-vingt-onze, zéro quatre, trente. Non, pardon, ça c’est l’ancien. Le bon, c’est zéro six, trente-neuf, quatre-vingt-dix-huit, quatre-vingt-trois, quatre-vingt-dix-sept.",
+  "telephone": "0639988397"
+ },
+ {
+  "id": 71,
+  "genre": "fin corrigée",
+  "transcription": "Assistant : Bonjour, vous êtes bien chez Thierry, plombier. Que puis-je noter ?\nAppelant : Bonjour, Inès Roussel. Le robinet de la cuisine goutte, près de la Part-Dieu.\nAssistant : À quel numéro Thierry peut-il vous rappeler ?\nAppelant : Zéro cinq, trente-six, quarante-neuf, vingt-neuf, quatre-vingt-quatre. Pardon, la fin ce n’est pas quatre-vingt-quatre, c’est trente-cinq.",
+  "telephone": "0536492935"
+ },
+ {
+  "id": 72,
+  "genre": "fin corrigée",
+  "transcription": "Assistant : Bonjour, vous êtes bien chez Thierry, plombier. Que puis-je noter ?\nAppelant : Bonjour, Inès Roussel. Je voudrais un devis pour une douche, près de la Part-Dieu.\nAssistant : À quel numéro Thierry peut-il vous rappeler ?\nAppelant : Zéro trois, cinquante-trois, zéro un, cinquante-six, quarante-sept. Pardon, la fin ce n’est pas quarante-sept, c’est quarante-neuf.",
+  "telephone": "0353015649"
+ },
+ {
+  "id": 73,
+  "genre": "fin corrigée",
+  "transcription": "Assistant : Bonjour, vous êtes bien chez Thierry, plombier. Que puis-je noter ?\nAppelant : Bonjour, Marc Perrin. J’ai une fuite sous l’évier, à la Guillotière.\nAssistant : À quel numéro Thierry peut-il vous rappeler ?\nAppelant : Zéro trois, cinquante-trois, zéro un, quatre-vingt-quinze, dix-huit. Pardon, la fin ce n’est pas dix-huit, c’est vingt-sept.",
+  "telephone": "0353019527"
+ },
+ {
+  "id": 74,
+  "genre": "fin corrigée",
+  "transcription": "Assistant : Bonjour, vous êtes bien chez Thierry, plombier. Que puis-je noter ?\nAppelant : Bonjour, Marc Perrin. Il y a de l’eau au plafond, à Gerland.\nAssistant : À quel numéro Thierry peut-il vous rappeler ?\nAppelant : Zéro trois, cinquante-trois, zéro un, cinquante-trois, soixante et onze. Pardon, la fin ce n’est pas soixante et onze, c’est soixante-cinq.",
+  "telephone": "0353015365"
+ },
+ {
+  "id": 75,
+  "genre": "fin corrigée",
+  "transcription": "Assistant : Bonjour, vous êtes bien chez Thierry, plombier. Que puis-je noter ?\nAppelant : Bonjour, Zoé Lambert. Mon radiateur est froid, à Gerland.\nAssistant : À quel numéro Thierry peut-il vous rappeler ?\nAppelant : Zéro deux, soixante et un, quatre-vingt-onze, vingt, trente-cinq. Pardon, la fin ce n’est pas trente-cinq, c’est dix-sept.",
+  "telephone": "0261912017"
+ },
+ {
+  "id": 76,
+  "genre": "fin corrigée",
+  "transcription": "Assistant : Bonjour, vous êtes bien chez Thierry, plombier. Que puis-je noter ?\nAppelant : Bonjour, Hugo Chevalier. L’évier est bouché depuis hier, près de la Part-Dieu.\nAssistant : À quel numéro Thierry peut-il vous rappeler ?\nAppelant : Zéro un, quatre-vingt-dix-neuf, zéro zéro, zéro neuf, quatre-vingt-cinq. Pardon, la fin ce n’est pas quatre-vingt-cinq, c’est cinquante-six.",
+  "telephone": "0199000956"
+ },
+ {
+  "id": 77,
+  "genre": "fin corrigée",
+  "transcription": "Assistant : Bonjour, vous êtes bien chez Thierry, plombier. Que puis-je noter ?\nAppelant : Bonjour, Hugo Chevalier. Le robinet de la cuisine goutte, dans le septième.\nAssistant : À quel numéro Thierry peut-il vous rappeler ?\nAppelant : Zéro deux, soixante et un, quatre-vingt-onze, quatre-vingts, soixante-dix-neuf. Pardon, la fin ce n’est pas soixante-dix-neuf, c’est soixante-dix.",
+  "telephone": "0261918070"
+ },
+ {
+  "id": 78,
+  "genre": "fin corrigée",
+  "transcription": "Assistant : Bonjour, vous êtes bien chez Thierry, plombier. Que puis-je noter ?\nAppelant : Bonjour, Hugo Chevalier. Je voudrais un devis pour une douche, dans le troisième.\nAssistant : À quel numéro Thierry peut-il vous rappeler ?\nAppelant : Zéro cinq, trente-six, quarante-neuf, quatre-vingt-deux, soixante-douze. Pardon, la fin ce n’est pas soixante-douze, c’est quatre-vingt-treize.",
+  "telephone": "0536498293"
+ },
+ {
+  "id": 79,
+  "genre": "fin corrigée",
+  "transcription": "Assistant : Bonjour, vous êtes bien chez Thierry, plombier. Que puis-je noter ?\nAppelant : Bonjour, Hugo Chevalier. Le robinet de la cuisine goutte, à la Guillotière.\nAssistant : À quel numéro Thierry peut-il vous rappeler ?\nAppelant : Zéro un, quatre-vingt-dix-neuf, zéro zéro, zéro sept, quatre-vingt-trois. Pardon, la fin ce n’est pas quatre-vingt-trois, c’est soixante-dix-huit.",
+  "telephone": "0199000778"
+ },
+ {
+  "id": 80,
+  "genre": "fin corrigée",
+  "transcription": "Assistant : Bonjour, vous êtes bien chez Thierry, plombier. Que puis-je noter ?\nAppelant : Bonjour, Paul Vasseur. L’évier est bouché depuis hier, dans le septième.\nAssistant : À quel numéro Thierry peut-il vous rappeler ?\nAppelant : Zéro un, quatre-vingt-dix-neuf, zéro zéro, cinquante-neuf, cinquante-cinq. Pardon, la fin ce n’est pas cinquante-cinq, c’est trente-huit.",
+  "telephone": "0199005938"
+ },
+ {
+  "id": 81,
+  "genre": "absent",
+  "transcription": "Assistant : Bonjour, vous êtes bien chez Thierry, plombier. Que puis-je noter ?\nAppelant : Bonjour, Hugo Chevalier. Je voudrais un devis pour une douche, dans le septième.\nAssistant : À quel numéro Thierry peut-il vous rappeler ?\nAppelant : Le même que d’habitude, vous l’avez déjà.",
+  "telephone": null
+ },
+ {
+  "id": 82,
+  "genre": "absent",
+  "transcription": "Assistant : Bonjour, vous êtes bien chez Thierry, plombier. Que puis-je noter ?\nAppelant : Bonjour, Sophie Girard. Mon radiateur est froid, dans le septième.\nAssistant : À quel numéro Thierry peut-il vous rappeler ?\nAppelant : Mon mari vous l’a donné la semaine dernière.",
+  "telephone": null
+ },
+ {
+  "id": 83,
+  "genre": "absent",
+  "transcription": "Assistant : Bonjour, vous êtes bien chez Thierry, plombier. Que puis-je noter ?\nAppelant : Bonjour, Paul Vasseur. J’ai une fuite sous l’évier, à Monplaisir.\nAssistant : À quel numéro Thierry peut-il vous rappeler ?\nAppelant : Le même que d’habitude, vous l’avez déjà.",
+  "telephone": null
+ },
+ {
+  "id": 84,
+  "genre": "absent",
+  "transcription": "Assistant : Bonjour, vous êtes bien chez Thierry, plombier. Que puis-je noter ?\nAppelant : Bonjour, Sophie Girard. Il y a de l’eau au plafond, près de la Part-Dieu.\nAssistant : À quel numéro Thierry peut-il vous rappeler ?\nAppelant : Le même que d’habitude, vous l’avez déjà.",
+  "telephone": null
+ },
+ {
+  "id": 85,
+  "genre": "absent",
+  "transcription": "Assistant : Bonjour, vous êtes bien chez Thierry, plombier. Que puis-je noter ?\nAppelant : Bonjour, Karim Benali. L’évier est bouché depuis hier, dans le septième.\nAssistant : À quel numéro Thierry peut-il vous rappeler ?\nAppelant : Le même que d’habitude, vous l’avez déjà.",
+  "telephone": null
+ },
+ {
+  "id": 86,
+  "genre": "absent",
+  "transcription": "Assistant : Bonjour, vous êtes bien chez Thierry, plombier. Que puis-je noter ?\nAppelant : Bonjour, Omar Haddad. Mon chauffe-eau ne chauffe plus, à la Guillotière.\nAssistant : À quel numéro Thierry peut-il vous rappeler ?\nAppelant : Il doit s’afficher chez vous, non ?",
+  "telephone": null
+ },
+ {
+  "id": 87,
+  "genre": "absent",
+  "transcription": "Assistant : Bonjour, vous êtes bien chez Thierry, plombier. Que puis-je noter ?\nAppelant : Bonjour, Karim Benali. Il y a de l’eau au plafond, dans le septième.\nAssistant : À quel numéro Thierry peut-il vous rappeler ?\nAppelant : Il doit s’afficher chez vous, non ?",
+  "telephone": null
+ },
+ {
+  "id": 88,
+  "genre": "absent",
+  "transcription": "Assistant : Bonjour, vous êtes bien chez Thierry, plombier. Que puis-je noter ?\nAppelant : Bonjour, Marc Perrin. La chasse d’eau coule sans arrêt, dans le septième.\nAssistant : À quel numéro Thierry peut-il vous rappeler ?\nAppelant : Je préfère ne pas le donner. Je vous rappelle demain matin.",
+  "telephone": null
+ },
+ {
+  "id": 89,
+  "genre": "absent",
+  "transcription": "Assistant : Bonjour, vous êtes bien chez Thierry, plombier. Que puis-je noter ?\nAppelant : Bonjour, Sophie Girard. Mon radiateur est froid, dans le troisième.\nAssistant : À quel numéro Thierry peut-il vous rappeler ?\nAppelant : Je préfère ne pas le donner. Je vous rappelle demain matin.",
+  "telephone": null
+ },
+ {
+  "id": 90,
+  "genre": "absent",
+  "transcription": "Assistant : Bonjour, vous êtes bien chez Thierry, plombier. Que puis-je noter ?\nAppelant : Bonjour, Omar Haddad. Il y a de l’eau au plafond, dans le troisième.\nAssistant : À quel numéro Thierry peut-il vous rappeler ?\nAppelant : Je préfère ne pas le donner. Je vous rappelle demain matin.",
+  "telephone": null
+ },
+ {
+  "id": 91,
+  "genre": "absent",
+  "transcription": "Assistant : Bonjour, vous êtes bien chez Thierry, plombier. Que puis-je noter ?\nAppelant : Bonjour, Marc Perrin. Mon radiateur est froid, à la Guillotière.\nAssistant : À quel numéro Thierry peut-il vous rappeler ?\nAppelant : Il doit s’afficher chez vous, non ?",
+  "telephone": null
+ },
+ {
+  "id": 92,
+  "genre": "absent",
+  "transcription": "Assistant : Bonjour, vous êtes bien chez Thierry, plombier. Que puis-je noter ?\nAppelant : Bonjour, Karim Benali. Il y a de l’eau au plafond, dans le troisième.\nAssistant : À quel numéro Thierry peut-il vous rappeler ?\nAppelant : Je n’ai pas de téléphone en ce moment, je repasserai.",
+  "telephone": null
+ },
+ {
+  "id": 93,
+  "genre": "absent",
+  "transcription": "Assistant : Bonjour, vous êtes bien chez Thierry, plombier. Que puis-je noter ?\nAppelant : Bonjour, Sophie Girard. Il y a de l’eau au plafond, près de la Part-Dieu.\nAssistant : À quel numéro Thierry peut-il vous rappeler ?\nAppelant : Il doit s’afficher chez vous, non ?",
+  "telephone": null
+ },
+ {
+  "id": 94,
+  "genre": "absent",
+  "transcription": "Assistant : Bonjour, vous êtes bien chez Thierry, plombier. Que puis-je noter ?\nAppelant : Bonjour, Inès Roussel. La chasse d’eau coule sans arrêt, à Monplaisir.\nAssistant : À quel numéro Thierry peut-il vous rappeler ?\nAppelant : Je n’ai pas de téléphone en ce moment, je repasserai.",
+  "telephone": null
+ },
+ {
+  "id": 95,
+  "genre": "absent",
+  "transcription": "Assistant : Bonjour, vous êtes bien chez Thierry, plombier. Que puis-je noter ?\nAppelant : Bonjour, Omar Haddad. Mon radiateur est froid, à Monplaisir.\nAssistant : À quel numéro Thierry peut-il vous rappeler ?\nAppelant : Je préfère ne pas le donner. Je vous rappelle demain matin.",
+  "telephone": null
+ },
+ {
+  "id": 96,
+  "genre": "incomplet",
+  "transcription": "Assistant : Bonjour, vous êtes bien chez Thierry, plombier. Que puis-je noter ?\nAppelant : Bonjour, Léa Martin. Je voudrais un devis pour une douche, dans le septième.\nAssistant : À quel numéro Thierry peut-il vous rappeler ?\nAppelant : Zéro six, trente-neuf, quatre-vingt-dix-huit… attendez, je ne trouve plus la suite.",
+  "telephone": null
+ },
+ {
+  "id": 97,
+  "genre": "incomplet",
+  "transcription": "Assistant : Bonjour, vous êtes bien chez Thierry, plombier. Que puis-je noter ?\nAppelant : Bonjour, Julie Morel. Je voudrais un devis pour une douche, à la Guillotière.\nAssistant : À quel numéro Thierry peut-il vous rappeler ?\nAppelant : 03 53 01… attendez, je ne trouve plus la suite.",
+  "telephone": null
+ },
+ {
+  "id": 98,
+  "genre": "incomplet",
+  "transcription": "Assistant : Bonjour, vous êtes bien chez Thierry, plombier. Que puis-je noter ?\nAppelant : Bonjour, Marc Perrin. La chasse d’eau coule sans arrêt, dans le septième.\nAssistant : À quel numéro Thierry peut-il vous rappeler ?\nAppelant : Zéro deux, soixante et un, quatre-vingt-onze et la fin, je ne sais plus.",
+  "telephone": null
+ },
+ {
+  "id": 99,
+  "genre": "incomplet",
+  "transcription": "Assistant : Bonjour, vous êtes bien chez Thierry, plombier. Que puis-je noter ?\nAppelant : Bonjour, Hugo Chevalier. Je voudrais un devis pour une douche, à Gerland.\nAssistant : À quel numéro Thierry peut-il vous rappeler ?\nAppelant : Zéro trois, cinquante-trois, zéro un… mince, ma batterie va lâcher.",
+  "telephone": null
+ },
+ {
+  "id": 100,
+  "genre": "incomplet",
+  "transcription": "Assistant : Bonjour, vous êtes bien chez Thierry, plombier. Que puis-je noter ?\nAppelant : Bonjour, Inès Roussel. Mon chauffe-eau ne chauffe plus, à la Guillotière.\nAssistant : À quel numéro Thierry peut-il vous rappeler ?\nAppelant : Zéro quatre, soixante-cinq, soixante et onze, zéro sept… attendez, je ne trouve plus la suite.",
+  "telephone": null
+ },
+ {
+  "id": 101,
+  "genre": "incomplet",
+  "transcription": "Assistant : Bonjour, vous êtes bien chez Thierry, plombier. Que puis-je noter ?\nAppelant : Bonjour, Louis Caron. Mon radiateur est froid, dans le septième.\nAssistant : À quel numéro Thierry peut-il vous rappeler ?\nAppelant : Zéro cinq, trente-six, quarante-neuf, cinquante-sept et la fin, je ne sais plus.",
+  "telephone": null
+ },
+ {
+  "id": 102,
+  "genre": "incomplet",
+  "transcription": "Assistant : Bonjour, vous êtes bien chez Thierry, plombier. Que puis-je noter ?\nAppelant : Bonjour, Zoé Lambert. Mon radiateur est froid, près de la Part-Dieu.\nAssistant : À quel numéro Thierry peut-il vous rappeler ?\nAppelant : Zéro quatre, soixante-cinq, soixante et onze, soixante-dix-huit… mince, ma batterie va lâcher.",
+  "telephone": null
+ },
+ {
+  "id": 103,
+  "genre": "incomplet",
+  "transcription": "Assistant : Bonjour, vous êtes bien chez Thierry, plombier. Que puis-je noter ?\nAppelant : Bonjour, Nadia Ferrand. Il y a de l’eau au plafond, à Monplaisir.\nAssistant : À quel numéro Thierry peut-il vous rappeler ?\nAppelant : Zéro quatre, soixante-cinq, soixante et onze… mince, ma batterie va lâcher.",
+  "telephone": null
+ },
+ {
+  "id": 104,
+  "genre": "incomplet",
+  "transcription": "Assistant : Bonjour, vous êtes bien chez Thierry, plombier. Que puis-je noter ?\nAppelant : Bonjour, Nadia Ferrand. L’évier est bouché depuis hier, dans le troisième.\nAssistant : À quel numéro Thierry peut-il vous rappeler ?\nAppelant : Zéro six, trente-neuf, quatre-vingt-dix-huit, dix et la fin, je ne sais plus.",
+  "telephone": null
+ },
+ {
+  "id": 105,
+  "genre": "incomplet",
+  "transcription": "Assistant : Bonjour, vous êtes bien chez Thierry, plombier. Que puis-je noter ?\nAppelant : Bonjour, Louis Caron. L’évier est bouché depuis hier, dans le septième.\nAssistant : À quel numéro Thierry peut-il vous rappeler ?\nAppelant : 02 61 91 98… attendez, je ne trouve plus la suite.",
+  "telephone": null
+ },
+ {
+  "id": 106,
+  "genre": "incomplet",
+  "transcription": "Assistant : Bonjour, vous êtes bien chez Thierry, plombier. Que puis-je noter ?\nAppelant : Bonjour, Nadia Ferrand. Le robinet de la cuisine goutte, dans le septième.\nAssistant : À quel numéro Thierry peut-il vous rappeler ?\nAppelant : Zéro deux, soixante et un, quatre-vingt-onze et la fin, je ne sais plus.",
+  "telephone": null
+ },
+ {
+  "id": 107,
+  "genre": "incomplet",
+  "transcription": "Assistant : Bonjour, vous êtes bien chez Thierry, plombier. Que puis-je noter ?\nAppelant : Bonjour, Zoé Lambert. L’évier est bouché depuis hier, à la Guillotière.\nAssistant : À quel numéro Thierry peut-il vous rappeler ?\nAppelant : Zéro six, trente-neuf, quatre-vingt-dix-huit, vingt-deux… attendez, je ne trouve plus la suite.",
+  "telephone": null
+ },
+ {
+  "id": 108,
+  "genre": "incomplet",
+  "transcription": "Assistant : Bonjour, vous êtes bien chez Thierry, plombier. Que puis-je noter ?\nAppelant : Bonjour, Inès Roussel. J’ai une fuite sous l’évier, dans le septième.\nAssistant : À quel numéro Thierry peut-il vous rappeler ?\nAppelant : 03 53 01… attendez, je ne trouve plus la suite.",
+  "telephone": null
+ },
+ {
+  "id": 109,
+  "genre": "incomplet",
+  "transcription": "Assistant : Bonjour, vous êtes bien chez Thierry, plombier. Que puis-je noter ?\nAppelant : Bonjour, Hugo Chevalier. Mon chauffe-eau ne chauffe plus, dans le troisième.\nAssistant : À quel numéro Thierry peut-il vous rappeler ?\nAppelant : 03 53 01… mince, ma batterie va lâcher.",
+  "telephone": null
+ },
+ {
+  "id": 110,
+  "genre": "incomplet",
+  "transcription": "Assistant : Bonjour, vous êtes bien chez Thierry, plombier. Que puis-je noter ?\nAppelant : Bonjour, Inès Roussel. La chasse d’eau coule sans arrêt, à Gerland.\nAssistant : À quel numéro Thierry peut-il vous rappeler ?\nAppelant : Zéro quatre, soixante-cinq, soixante et onze… mince, ma batterie va lâcher.",
+  "telephone": null
+ },
+ {
+  "id": 111,
+  "genre": "pas le sien",
+  "transcription": "Assistant : Bonjour, vous êtes bien chez Thierry, plombier. Que puis-je noter ?\nAppelant : Bonjour, Louis Caron. Je voudrais un devis pour une douche, à la Guillotière.\nAssistant : À quel numéro Thierry peut-il vous rappeler ?\nAppelant : Ma voisine est au zéro un, quatre-vingt-dix-neuf, zéro zéro, soixante-quatre, quatre-vingt-cinq, mais ne la dérangez pas. Moi, je n’ai pas de téléphone.",
+  "telephone": null
+ },
+ {
+  "id": 112,
+  "genre": "pas le sien",
+  "transcription": "Assistant : Bonjour, vous êtes bien chez Thierry, plombier. Que puis-je noter ?\nAppelant : Bonjour, Nadia Ferrand. Mon chauffe-eau ne chauffe plus, dans le septième.\nAssistant : À quel numéro Thierry peut-il vous rappeler ?\nAppelant : Ma voisine est au zéro six, trente-neuf, quatre-vingt-dix-huit, soixante-dix, euh, quarante-quatre, mais ne la dérangez pas. Moi, je n’ai pas de téléphone.",
+  "telephone": null
+ },
+ {
+  "id": 113,
+  "genre": "pas le sien",
+  "transcription": "Assistant : Bonjour, vous êtes bien chez Thierry, plombier. Que puis-je noter ?\nAppelant : Bonjour, Zoé Lambert. L’évier est bouché depuis hier, dans le troisième.\nAssistant : À quel numéro Thierry peut-il vous rappeler ?\nAppelant : Mon numéro de contrat est le 0353015469. Pour le téléphone, je vous rappelle ce soir.",
+  "telephone": null
+ },
+ {
+  "id": 114,
+  "genre": "pas le sien",
+  "transcription": "Assistant : Bonjour, vous êtes bien chez Thierry, plombier. Que puis-je noter ?\nAppelant : Bonjour, Paul Vasseur. L’évier est bouché depuis hier, à la Guillotière.\nAssistant : À quel numéro Thierry peut-il vous rappeler ?\nAppelant : Ma voisine est au zéro six, trente-neuf, euh, quatre-vingt-dix-huit, quatre-vingt-huit, soixante-trois, mais ne la dérangez pas. Moi, je n’ai pas de téléphone.",
+  "telephone": null
+ },
+ {
+  "id": 115,
+  "genre": "pas le sien",
+  "transcription": "Assistant : Bonjour, vous êtes bien chez Thierry, plombier. Que puis-je noter ?\nAppelant : Bonjour, Hugo Chevalier. Je voudrais un devis pour une douche, dans le septième.\nAssistant : À quel numéro Thierry peut-il vous rappeler ?\nAppelant : Ma voisine est au zéro quatre, soixante-cinq, soixante et onze, trente-cinq, vingt-six, mais ne la dérangez pas. Moi, je n’ai pas de téléphone.",
+  "telephone": null
+ },
+ {
+  "id": 116,
+  "genre": "pas le sien",
+  "transcription": "Assistant : Bonjour, vous êtes bien chez Thierry, plombier. Que puis-je noter ?\nAppelant : Bonjour, Léa Martin. Mon chauffe-eau ne chauffe plus, dans le troisième.\nAssistant : À quel numéro Thierry peut-il vous rappeler ?\nAppelant : Ma voisine est au zéro quatre, soixante-cinq, soixante et onze, zéro cinq, cinquante-cinq, mais ne la dérangez pas. Moi, je n’ai pas de téléphone.",
+  "telephone": null
+ },
+ {
+  "id": 117,
+  "genre": "pas le sien",
+  "transcription": "Assistant : Bonjour, vous êtes bien chez Thierry, plombier. Que puis-je noter ?\nAppelant : Bonjour, Marc Perrin. Mon chauffe-eau ne chauffe plus, dans le septième.\nAssistant : À quel numéro Thierry peut-il vous rappeler ?\nAppelant : Mon numéro de contrat est le 0639984149. Pour le téléphone, je vous rappelle ce soir.",
+  "telephone": null
+ },
+ {
+  "id": 118,
+  "genre": "pas le sien",
+  "transcription": "Assistant : Bonjour, vous êtes bien chez Thierry, plombier. Que puis-je noter ?\nAppelant : Bonjour, Inès Roussel. Mon chauffe-eau ne chauffe plus, dans le troisième.\nAssistant : À quel numéro Thierry peut-il vous rappeler ?\nAppelant : Mon numéro de contrat est le 0465719408. Pour le téléphone, je vous rappelle ce soir.",
+  "telephone": null
+ },
+ {
+  "id": 119,
+  "genre": "pas le sien",
+  "transcription": "Assistant : Bonjour, vous êtes bien chez Thierry, plombier. Que puis-je noter ?\nAppelant : Bonjour, Inès Roussel. L’évier est bouché depuis hier, à la Guillotière.\nAssistant : À quel numéro Thierry peut-il vous rappeler ?\nAppelant : Ma voisine est au zéro un, euh, quatre-vingt-dix-neuf, zéro zéro, cinquante-deux, trente-deux, mais ne la dérangez pas. Moi, je n’ai pas de téléphone.",
+  "telephone": null
+ },
+ {
+  "id": 120,
+  "genre": "pas le sien",
+  "transcription": "Assistant : Bonjour, vous êtes bien chez Thierry, plombier. Que puis-je noter ?\nAppelant : Bonjour, Léa Martin. Je voudrais un devis pour une douche, près de la Part-Dieu.\nAssistant : À quel numéro Thierry peut-il vous rappeler ?\nAppelant : Ne me rappelez pas, je repasserai. Le plombier d’avant, c’était le 06-39-98-56-94, il n’est jamais venu.",
+  "telephone": null
+ }
+]

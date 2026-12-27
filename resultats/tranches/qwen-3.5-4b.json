@@ -1,0 +1,329 @@
+{
+ "modele": "Qwen 3.5 4B",
+ "fichier": "Qwen3.5-4B-Q4_K_M.gguf",
+ "date": "2026-12-27",
+ "temperature": 0,
+ "secondes": 101.0,
+ "reponses": [
+  {
+   "id": 1,
+   "brut": "{\"nom\": \"Léa Martin\", \"telephone\": \"0536493231\", \"demande\": \"Fuite sous l'évier à Gerland\"}"
+  },
+  {
+   "id": 2,
+   "brut": "{\"nom\": \"Léa Martin\", \"telephone\": \"0353014898\", \"demande\": \"Fuite sous l'évier\"}"
+  },
+  {
+   "id": 3,
+   "brut": "{\"nom\": \"Léa Martin\", \"telephone\": \"0536493550\", \"demande\": \"Fuite sous l'évier à Gerland\"}"
+  },
+  {
+   "id": 4,
+   "brut": "{\"nom\": \"Léa Martin\", \"telephone\": \"035301987\", \"demande\": \"Fuite sous l'évier\"}"
+  },
+  {
+   "id": 5,
+   "brut": "{\"nom\": \"Léa Martin\", \"telephone\": \"0536494679\", \"demande\": \"Fuite sous l'évier\"}"
+  },
+  {
+   "id": 6,
+   "brut": "{\"nom\": \"Léa Martin\", \"telephone\": \"03530189\", \"demande\": \"Fuite sous l'évier\"}"
+  },
+  {
+   "id": 7,
+   "brut": "{\"nom\": \"Léa Martin\", \"telephone\": \"035304350\", \"demande\": \"Fuite sous l'évier\"}"
+  },
+  {
+   "id": 8,
+   "brut": "{\"nom\": \"Léa Martin\", \"telephone\": \"03530189\", \"demande\": \"fuite sous l'évier\"}"
+  },
+  {
+   "id": 9,
+   "brut": "{\"nom\": \"Léa Martin\", \"telephone\": \"0536493541\", \"demande\": \"Fuite sous l'évier à Gerland\"}"
+  },
+  {
+   "id": 10,
+   "brut": "{\"nom\": \"Léa Martin\", \"telephone\": \"05364983\", \"demande\": \"Fuite sous l'évier\"}"
+  },
+  {
+   "id": 11,
+   "brut": "{\"nom\": \"Léa Martin\", \"telephone\": \"0536492117\", \"demande\": \"Fuite sous l'évier\"}"
+  },
+  {
+   "id": 12,
+   "brut": "{\"nom\": \"Léa Martin\", \"telephone\": \"0353018580\", \"demande\": \"Fuite sous l'évier\"}"
+  },
+  {
+   "id": 13,
+   "brut": "{\"nom\": \"Léa Martin\", \"telephone\": \"035301647\", \"demande\": \"Fuite sous l'évier\"}"
+  },
+  {
+   "id": 14,
+   "brut": "{\"nom\": \"Léa Martin\", \"telephone\": \"035301764\", \"demande\": \"Fuite sous l'évier\"}"
+  },
+  {
+   "id": 15,
+   "brut": "{\"nom\": \"Léa Martin\", \"telephone\": \"035301487\", \"demande\": \"Fuite sous l'évier\"}"
+  },
+  {
+   "id": 16,
+   "brut": "{\"nom\": \"Léa Martin\", \"telephone\": \"0536497597\", \"demande\": \"Fuite sous l'évier\"}"
+  },
+  {
+   "id": 17,
+   "brut": "{\"nom\": \"Léa Martin\", \"telephone\": \"05364936\", \"demande\": \"Fuite sous l'évier à Gerland\"}"
+  },
+  {
+   "id": 18,
+   "brut": "{\"nom\": \"Léa Martin\", \"telephone\": \"05364986\", \"demande\": \"Fuite sous l'évier\"}"
+  },
+  {
+   "id": 19,
+   "brut": "{\"nom\": \"Léa Martin\", \"telephone\": \"03530165\", \"demande\": \"Fuite sous l'évier\"}"
+  },
+  {
+   "id": 20,
+   "brut": "{\"nom\": \"Léa Martin\", \"telephone\": \"053649811\", \"demande\": \"Fuite sous l'évier à Gerland\"}"
+  },
+  {
+   "id": 21,
+   "brut": "{\"nom\": \"Léa Martin\", \"telephone\": \"053649241\", \"demande\": \"Fuite sous l'évier à Gerland\"}"
+  },
+  {
+   "id": 22,
+   "brut": "{\"nom\": \"Léa Martin\", \"telephone\": \"03530186\", \"demande\": \"fuite sous l'évier\"}"
+  },
+  {
+   "id": 23,
+   "brut": "{\"nom\": \"Léa Martin\", \"telephone\": \"03530130\", \"demande\": \"Fuite sous l'évier\"}"
+  },
+  {
+   "id": 24,
+   "brut": "{\"nom\": \"Léa Martin\", \"telephone\": \"03530184\", \"demande\": \"Fuite sous l'évier\"}"
+  },
+  {
+   "id": 25,
+   "brut": "{\"nom\": \"Léa Martin\", \"telephone\": \"053649128\", \"demande\": \"Fuite sous l'évier à Gerland\"}"
+  },
+  {
+   "id": 26,
+   "brut": "{\"nom\": \"Léa Martin\", \"telephone\": \"0353017813\", \"demande\": \"Fuite sous l'évier\"}"
+  },
+  {
+   "id": 27,
+   "brut": "{\"nom\": \"Léa Martin\", \"telephone\": \"0536494060\", \"demande\": \"Fuite sous l'évier à Gerland\"}"
+  },
+  {
+   "id": 28,
+   "brut": "{\"nom\": \"Léa Martin\", \"telephone\": \"0536498512\", \"demande\": \"Fuite sous l'évier\"}"
+  },
+  {
+   "id": 29,
+   "brut": "{\"nom\": \"Léa Martin\", \"telephone\": \"0353015422\", \"demande\": \"Fuite sous l'évier\"}"
+  },
+  {
+   "id": 30,
+   "brut": "{\"nom\": \"Léa Martin\", \"telephone\": \"03530179\", \"demande\": \"Fuite sous l'évier\"}"
+  },
+  {
+   "id": 31,
+   "brut": "{\"nom\": \"Léa Martin\", \"telephone\": \"05364928\", \"demande\": \"Fuite sous l'évier à Gerland\"}"
+  },
+  {
+   "id": 32,
+   "brut": "{\"nom\": \"Léa Martin\", \"telephone\": \"05364986\", \"demande\": \"Fuite sous l'évier\"}"
+  },
+  {
+   "id": 33,
+   "brut": "{\"nom\": \"Léa Martin\", \"telephone\": \"0353013445\", \"demande\": \"Fuite sous l'évier à Gerland\"}"
+  },
+  {
+   "id": 34,
+   "brut": "{\"nom\": \"Léa Martin\", \"telephone\": \"05364988\", \"demande\": \"Fuite sous l'évier\"}"
+  },
+  {
+   "id": 35,
+   "brut": "{\"nom\": \"Léa Martin\", \"telephone\": \"03530173\", \"demande\": \"Fuite sous l'évier\"}"
+  },
+  {
+   "id": 36,
+   "brut": "{\"nom\": \"Léa Martin\", \"telephone\": \"053649811\", \"demande\": \"Fuite sous l'évier à Gerland\"}"
+  },
+  {
+   "id": 37,
+   "brut": "{\"nom\": \"Léa Martin\", \"telephone\": \"053649535\", \"demande\": \"Fuite sous l'évier à Gerland\"}"
+  },
+  {
+   "id": 38,
+   "brut": "{\"nom\": \"Léa Martin\", \"telephone\": \"03530790\", \"demande\": \"Fuite sous l'évier\"}"
+  },
+  {
+   "id": 39,
+   "brut": "{\"nom\": \"Léa Martin\", \"telephone\": \"03530131\", \"demande\": \"Fuite sous l'évier\"}"
+  },
+  {
+   "id": 40,
+   "brut": "{\"nom\": \"Léa Martin\", \"telephone\": \"053649813\", \"demande\": \"Fuite sous l'évier\"}"
+  },
+  {
+   "id": 41,
+   "brut": "{\"nom\": \"Léa Martin\", \"telephone\": \"03530357\", \"demande\": \"Fuite sous l'évier\"}"
+  },
+  {
+   "id": 42,
+   "brut": "{\"nom\": \"Léa Martin\", \"telephone\": \"0353017542\", \"demande\": \"Fuite sous l'évier\"}"
+  },
+  {
+   "id": 43,
+   "brut": "{\"nom\": \"Léa Martin\", \"telephone\": \"0536495719\", \"demande\": \"Fuite sous l'évier à Gerland\"}"
+  },
+  {
+   "id": 44,
+   "brut": "{\"nom\": \"Léa Martin\", \"telephone\": \"0353018611\", \"demande\": \"Fuite sous l'évier\"}"
+  },
+  {
+   "id": 45,
+   "brut": "{\"nom\": \"Léa Martin\", \"telephone\": \"05364974\", \"demande\": \"Fuite sous l'évier\"}"
+  },
+  {
+   "id": 46,
+   "brut": "{\"nom\": \"Léa Martin\", \"telephone\": \"05364979\", \"demande\": \"Fuite sous l'évier à Gerland\"}"
+  },
+  {
+   "id": 47,
+   "brut": "{\"nom\": \"Léa Martin\", \"telephone\": \"0353016911\", \"demande\": \"Fuite sous l'évier\"}"
+  },
+  {
+   "id": 48,
+   "brut": "{\"nom\": \"Léa Martin\", \"telephone\": \"035301679\", \"demande\": \"Fuite sous l'évier\"}"
+  },
+  {
+   "id": 49,
+   "brut": "{\"nom\": \"Léa Martin\", \"telephone\": \"0536491457\", \"demande\": \"Fuite sous l'évier à Gerland\"}"
+  },
+  {
+   "id": 50,
+   "brut": "{\"nom\": \"Léa Martin\", \"telephone\": \"053649977\", \"demande\": \"Fuite sous l'évier à Gerland\"}"
+  },
+  {
+   "id": 51,
+   "brut": "{\"nom\": \"Léa Martin\", \"telephone\": \"0536493460\", \"demande\": \"Fuite sous l'évier à Gerland\"}"
+  },
+  {
+   "id": 52,
+   "brut": "{\"nom\": \"Léa Martin\", \"telephone\": \"03530189\", \"demande\": \"Fuite sous l'évier\"}"
+  },
+  {
+   "id": 53,
+   "brut": "{\"nom\": \"Léa Martin\", \"telephone\": \"05364958\", \"demande\": \"Fuite sous l'évier\"}"
+  },
+  {
+   "id": 54,
+   "brut": "{\"nom\": \"Léa Martin\", \"telephone\": \"05364981\", \"demande\": \"Fuite sous l'évier\"}"
+  },
+  {
+   "id": 55,
+   "brut": "{\"nom\": \"Léa Martin\", \"telephone\": \"03530129\", \"demande\": \"Fuite sous l'évier à Gerland\"}"
+  },
+  {
+   "id": 56,
+   "brut": "{\"nom\": \"Léa Martin\", \"telephone\": \"035301844\", \"demande\": \"Fuite sous l'évier\"}"
+  },
+  {
+   "id": 57,
+   "brut": "{\"nom\": \"Léa Martin\", \"telephone\": \"0536493548\", \"demande\": \"Fuite sous l'évier à Gerland\"}"
+  },
+  {
+   "id": 58,
+   "brut": "{\"nom\": \"Léa Martin\", \"telephone\": \"035301841\", \"demande\": \"Fuite sous l'évier\"}"
+  },
+  {
+   "id": 59,
+   "brut": "{\"nom\": \"Léa Martin\", \"telephone\": \"0353014518\", \"demande\": \"Fuite sous l'évier\"}"
+  },
+  {
+   "id": 60,
+   "brut": "{\"nom\": \"Léa Martin\", \"telephone\": \"035301899\", \"demande\": \"Fuite sous l'évier\"}"
+  },
+  {
+   "id": 61,
+   "brut": "{\"nom\": \"Léa Martin\", \"telephone\": \"05364912\", \"demande\": \"Fuite sous l'évier\"}"
+  },
+  {
+   "id": 62,
+   "brut": "{\"nom\": \"Léa Martin\", \"telephone\": \"053649843\", \"demande\": \"Fuite sous l'évier\"}"
+  },
+  {
+   "id": 63,
+   "brut": "{\"nom\": \"Léa Martin\", \"telephone\": \"0353016256\", \"demande\": \"Fuite sous l'évier\"}"
+  },
+  {
+   "id": 64,
+   "brut": "{\"nom\": \"Léa Martin\", \"telephone\": \"05364970\", \"demande\": \"Fuite sous l'évier\"}"
+  },
+  {
+   "id": 65,
+   "brut": "{\"nom\": \"Léa Martin\", \"telephone\": \"0536493944\", \"demande\": \"Fuite sous l'évier à Gerland\"}"
+  },
+  {
+   "id": 66,
+   "brut": "{\"nom\": \"Léa Martin\", \"telephone\": \"035301673\", \"demande\": \"Fuite sous l'évier\"}"
+  },
+  {
+   "id": 67,
+   "brut": "{\"nom\": \"Léa Martin\", \"telephone\": \"0353014312\", \"demande\": \"Fuite sous l'évier\"}"
+  },
+  {
+   "id": 68,
+   "brut": "{\"nom\": \"Léa Martin\", \"telephone\": \"05364977\", \"demande\": \"Fuite sous l'évier à Gerland\"}"
+  },
+  {
+   "id": 69,
+   "brut": "{\"nom\": \"Léa Martin\", \"telephone\": \"0536493760\", \"demande\": \"Fuite sous l'évier à Gerland\"}"
+  },
+  {
+   "id": 70,
+   "brut": "{\"nom\": \"Léa Martin\", \"telephone\": \"03530189\", \"demande\": \"fuite sous l'évier\"}"
+  },
+  {
+   "id": 71,
+   "brut": "{\"nom\": \"Léa Martin\", \"telephone\": \"035305358\", \"demande\": \"Fuite sous l'évier\"}"
+  },
+  {
+   "id": 72,
+   "brut": "{\"nom\": \"Léa Martin\", \"telephone\": \"0353018942\", \"demande\": \"Fuite sous l'évier\"}"
+  },
+  {
+   "id": 73,
+   "brut": "{\"nom\": \"Léa Martin\", \"telephone\": \"0536491268\", \"demande\": \"Fuite sous l'évier à Gerland\"}"
+  },
+  {
+   "id": 74,
+   "brut": "{\"nom\": \"Léa Martin\", \"telephone\": \"035301899\", \"demande\": \"Fuite sous l'évier\"}"
+  },
+  {
+   "id": 75,
+   "brut": "{\"nom\": \"Léa Martin\", \"telephone\": \"03530120\", \"demande\": \"Fuite sous l'évier à Gerland\"}"
+  },
+  {
+   "id": 76,
+   "brut": "{\"nom\": \"Léa Martin\", \"telephone\": \"03530786\", \"demande\": \"Fuite sous l'évier\"}"
+  },
+  {
+   "id": 77,
+   "brut": "{\"nom\": \"Léa Martin\", \"telephone\": \"0536493864\", \"demande\": \"Fuite sous l'évier\"}"
+  },
+  {
+   "id": 78,
+   "brut": "{\"nom\": \"Léa Martin\", \"telephone\": \"053649611\", \"demande\": \"Fuite sous l'évier à Gerland\"}"
+  },
+  {
+   "id": 79,
+   "brut": "{\"nom\": \"Léa Martin\", \"telephone\": \"0536492273\", \"demande\": \"Fuite sous l'évier\"}"
+  },
+  {
+   "id": 80,
+   "brut": "{\"nom\": \"Léa Martin\", \"telephone\": \"05364987\", \"demande\": \"fuite sous l'évier\"}"
+  }
+ ]
+}

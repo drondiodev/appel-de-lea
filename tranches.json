@@ -1,0 +1,482 @@
+[
+ {
+  "id": 1,
+  "genre": "fin sous 70",
+  "transcription": "Assistant : Bonjour, vous êtes bien chez Thierry, plombier. Que puis-je noter ?\nAppelant : Bonjour, Léa Martin. J’ai une fuite sous l’évier, à Gerland.\nAssistant : À quel numéro Thierry peut-il vous rappeler ?\nAppelant : C’est le zéro cinq, trente-six, quarante-neuf, trente-deux, trente et un.",
+  "telephone": "0536493231"
+ },
+ {
+  "id": 2,
+  "genre": "fin de 70 à 99",
+  "transcription": "Assistant : Bonjour, vous êtes bien chez Thierry, plombier. Que puis-je noter ?\nAppelant : Bonjour, Léa Martin. J’ai une fuite sous l’évier, à Gerland.\nAssistant : À quel numéro Thierry peut-il vous rappeler ?\nAppelant : C’est le zéro trois, cinquante-trois, zéro un, quatre-vingt-cinq, quatre-vingt-dix-huit.",
+  "telephone": "0353018598"
+ },
+ {
+  "id": 3,
+  "genre": "fin sous 70",
+  "transcription": "Assistant : Bonjour, vous êtes bien chez Thierry, plombier. Que puis-je noter ?\nAppelant : Bonjour, Léa Martin. J’ai une fuite sous l’évier, à Gerland.\nAssistant : À quel numéro Thierry peut-il vous rappeler ?\nAppelant : C’est le zéro cinq, trente-six, quarante-neuf, trente-cinq, cinquante.",
+  "telephone": "0536493550"
+ },
+ {
+  "id": 4,
+  "genre": "fin de 70 à 99",
+  "transcription": "Assistant : Bonjour, vous êtes bien chez Thierry, plombier. Que puis-je noter ?\nAppelant : Bonjour, Léa Martin. J’ai une fuite sous l’évier, à Gerland.\nAssistant : À quel numéro Thierry peut-il vous rappeler ?\nAppelant : C’est le zéro trois, cinquante-trois, zéro un, quatre-vingt-dix-neuf, quatre-vingt-sept.",
+  "telephone": "0353019987"
+ },
+ {
+  "id": 5,
+  "genre": "fin sous 70",
+  "transcription": "Assistant : Bonjour, vous êtes bien chez Thierry, plombier. Que puis-je noter ?\nAppelant : Bonjour, Léa Martin. J’ai une fuite sous l’évier, à Gerland.\nAssistant : À quel numéro Thierry peut-il vous rappeler ?\nAppelant : C’est le zéro cinq, trente-six, quarante-neuf, quarante-six, soixante-neuf.",
+  "telephone": "0536494669"
+ },
+ {
+  "id": 6,
+  "genre": "fin de 70 à 99",
+  "transcription": "Assistant : Bonjour, vous êtes bien chez Thierry, plombier. Que puis-je noter ?\nAppelant : Bonjour, Léa Martin. J’ai une fuite sous l’évier, à Gerland.\nAssistant : À quel numéro Thierry peut-il vous rappeler ?\nAppelant : C’est le zéro trois, cinquante-trois, zéro un, quatre-vingt-seize, quatre-vingt-neuf.",
+  "telephone": "0353019689"
+ },
+ {
+  "id": 7,
+  "genre": "fin sous 70",
+  "transcription": "Assistant : Bonjour, vous êtes bien chez Thierry, plombier. Que puis-je noter ?\nAppelant : Bonjour, Léa Martin. J’ai une fuite sous l’évier, à Gerland.\nAssistant : À quel numéro Thierry peut-il vous rappeler ?\nAppelant : C’est le zéro trois, cinquante-trois, zéro un, quarante-trois, cinquante.",
+  "telephone": "0353014350"
+ },
+ {
+  "id": 8,
+  "genre": "fin de 70 à 99",
+  "transcription": "Assistant : Bonjour, vous êtes bien chez Thierry, plombier. Que puis-je noter ?\nAppelant : Bonjour, Léa Martin. J’ai une fuite sous l’évier, à Gerland.\nAssistant : À quel numéro Thierry peut-il vous rappeler ?\nAppelant : C’est le zéro trois, cinquante-trois, zéro un, quatre-vingt-cinq, quatre-vingt-neuf.",
+  "telephone": "0353018589"
+ },
+ {
+  "id": 9,
+  "genre": "fin sous 70",
+  "transcription": "Assistant : Bonjour, vous êtes bien chez Thierry, plombier. Que puis-je noter ?\nAppelant : Bonjour, Léa Martin. J’ai une fuite sous l’évier, à Gerland.\nAssistant : À quel numéro Thierry peut-il vous rappeler ?\nAppelant : C’est le zéro cinq, trente-six, quarante-neuf, trente-cinq, quarante et un.",
+  "telephone": "0536493541"
+ },
+ {
+  "id": 10,
+  "genre": "fin de 70 à 99",
+  "transcription": "Assistant : Bonjour, vous êtes bien chez Thierry, plombier. Que puis-je noter ?\nAppelant : Bonjour, Léa Martin. J’ai une fuite sous l’évier, à Gerland.\nAssistant : À quel numéro Thierry peut-il vous rappeler ?\nAppelant : C’est le zéro cinq, trente-six, quarante-neuf, quatre-vingt-seize, quatre-vingt-trois.",
+  "telephone": "0536499683"
+ },
+ {
+  "id": 11,
+  "genre": "fin sous 70",
+  "transcription": "Assistant : Bonjour, vous êtes bien chez Thierry, plombier. Que puis-je noter ?\nAppelant : Bonjour, Léa Martin. J’ai une fuite sous l’évier, à Gerland.\nAssistant : À quel numéro Thierry peut-il vous rappeler ?\nAppelant : C’est le zéro cinq, trente-six, quarante-neuf, vingt et un, dix-sept.",
+  "telephone": "0536492117"
+ },
+ {
+  "id": 12,
+  "genre": "fin de 70 à 99",
+  "transcription": "Assistant : Bonjour, vous êtes bien chez Thierry, plombier. Que puis-je noter ?\nAppelant : Bonjour, Léa Martin. J’ai une fuite sous l’évier, à Gerland.\nAssistant : À quel numéro Thierry peut-il vous rappeler ?\nAppelant : C’est le zéro trois, cinquante-trois, zéro un, quatre-vingt-cinq, quatre-vingts.",
+  "telephone": "0353018580"
+ },
+ {
+  "id": 13,
+  "genre": "fin sous 70",
+  "transcription": "Assistant : Bonjour, vous êtes bien chez Thierry, plombier. Que puis-je noter ?\nAppelant : Bonjour, Léa Martin. J’ai une fuite sous l’évier, à Gerland.\nAssistant : À quel numéro Thierry peut-il vous rappeler ?\nAppelant : C’est le zéro trois, cinquante-trois, zéro un, soixante, quarante-sept.",
+  "telephone": "0353016047"
+ },
+ {
+  "id": 14,
+  "genre": "fin de 70 à 99",
+  "transcription": "Assistant : Bonjour, vous êtes bien chez Thierry, plombier. Que puis-je noter ?\nAppelant : Bonjour, Léa Martin. J’ai une fuite sous l’évier, à Gerland.\nAssistant : À quel numéro Thierry peut-il vous rappeler ?\nAppelant : C’est le zéro trois, cinquante-trois, zéro un, soixante-dix-sept, soixante-quatorze.",
+  "telephone": "0353017774"
+ },
+ {
+  "id": 15,
+  "genre": "fin sous 70",
+  "transcription": "Assistant : Bonjour, vous êtes bien chez Thierry, plombier. Que puis-je noter ?\nAppelant : Bonjour, Léa Martin. J’ai une fuite sous l’évier, à Gerland.\nAssistant : À quel numéro Thierry peut-il vous rappeler ?\nAppelant : C’est le zéro trois, cinquante-trois, zéro un, quarante-huit, soixante-sept.",
+  "telephone": "0353014867"
+ },
+ {
+  "id": 16,
+  "genre": "fin de 70 à 99",
+  "transcription": "Assistant : Bonjour, vous êtes bien chez Thierry, plombier. Que puis-je noter ?\nAppelant : Bonjour, Léa Martin. J’ai une fuite sous l’évier, à Gerland.\nAssistant : À quel numéro Thierry peut-il vous rappeler ?\nAppelant : C’est le zéro cinq, trente-six, quarante-neuf, soixante-quinze, quatre-vingt-dix-sept.",
+  "telephone": "0536497597"
+ },
+ {
+  "id": 17,
+  "genre": "fin sous 70",
+  "transcription": "Assistant : Bonjour, vous êtes bien chez Thierry, plombier. Que puis-je noter ?\nAppelant : Bonjour, Léa Martin. J’ai une fuite sous l’évier, à Gerland.\nAssistant : À quel numéro Thierry peut-il vous rappeler ?\nAppelant : C’est le zéro cinq, trente-six, quarante-neuf, trente, trente-six.",
+  "telephone": "0536493036"
+ },
+ {
+  "id": 18,
+  "genre": "fin de 70 à 99",
+  "transcription": "Assistant : Bonjour, vous êtes bien chez Thierry, plombier. Que puis-je noter ?\nAppelant : Bonjour, Léa Martin. J’ai une fuite sous l’évier, à Gerland.\nAssistant : À quel numéro Thierry peut-il vous rappeler ?\nAppelant : C’est le zéro cinq, trente-six, quarante-neuf, quatre-vingt-seize, quatre-vingt-six.",
+  "telephone": "0536499686"
+ },
+ {
+  "id": 19,
+  "genre": "fin sous 70",
+  "transcription": "Assistant : Bonjour, vous êtes bien chez Thierry, plombier. Que puis-je noter ?\nAppelant : Bonjour, Léa Martin. J’ai une fuite sous l’évier, à Gerland.\nAssistant : À quel numéro Thierry peut-il vous rappeler ?\nAppelant : C’est le zéro trois, cinquante-trois, zéro un, soixante et un, soixante-cinq.",
+  "telephone": "0353016165"
+ },
+ {
+  "id": 20,
+  "genre": "fin de 70 à 99",
+  "transcription": "Assistant : Bonjour, vous êtes bien chez Thierry, plombier. Que puis-je noter ?\nAppelant : Bonjour, Léa Martin. J’ai une fuite sous l’évier, à Gerland.\nAssistant : À quel numéro Thierry peut-il vous rappeler ?\nAppelant : C’est le zéro cinq, trente-six, quarante-neuf, quatre-vingt-dix, soixante et onze.",
+  "telephone": "0536499071"
+ },
+ {
+  "id": 21,
+  "genre": "fin sous 70",
+  "transcription": "Assistant : Bonjour, vous êtes bien chez Thierry, plombier. Que puis-je noter ?\nAppelant : Bonjour, Léa Martin. J’ai une fuite sous l’évier, à Gerland.\nAssistant : À quel numéro Thierry peut-il vous rappeler ?\nAppelant : C’est le zéro cinq, trente-six, quarante-neuf, vingt-deux, quarante et un.",
+  "telephone": "0536492241"
+ },
+ {
+  "id": 22,
+  "genre": "fin de 70 à 99",
+  "transcription": "Assistant : Bonjour, vous êtes bien chez Thierry, plombier. Que puis-je noter ?\nAppelant : Bonjour, Léa Martin. J’ai une fuite sous l’évier, à Gerland.\nAssistant : À quel numéro Thierry peut-il vous rappeler ?\nAppelant : C’est le zéro trois, cinquante-trois, zéro un, quatre-vingt-dix-sept, quatre-vingt-six.",
+  "telephone": "0353019786"
+ },
+ {
+  "id": 23,
+  "genre": "fin sous 70",
+  "transcription": "Assistant : Bonjour, vous êtes bien chez Thierry, plombier. Que puis-je noter ?\nAppelant : Bonjour, Léa Martin. J’ai une fuite sous l’évier, à Gerland.\nAssistant : À quel numéro Thierry peut-il vous rappeler ?\nAppelant : C’est le zéro trois, cinquante-trois, zéro un, trente et un, trente.",
+  "telephone": "0353013130"
+ },
+ {
+  "id": 24,
+  "genre": "fin de 70 à 99",
+  "transcription": "Assistant : Bonjour, vous êtes bien chez Thierry, plombier. Que puis-je noter ?\nAppelant : Bonjour, Léa Martin. J’ai une fuite sous l’évier, à Gerland.\nAssistant : À quel numéro Thierry peut-il vous rappeler ?\nAppelant : C’est le zéro trois, cinquante-trois, zéro un, soixante et onze, quatre-vingt-quatorze.",
+  "telephone": "0353017194"
+ },
+ {
+  "id": 25,
+  "genre": "fin sous 70",
+  "transcription": "Assistant : Bonjour, vous êtes bien chez Thierry, plombier. Que puis-je noter ?\nAppelant : Bonjour, Léa Martin. J’ai une fuite sous l’évier, à Gerland.\nAssistant : À quel numéro Thierry peut-il vous rappeler ?\nAppelant : C’est le zéro cinq, trente-six, quarante-neuf, dix-sept, vingt-huit.",
+  "telephone": "0536491728"
+ },
+ {
+  "id": 26,
+  "genre": "fin de 70 à 99",
+  "transcription": "Assistant : Bonjour, vous êtes bien chez Thierry, plombier. Que puis-je noter ?\nAppelant : Bonjour, Léa Martin. J’ai une fuite sous l’évier, à Gerland.\nAssistant : À quel numéro Thierry peut-il vous rappeler ?\nAppelant : C’est le zéro trois, cinquante-trois, zéro un, soixante-dix-sept, quatre-vingt-treize.",
+  "telephone": "0353017793"
+ },
+ {
+  "id": 27,
+  "genre": "fin sous 70",
+  "transcription": "Assistant : Bonjour, vous êtes bien chez Thierry, plombier. Que puis-je noter ?\nAppelant : Bonjour, Léa Martin. J’ai une fuite sous l’évier, à Gerland.\nAssistant : À quel numéro Thierry peut-il vous rappeler ?\nAppelant : C’est le zéro cinq, trente-six, quarante-neuf, quarante, soixante.",
+  "telephone": "0536494060"
+ },
+ {
+  "id": 28,
+  "genre": "fin de 70 à 99",
+  "transcription": "Assistant : Bonjour, vous êtes bien chez Thierry, plombier. Que puis-je noter ?\nAppelant : Bonjour, Léa Martin. J’ai une fuite sous l’évier, à Gerland.\nAssistant : À quel numéro Thierry peut-il vous rappeler ?\nAppelant : C’est le zéro cinq, trente-six, quarante-neuf, quatre-vingt-quinze, quatre-vingt-douze.",
+  "telephone": "0536499592"
+ },
+ {
+  "id": 29,
+  "genre": "fin sous 70",
+  "transcription": "Assistant : Bonjour, vous êtes bien chez Thierry, plombier. Que puis-je noter ?\nAppelant : Bonjour, Léa Martin. J’ai une fuite sous l’évier, à Gerland.\nAssistant : À quel numéro Thierry peut-il vous rappeler ?\nAppelant : C’est le zéro trois, cinquante-trois, zéro un, cinquante-quatre, vingt-deux.",
+  "telephone": "0353015422"
+ },
+ {
+  "id": 30,
+  "genre": "fin de 70 à 99",
+  "transcription": "Assistant : Bonjour, vous êtes bien chez Thierry, plombier. Que puis-je noter ?\nAppelant : Bonjour, Léa Martin. J’ai une fuite sous l’évier, à Gerland.\nAssistant : À quel numéro Thierry peut-il vous rappeler ?\nAppelant : C’est le zéro trois, cinquante-trois, zéro un, soixante et onze, soixante-dix-neuf.",
+  "telephone": "0353017179"
+ },
+ {
+  "id": 31,
+  "genre": "fin sous 70",
+  "transcription": "Assistant : Bonjour, vous êtes bien chez Thierry, plombier. Que puis-je noter ?\nAppelant : Bonjour, Léa Martin. J’ai une fuite sous l’évier, à Gerland.\nAssistant : À quel numéro Thierry peut-il vous rappeler ?\nAppelant : C’est le zéro cinq, trente-six, quarante-neuf, vingt-quatre, vingt-huit.",
+  "telephone": "0536492428"
+ },
+ {
+  "id": 32,
+  "genre": "fin de 70 à 99",
+  "transcription": "Assistant : Bonjour, vous êtes bien chez Thierry, plombier. Que puis-je noter ?\nAppelant : Bonjour, Léa Martin. J’ai une fuite sous l’évier, à Gerland.\nAssistant : À quel numéro Thierry peut-il vous rappeler ?\nAppelant : C’est le zéro cinq, trente-six, quarante-neuf, soixante-seize, quatre-vingt-huit.",
+  "telephone": "0536497688"
+ },
+ {
+  "id": 33,
+  "genre": "fin sous 70",
+  "transcription": "Assistant : Bonjour, vous êtes bien chez Thierry, plombier. Que puis-je noter ?\nAppelant : Bonjour, Léa Martin. J’ai une fuite sous l’évier, à Gerland.\nAssistant : À quel numéro Thierry peut-il vous rappeler ?\nAppelant : C’est le zéro trois, cinquante-trois, zéro un, trente-quatre, quarante-cinq.",
+  "telephone": "0353013445"
+ },
+ {
+  "id": 34,
+  "genre": "fin de 70 à 99",
+  "transcription": "Assistant : Bonjour, vous êtes bien chez Thierry, plombier. Que puis-je noter ?\nAppelant : Bonjour, Léa Martin. J’ai une fuite sous l’évier, à Gerland.\nAssistant : À quel numéro Thierry peut-il vous rappeler ?\nAppelant : C’est le zéro cinq, trente-six, quarante-neuf, soixante-douze, quatre-vingt-huit.",
+  "telephone": "0536497288"
+ },
+ {
+  "id": 35,
+  "genre": "fin sous 70",
+  "transcription": "Assistant : Bonjour, vous êtes bien chez Thierry, plombier. Que puis-je noter ?\nAppelant : Bonjour, Léa Martin. J’ai une fuite sous l’évier, à Gerland.\nAssistant : À quel numéro Thierry peut-il vous rappeler ?\nAppelant : C’est le zéro trois, cinquante-trois, zéro un, soixante-sept, soixante-trois.",
+  "telephone": "0353016763"
+ },
+ {
+  "id": 36,
+  "genre": "fin de 70 à 99",
+  "transcription": "Assistant : Bonjour, vous êtes bien chez Thierry, plombier. Que puis-je noter ?\nAppelant : Bonjour, Léa Martin. J’ai une fuite sous l’évier, à Gerland.\nAssistant : À quel numéro Thierry peut-il vous rappeler ?\nAppelant : C’est le zéro cinq, trente-six, quarante-neuf, quatre-vingt-huit, quatre-vingt-onze.",
+  "telephone": "0536498891"
+ },
+ {
+  "id": 37,
+  "genre": "fin sous 70",
+  "transcription": "Assistant : Bonjour, vous êtes bien chez Thierry, plombier. Que puis-je noter ?\nAppelant : Bonjour, Léa Martin. J’ai une fuite sous l’évier, à Gerland.\nAssistant : À quel numéro Thierry peut-il vous rappeler ?\nAppelant : C’est le zéro cinq, trente-six, quarante-neuf, cinquante-neuf, trente-cinq.",
+  "telephone": "0536495935"
+ },
+ {
+  "id": 38,
+  "genre": "fin de 70 à 99",
+  "transcription": "Assistant : Bonjour, vous êtes bien chez Thierry, plombier. Que puis-je noter ?\nAppelant : Bonjour, Léa Martin. J’ai une fuite sous l’évier, à Gerland.\nAssistant : À quel numéro Thierry peut-il vous rappeler ?\nAppelant : C’est le zéro trois, cinquante-trois, zéro un, soixante-dix, quatre-vingt-dix.",
+  "telephone": "0353017090"
+ },
+ {
+  "id": 39,
+  "genre": "fin sous 70",
+  "transcription": "Assistant : Bonjour, vous êtes bien chez Thierry, plombier. Que puis-je noter ?\nAppelant : Bonjour, Léa Martin. J’ai une fuite sous l’évier, à Gerland.\nAssistant : À quel numéro Thierry peut-il vous rappeler ?\nAppelant : C’est le zéro trois, cinquante-trois, zéro un, onze, trente et un.",
+  "telephone": "0353011131"
+ },
+ {
+  "id": 40,
+  "genre": "fin de 70 à 99",
+  "transcription": "Assistant : Bonjour, vous êtes bien chez Thierry, plombier. Que puis-je noter ?\nAppelant : Bonjour, Léa Martin. J’ai une fuite sous l’évier, à Gerland.\nAssistant : À quel numéro Thierry peut-il vous rappeler ?\nAppelant : C’est le zéro cinq, trente-six, quarante-neuf, quatre-vingt-neuf, quatre-vingt-treize.",
+  "telephone": "0536498993"
+ },
+ {
+  "id": 41,
+  "genre": "fin sous 70",
+  "transcription": "Assistant : Bonjour, vous êtes bien chez Thierry, plombier. Que puis-je noter ?\nAppelant : Bonjour, Léa Martin. J’ai une fuite sous l’évier, à Gerland.\nAssistant : À quel numéro Thierry peut-il vous rappeler ?\nAppelant : C’est le zéro trois, cinquante-trois, zéro un, trente-trois, cinquante-sept.",
+  "telephone": "0353013357"
+ },
+ {
+  "id": 42,
+  "genre": "fin de 70 à 99",
+  "transcription": "Assistant : Bonjour, vous êtes bien chez Thierry, plombier. Que puis-je noter ?\nAppelant : Bonjour, Léa Martin. J’ai une fuite sous l’évier, à Gerland.\nAssistant : À quel numéro Thierry peut-il vous rappeler ?\nAppelant : C’est le zéro trois, cinquante-trois, zéro un, soixante-quinze, quatre-vingt-douze.",
+  "telephone": "0353017592"
+ },
+ {
+  "id": 43,
+  "genre": "fin sous 70",
+  "transcription": "Assistant : Bonjour, vous êtes bien chez Thierry, plombier. Que puis-je noter ?\nAppelant : Bonjour, Léa Martin. J’ai une fuite sous l’évier, à Gerland.\nAssistant : À quel numéro Thierry peut-il vous rappeler ?\nAppelant : C’est le zéro cinq, trente-six, quarante-neuf, cinquante-sept, dix-neuf.",
+  "telephone": "0536495719"
+ },
+ {
+  "id": 44,
+  "genre": "fin de 70 à 99",
+  "transcription": "Assistant : Bonjour, vous êtes bien chez Thierry, plombier. Que puis-je noter ?\nAppelant : Bonjour, Léa Martin. J’ai une fuite sous l’évier, à Gerland.\nAssistant : À quel numéro Thierry peut-il vous rappeler ?\nAppelant : C’est le zéro trois, cinquante-trois, zéro un, quatre-vingt-six, soixante et onze.",
+  "telephone": "0353018671"
+ },
+ {
+  "id": 45,
+  "genre": "fin sous 70",
+  "transcription": "Assistant : Bonjour, vous êtes bien chez Thierry, plombier. Que puis-je noter ?\nAppelant : Bonjour, Léa Martin. J’ai une fuite sous l’évier, à Gerland.\nAssistant : À quel numéro Thierry peut-il vous rappeler ?\nAppelant : C’est le zéro cinq, trente-six, quarante-neuf, soixante-quatre, quarante-sept.",
+  "telephone": "0536496447"
+ },
+ {
+  "id": 46,
+  "genre": "fin de 70 à 99",
+  "transcription": "Assistant : Bonjour, vous êtes bien chez Thierry, plombier. Que puis-je noter ?\nAppelant : Bonjour, Léa Martin. J’ai une fuite sous l’évier, à Gerland.\nAssistant : À quel numéro Thierry peut-il vous rappeler ?\nAppelant : C’est le zéro cinq, trente-six, quarante-neuf, soixante-quinze, soixante-dix-neuf.",
+  "telephone": "0536497579"
+ },
+ {
+  "id": 47,
+  "genre": "fin sous 70",
+  "transcription": "Assistant : Bonjour, vous êtes bien chez Thierry, plombier. Que puis-je noter ?\nAppelant : Bonjour, Léa Martin. J’ai une fuite sous l’évier, à Gerland.\nAssistant : À quel numéro Thierry peut-il vous rappeler ?\nAppelant : C’est le zéro trois, cinquante-trois, zéro un, soixante-neuf, onze.",
+  "telephone": "0353016911"
+ },
+ {
+  "id": 48,
+  "genre": "fin de 70 à 99",
+  "transcription": "Assistant : Bonjour, vous êtes bien chez Thierry, plombier. Que puis-je noter ?\nAppelant : Bonjour, Léa Martin. J’ai une fuite sous l’évier, à Gerland.\nAssistant : À quel numéro Thierry peut-il vous rappeler ?\nAppelant : C’est le zéro trois, cinquante-trois, zéro un, soixante-seize, soixante-dix-neuf.",
+  "telephone": "0353017679"
+ },
+ {
+  "id": 49,
+  "genre": "fin sous 70",
+  "transcription": "Assistant : Bonjour, vous êtes bien chez Thierry, plombier. Que puis-je noter ?\nAppelant : Bonjour, Léa Martin. J’ai une fuite sous l’évier, à Gerland.\nAssistant : À quel numéro Thierry peut-il vous rappeler ?\nAppelant : C’est le zéro cinq, trente-six, quarante-neuf, quatorze, cinquante-sept.",
+  "telephone": "0536491457"
+ },
+ {
+  "id": 50,
+  "genre": "fin de 70 à 99",
+  "transcription": "Assistant : Bonjour, vous êtes bien chez Thierry, plombier. Que puis-je noter ?\nAppelant : Bonjour, Léa Martin. J’ai une fuite sous l’évier, à Gerland.\nAssistant : À quel numéro Thierry peut-il vous rappeler ?\nAppelant : C’est le zéro cinq, trente-six, quarante-neuf, quatre-vingt-dix-neuf, soixante-dix-sept.",
+  "telephone": "0536499977"
+ },
+ {
+  "id": 51,
+  "genre": "fin sous 70",
+  "transcription": "Assistant : Bonjour, vous êtes bien chez Thierry, plombier. Que puis-je noter ?\nAppelant : Bonjour, Léa Martin. J’ai une fuite sous l’évier, à Gerland.\nAssistant : À quel numéro Thierry peut-il vous rappeler ?\nAppelant : C’est le zéro cinq, trente-six, quarante-neuf, trente-quatre, soixante.",
+  "telephone": "0536493460"
+ },
+ {
+  "id": 52,
+  "genre": "fin de 70 à 99",
+  "transcription": "Assistant : Bonjour, vous êtes bien chez Thierry, plombier. Que puis-je noter ?\nAppelant : Bonjour, Léa Martin. J’ai une fuite sous l’évier, à Gerland.\nAssistant : À quel numéro Thierry peut-il vous rappeler ?\nAppelant : C’est le zéro trois, cinquante-trois, zéro un, soixante et onze, quatre-vingt-neuf.",
+  "telephone": "0353017189"
+ },
+ {
+  "id": 53,
+  "genre": "fin sous 70",
+  "transcription": "Assistant : Bonjour, vous êtes bien chez Thierry, plombier. Que puis-je noter ?\nAppelant : Bonjour, Léa Martin. J’ai une fuite sous l’évier, à Gerland.\nAssistant : À quel numéro Thierry peut-il vous rappeler ?\nAppelant : C’est le zéro cinq, trente-six, quarante-neuf, cinquante-huit, soixante-deux.",
+  "telephone": "0536495862"
+ },
+ {
+  "id": 54,
+  "genre": "fin de 70 à 99",
+  "transcription": "Assistant : Bonjour, vous êtes bien chez Thierry, plombier. Que puis-je noter ?\nAppelant : Bonjour, Léa Martin. J’ai une fuite sous l’évier, à Gerland.\nAssistant : À quel numéro Thierry peut-il vous rappeler ?\nAppelant : C’est le zéro cinq, trente-six, quarante-neuf, quatre-vingt-quinze, quatre-vingt-un.",
+  "telephone": "0536499581"
+ },
+ {
+  "id": 55,
+  "genre": "fin sous 70",
+  "transcription": "Assistant : Bonjour, vous êtes bien chez Thierry, plombier. Que puis-je noter ?\nAppelant : Bonjour, Léa Martin. J’ai une fuite sous l’évier, à Gerland.\nAssistant : À quel numéro Thierry peut-il vous rappeler ?\nAppelant : C’est le zéro trois, cinquante-trois, zéro un, trente-quatre, vingt-neuf.",
+  "telephone": "0353013429"
+ },
+ {
+  "id": 56,
+  "genre": "fin de 70 à 99",
+  "transcription": "Assistant : Bonjour, vous êtes bien chez Thierry, plombier. Que puis-je noter ?\nAppelant : Bonjour, Léa Martin. J’ai une fuite sous l’évier, à Gerland.\nAssistant : À quel numéro Thierry peut-il vous rappeler ?\nAppelant : C’est le zéro trois, cinquante-trois, zéro un, quatre-vingt-deux, quatre-vingt-quatre.",
+  "telephone": "0353018284"
+ },
+ {
+  "id": 57,
+  "genre": "fin sous 70",
+  "transcription": "Assistant : Bonjour, vous êtes bien chez Thierry, plombier. Que puis-je noter ?\nAppelant : Bonjour, Léa Martin. J’ai une fuite sous l’évier, à Gerland.\nAssistant : À quel numéro Thierry peut-il vous rappeler ?\nAppelant : C’est le zéro cinq, trente-six, quarante-neuf, trente-cinq, quarante-huit.",
+  "telephone": "0536493548"
+ },
+ {
+  "id": 58,
+  "genre": "fin de 70 à 99",
+  "transcription": "Assistant : Bonjour, vous êtes bien chez Thierry, plombier. Que puis-je noter ?\nAppelant : Bonjour, Léa Martin. J’ai une fuite sous l’évier, à Gerland.\nAssistant : À quel numéro Thierry peut-il vous rappeler ?\nAppelant : C’est le zéro trois, cinquante-trois, zéro un, quatre-vingt-treize, quatre-vingt-un.",
+  "telephone": "0353019381"
+ },
+ {
+  "id": 59,
+  "genre": "fin sous 70",
+  "transcription": "Assistant : Bonjour, vous êtes bien chez Thierry, plombier. Que puis-je noter ?\nAppelant : Bonjour, Léa Martin. J’ai une fuite sous l’évier, à Gerland.\nAssistant : À quel numéro Thierry peut-il vous rappeler ?\nAppelant : C’est le zéro trois, cinquante-trois, zéro un, quarante-cinq, dix-huit.",
+  "telephone": "0353014518"
+ },
+ {
+  "id": 60,
+  "genre": "fin de 70 à 99",
+  "transcription": "Assistant : Bonjour, vous êtes bien chez Thierry, plombier. Que puis-je noter ?\nAppelant : Bonjour, Léa Martin. J’ai une fuite sous l’évier, à Gerland.\nAssistant : À quel numéro Thierry peut-il vous rappeler ?\nAppelant : C’est le zéro trois, cinquante-trois, zéro un, quatre-vingt-sept, quatre-vingt-dix-neuf.",
+  "telephone": "0353018799"
+ },
+ {
+  "id": 61,
+  "genre": "fin sous 70",
+  "transcription": "Assistant : Bonjour, vous êtes bien chez Thierry, plombier. Que puis-je noter ?\nAppelant : Bonjour, Léa Martin. J’ai une fuite sous l’évier, à Gerland.\nAssistant : À quel numéro Thierry peut-il vous rappeler ?\nAppelant : C’est le zéro cinq, trente-six, quarante-neuf, soixante et un, douze.",
+  "telephone": "0536496112"
+ },
+ {
+  "id": 62,
+  "genre": "fin de 70 à 99",
+  "transcription": "Assistant : Bonjour, vous êtes bien chez Thierry, plombier. Que puis-je noter ?\nAppelant : Bonjour, Léa Martin. J’ai une fuite sous l’évier, à Gerland.\nAssistant : À quel numéro Thierry peut-il vous rappeler ?\nAppelant : C’est le zéro cinq, trente-six, quarante-neuf, quatre-vingt-quatre, quatre-vingt-trois.",
+  "telephone": "0536498483"
+ },
+ {
+  "id": 63,
+  "genre": "fin sous 70",
+  "transcription": "Assistant : Bonjour, vous êtes bien chez Thierry, plombier. Que puis-je noter ?\nAppelant : Bonjour, Léa Martin. J’ai une fuite sous l’évier, à Gerland.\nAssistant : À quel numéro Thierry peut-il vous rappeler ?\nAppelant : C’est le zéro trois, cinquante-trois, zéro un, soixante-deux, cinquante-six.",
+  "telephone": "0353016256"
+ },
+ {
+  "id": 64,
+  "genre": "fin de 70 à 99",
+  "transcription": "Assistant : Bonjour, vous êtes bien chez Thierry, plombier. Que puis-je noter ?\nAppelant : Bonjour, Léa Martin. J’ai une fuite sous l’évier, à Gerland.\nAssistant : À quel numéro Thierry peut-il vous rappeler ?\nAppelant : C’est le zéro cinq, trente-six, quarante-neuf, quatre-vingt-neuf, soixante-dix.",
+  "telephone": "0536498970"
+ },
+ {
+  "id": 65,
+  "genre": "fin sous 70",
+  "transcription": "Assistant : Bonjour, vous êtes bien chez Thierry, plombier. Que puis-je noter ?\nAppelant : Bonjour, Léa Martin. J’ai une fuite sous l’évier, à Gerland.\nAssistant : À quel numéro Thierry peut-il vous rappeler ?\nAppelant : C’est le zéro cinq, trente-six, quarante-neuf, trente-neuf, quarante-quatre.",
+  "telephone": "0536493944"
+ },
+ {
+  "id": 66,
+  "genre": "fin de 70 à 99",
+  "transcription": "Assistant : Bonjour, vous êtes bien chez Thierry, plombier. Que puis-je noter ?\nAppelant : Bonjour, Léa Martin. J’ai une fuite sous l’évier, à Gerland.\nAssistant : À quel numéro Thierry peut-il vous rappeler ?\nAppelant : C’est le zéro trois, cinquante-trois, zéro un, soixante-treize, soixante-treize.",
+  "telephone": "0353017373"
+ },
+ {
+  "id": 67,
+  "genre": "fin sous 70",
+  "transcription": "Assistant : Bonjour, vous êtes bien chez Thierry, plombier. Que puis-je noter ?\nAppelant : Bonjour, Léa Martin. J’ai une fuite sous l’évier, à Gerland.\nAssistant : À quel numéro Thierry peut-il vous rappeler ?\nAppelant : C’est le zéro trois, cinquante-trois, zéro un, quarante-trois, douze.",
+  "telephone": "0353014312"
+ },
+ {
+  "id": 68,
+  "genre": "fin de 70 à 99",
+  "transcription": "Assistant : Bonjour, vous êtes bien chez Thierry, plombier. Que puis-je noter ?\nAppelant : Bonjour, Léa Martin. J’ai une fuite sous l’évier, à Gerland.\nAssistant : À quel numéro Thierry peut-il vous rappeler ?\nAppelant : C’est le zéro cinq, trente-six, quarante-neuf, soixante-seize, soixante-dix-sept.",
+  "telephone": "0536497677"
+ },
+ {
+  "id": 69,
+  "genre": "fin sous 70",
+  "transcription": "Assistant : Bonjour, vous êtes bien chez Thierry, plombier. Que puis-je noter ?\nAppelant : Bonjour, Léa Martin. J’ai une fuite sous l’évier, à Gerland.\nAssistant : À quel numéro Thierry peut-il vous rappeler ?\nAppelant : C’est le zéro cinq, trente-six, quarante-neuf, trente-sept, soixante.",
+  "telephone": "0536493760"
+ },
+ {
+  "id": 70,
+  "genre": "fin de 70 à 99",
+  "transcription": "Assistant : Bonjour, vous êtes bien chez Thierry, plombier. Que puis-je noter ?\nAppelant : Bonjour, Léa Martin. J’ai une fuite sous l’évier, à Gerland.\nAssistant : À quel numéro Thierry peut-il vous rappeler ?\nAppelant : C’est le zéro trois, cinquante-trois, zéro un, quatre-vingt-quinze, quatre-vingt-neuf.",
+  "telephone": "0353019589"
+ },
+ {
+  "id": 71,
+  "genre": "fin sous 70",
+  "transcription": "Assistant : Bonjour, vous êtes bien chez Thierry, plombier. Que puis-je noter ?\nAppelant : Bonjour, Léa Martin. J’ai une fuite sous l’évier, à Gerland.\nAssistant : À quel numéro Thierry peut-il vous rappeler ?\nAppelant : C’est le zéro trois, cinquante-trois, zéro un, cinquante-trois, cinquante-huit.",
+  "telephone": "0353015358"
+ },
+ {
+  "id": 72,
+  "genre": "fin de 70 à 99",
+  "transcription": "Assistant : Bonjour, vous êtes bien chez Thierry, plombier. Que puis-je noter ?\nAppelant : Bonjour, Léa Martin. J’ai une fuite sous l’évier, à Gerland.\nAssistant : À quel numéro Thierry peut-il vous rappeler ?\nAppelant : C’est le zéro trois, cinquante-trois, zéro un, quatre-vingt-neuf, quatre-vingt-deux.",
+  "telephone": "0353018982"
+ },
+ {
+  "id": 73,
+  "genre": "fin sous 70",
+  "transcription": "Assistant : Bonjour, vous êtes bien chez Thierry, plombier. Que puis-je noter ?\nAppelant : Bonjour, Léa Martin. J’ai une fuite sous l’évier, à Gerland.\nAssistant : À quel numéro Thierry peut-il vous rappeler ?\nAppelant : C’est le zéro cinq, trente-six, quarante-neuf, douze, soixante-huit.",
+  "telephone": "0536491268"
+ },
+ {
+  "id": 74,
+  "genre": "fin de 70 à 99",
+  "transcription": "Assistant : Bonjour, vous êtes bien chez Thierry, plombier. Que puis-je noter ?\nAppelant : Bonjour, Léa Martin. J’ai une fuite sous l’évier, à Gerland.\nAssistant : À quel numéro Thierry peut-il vous rappeler ?\nAppelant : C’est le zéro trois, cinquante-trois, zéro un, soixante et onze, quatre-vingt-dix-neuf.",
+  "telephone": "0353017199"
+ },
+ {
+  "id": 75,
+  "genre": "fin sous 70",
+  "transcription": "Assistant : Bonjour, vous êtes bien chez Thierry, plombier. Que puis-je noter ?\nAppelant : Bonjour, Léa Martin. J’ai une fuite sous l’évier, à Gerland.\nAssistant : À quel numéro Thierry peut-il vous rappeler ?\nAppelant : C’est le zéro trois, cinquante-trois, zéro un, quatorze, vingt.",
+  "telephone": "0353011420"
+ },
+ {
+  "id": 76,
+  "genre": "fin de 70 à 99",
+  "transcription": "Assistant : Bonjour, vous êtes bien chez Thierry, plombier. Que puis-je noter ?\nAppelant : Bonjour, Léa Martin. J’ai une fuite sous l’évier, à Gerland.\nAssistant : À quel numéro Thierry peut-il vous rappeler ?\nAppelant : C’est le zéro trois, cinquante-trois, zéro un, soixante-dix, quatre-vingt-six.",
+  "telephone": "0353017086"
+ },
+ {
+  "id": 77,
+  "genre": "fin sous 70",
+  "transcription": "Assistant : Bonjour, vous êtes bien chez Thierry, plombier. Que puis-je noter ?\nAppelant : Bonjour, Léa Martin. J’ai une fuite sous l’évier, à Gerland.\nAssistant : À quel numéro Thierry peut-il vous rappeler ?\nAppelant : C’est le zéro cinq, trente-six, quarante-neuf, trente-huit, soixante-quatre.",
+  "telephone": "0536493864"
+ },
+ {
+  "id": 78,
+  "genre": "fin de 70 à 99",
+  "transcription": "Assistant : Bonjour, vous êtes bien chez Thierry, plombier. Que puis-je noter ?\nAppelant : Bonjour, Léa Martin. J’ai une fuite sous l’évier, à Gerland.\nAssistant : À quel numéro Thierry peut-il vous rappeler ?\nAppelant : C’est le zéro cinq, trente-six, quarante-neuf, soixante-quinze, soixante et onze.",
+  "telephone": "0536497571"
+ },
+ {
+  "id": 79,
+  "genre": "fin sous 70",
+  "transcription": "Assistant : Bonjour, vous êtes bien chez Thierry, plombier. Que puis-je noter ?\nAppelant : Bonjour, Léa Martin. J’ai une fuite sous l’évier, à Gerland.\nAssistant : À quel numéro Thierry peut-il vous rappeler ?\nAppelant : C’est le zéro cinq, trente-six, quarante-neuf, vingt-deux, soixante-trois.",
+  "telephone": "0536492263"
+ },
+ {
+  "id": 80,
+  "genre": "fin de 70 à 99",
+  "transcription": "Assistant : Bonjour, vous êtes bien chez Thierry, plombier. Que puis-je noter ?\nAppelant : Bonjour, Léa Martin. J’ai une fuite sous l’évier, à Gerland.\nAssistant : À quel numéro Thierry peut-il vous rappeler ?\nAppelant : C’est le zéro cinq, trente-six, quarante-neuf, quatre-vingt-treize, quatre-vingt-sept.",
+  "telephone": "0536499387"
+ }
+]

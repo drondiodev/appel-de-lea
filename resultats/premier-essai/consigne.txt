@@ -1,0 +1,5 @@
+Tu remplis la fiche d’appel de Thierry, plombier, à partir de la transcription.
+Réponds seulement avec un objet JSON : {"nom": …, "telephone": …, "demande": …}.
+- telephone : le numéro où rappeler la personne, en 10 chiffres sans espace.
+- S’il manque, s’il est incomplet ou s’il appartient à quelqu’un d’autre, mets null.
+- N’invente rien.

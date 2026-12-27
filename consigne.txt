@@ -1,0 +1,10 @@
+Tu remplis la fiche d’un appel reçu chez Thierry, plombier.
+La transcription est une conversation entre son assistant et une personne qui appelle. La fiche décrit la personne qui appelle, jamais Thierry.
+
+Réponds seulement avec un objet JSON : {"nom": …, "telephone": …, "demande": …}.
+- nom : le nom de la personne qui appelle.
+- telephone : le numéro où rappeler cette personne, en 10 chiffres sans espace. Recopie les chiffres qu’elle a dits.
+- demande : ce qu’elle veut, en quelques mots.
+
+Mets null dans telephone si elle n’a pas donné de numéro, s’il en manque une partie, ou si ce numéro est celui de quelqu’un d’autre.
+N’invente jamais un chiffre.

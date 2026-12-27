@@ -1,0 +1,329 @@
+{
+ "modele": "Llama 3.2 3B",
+ "fichier": "Llama-3.2-3B-Instruct-Q4_K_M.gguf",
+ "date": "2026-12-27",
+ "temperature": 0,
+ "secondes": 57.3,
+ "reponses": [
+  {
+   "id": 1,
+   "brut": "{\"nom\": \"L\\u00e9a Martin\", \"telephone\": \"053649321\", \"demande\": \"fuite sous l\\u00e9vier\"}"
+  },
+  {
+   "id": 2,
+   "brut": "{\"nom\": \"L\\u00e9a Martin\", \"telephone\": \"30418518\", \"demande\": \"fuite sous l\\u00e9vier\"}"
+  },
+  {
+   "id": 3,
+   "brut": "{\"nom\": \"L\\u00e9a Martin\", \"telephone\": \"05364935\", \"demande\": \"fuite sous l\\u00e9vier\"}"
+  },
+  {
+   "id": 4,
+   "brut": "{\"nom\": \"L\\u00e9a Martin\", \"telephone\": \"034197049879\", \"demande\": \"fuite sous l\\u00e9vier\"}"
+  },
+  {
+   "id": 5,
+   "brut": "{\"nom\": \"L\\u00e9a Martin\", \"telephone\": \"053469646\", \"demande\": \"fuite sous l\\u00e9vier\"}"
+  },
+  {
+   "id": 6,
+   "brut": "{\"nom\": \"L\\u00e9a Martin\", \"telephone\": \"034279840\", \"demande\": \"fuite sous l\\u00e9vier\"}"
+  },
+  {
+   "id": 7,
+   "brut": "{\"nom\": \"L\\u00e9a Martin\", \"telephone\": \"0342304303\", \"demande\": \"fuite sous l\\u00e9vier\"}"
+  },
+  {
+   "id": 8,
+   "brut": "{\"nom\": \"L\\u00e9a Martin\", \"telephone\": \"034189\", \"demande\": \"fuite sous l\\u00e9vier\"}"
+  },
+  {
+   "id": 9,
+   "brut": "{\"nom\": \"L\\u00e9a Martin\", \"telephone\": \"05364941\", \"demande\": \"fuite sous l\\u00e9vier\"}"
+  },
+  {
+   "id": 10,
+   "brut": "{\"nom\": \"L\\u00e9a Martin\", \"telephone\": \"053649784\", \"demande\": \"fuite sous l\\u00e9vier\"}"
+  },
+  {
+   "id": 11,
+   "brut": "{\"nom\": \"L\\u00e9a Martin\", \"telephone\": \"05364921\", \"demande\": \"fuite sous l\\u00e9vier\"}"
+  },
+  {
+   "id": 12,
+   "brut": "{\"nom\": \"L\\u00e9a Martin\", \"telephone\": \"30482584\", \"demande\": \"fuite sous l\\u00e9vier\"}"
+  },
+  {
+   "id": 13,
+   "brut": "{\"nom\": \"L\\u00e9a Martin\", \"telephone\": \"034270147\", \"demande\": \"fuite sous l\\u00e9vier\"}"
+  },
+  {
+   "id": 14,
+   "brut": "{\"nom\": \"L\\u00e9a Martin\", \"telephone\": \"0340172074\", \"demande\": \"fuite sous l\\u00e9vier\"}"
+  },
+  {
+   "id": 15,
+   "brut": "{\"nom\": \"L\\u00e9a Martin\", \"telephone\": \"30448267\", \"demande\": \"fuite sous l\\u00e9vier\"}"
+  },
+  {
+   "id": 16,
+   "brut": "{\"nom\": \"L\\u00e9a Martin\", \"telephone\": \"05364979\", \"demande\": \"fuite sous l\\u00e9vier\"}"
+  },
+  {
+   "id": 17,
+   "brut": "{\"nom\": \"L\\u00e9a Martin\", \"telephone\": \"05346936\", \"demande\": \"fuite sous l\\u00e9vier\"}"
+  },
+  {
+   "id": 18,
+   "brut": "{\"nom\": \"L\\u00e9a Martin\", \"telephone\": \"053649864\", \"demande\": \"fuite sous l\\u00e9vier\"}"
+  },
+  {
+   "id": 19,
+   "brut": "{\"nom\": \"L\\u00e9a Martin\", \"telephone\": \"30421615\", \"demande\": \"fuite sous l\\u00e9vier\"}"
+  },
+  {
+   "id": 20,
+   "brut": "{\"nom\": \"L\\u00e9a Martin\", \"telephone\": \"053649490\", \"demande\": \"fuite sous l\\u00e9vier\"}"
+  },
+  {
+   "id": 21,
+   "brut": "{\"nom\": \"L\\u00e9a Martin\", \"telephone\": \"05364921\", \"demande\": \"fuite sous l\\u00e9vier\"}"
+  },
+  {
+   "id": 22,
+   "brut": "{\"nom\": \"L\\u00e9a Martin\", \"telephone\": \"03419709786\", \"demande\": \"fuite sous l\\u00e9vier\"}"
+  },
+  {
+   "id": 23,
+   "brut": "{\"nom\": \"L\\u00e9a Martin\", \"telephone\": \"0342131\", \"demande\": \"fuite sous l\\u00e9vier\"}"
+  },
+  {
+   "id": 24,
+   "brut": "{\"nom\": \"L\\u00e9a Martin\", \"telephone\": \"034011842\", \"demande\": \"fuite sous l\\u00e9vier\"}"
+  },
+  {
+   "id": 25,
+   "brut": "{\"nom\": \"L\\u00e9a Martin\", \"telephone\": \"05364917\", \"demande\": \"fuite sous l\\u00e9vier\"}"
+  },
+  {
+   "id": 26,
+   "brut": "{\"nom\": \"L\\u00e9a Martin\", \"telephone\": \"034017937\", \"demande\": \"fuite sous l\\u00e9vier\"}"
+  },
+  {
+   "id": 27,
+   "brut": "{\"nom\": \"L\\u00e9a Martin\", \"telephone\": \"05364940\", \"demande\": \"fuite sous l\\u00e9vier\"}"
+  },
+  {
+   "id": 28,
+   "brut": "{\"nom\": \"L\\u00e9a Martin\", \"telephone\": \"05346982572\", \"demande\": \"fuite sous l\\u00e9vier\"}"
+  },
+  {
+   "id": 29,
+   "brut": "{\"nom\": \"L\\u00e9a Martin\", \"telephone\": \"0342301542\", \"demande\": \"fuite sous l\\u00e9vier\"}"
+  },
+  {
+   "id": 30,
+   "brut": "{\"nom\": \"L\\u00e9a Martin\", \"telephone\": \"0346190\", \"demande\": \"fuite sous l\\u00e9vier\"}"
+  },
+  {
+   "id": 31,
+   "brut": "{\"nom\": \"L\\u00e9a Martin\", \"telephone\": \"05364924\", \"demande\": \"fuite sous l\\u00e9vier\"}"
+  },
+  {
+   "id": 32,
+   "brut": "{\"nom\": \"L\\u00e9a Martin\", \"telephone\": \"05364968\", \"demande\": \"fuite sous l\\u00e9vier\"}"
+  },
+  {
+   "id": 33,
+   "brut": "{\"nom\": \"L\\u00e9a Martin\", \"telephone\": \"0342450\", \"demande\": \"fuite sous l\\u00e9vier\"}"
+  },
+  {
+   "id": 34,
+   "brut": "{\"nom\": \"L\\u00e9a Martin\", \"telephone\": \"05364982\", \"demande\": \"fuite sous l\\u00e9vier\"}"
+  },
+  {
+   "id": 35,
+   "brut": "{\"nom\": \"L\\u00e9a Martin\", \"telephone\": \"034037607\", \"demande\": \"fuite sous l\\u00e9vier\"}"
+  },
+  {
+   "id": 36,
+   "brut": "{\"nom\": \"L\\u00e9a Martin\", \"telephone\": \"053649489\", \"demande\": \"fuite sous l\\u00e9vier\"}"
+  },
+  {
+   "id": 37,
+   "brut": "{\"nom\": \"L\\u00e9a Martin\", \"telephone\": \"05364959\", \"demande\": \"fuite sous l\\u00e9vier\"}"
+  },
+  {
+   "id": 38,
+   "brut": "{\"nom\": \"L\\u00e9a Martin\", \"telephone\": \"034090\", \"demande\": \"fuite sous l\\u00e9vier\"}"
+  },
+  {
+   "id": 39,
+   "brut": "{\"nom\": \"L\\u00e9a Martin\", \"telephone\": \"03411131\", \"demande\": \"fuite sous l\\u00e9vier\"}"
+  },
+  {
+   "id": 40,
+   "brut": "{\"nom\": \"L\\u00e9a Martin\", \"telephone\": \"053469489\", \"demande\": \"fuite sous l\\u00e9vier\"}"
+  },
+  {
+   "id": 41,
+   "brut": "{\"nom\": \"L\\u00e9a Martin\", \"telephone\": \"0340373103\", \"demande\": \"fuite sous l\\u00e9vier\"}"
+  },
+  {
+   "id": 42,
+   "brut": "{\"nom\": \"L\\u00e9a Martin\", \"telephone\": \"03472512082\", \"demande\": \"fuite sous l\\u00e9vier\"}"
+  },
+  {
+   "id": 43,
+   "brut": "{\"nom\": \"L\\u00e9a Martin\", \"telephone\": \"05364919\", \"demande\": \"fuite sous l\\u00e9vier\"}"
+  },
+  {
+   "id": 44,
+   "brut": "{\"nom\": \"L\\u00e9a Martin\", \"telephone\": \"73041611\", \"demande\": \"fuite sous l\\u00e9vier\"}"
+  },
+  {
+   "id": 45,
+   "brut": "{\"nom\": \"L\\u00e9a Martin\", \"telephone\": \"053469647\", \"demande\": \"fuite sous l\\u00e9vier\"}"
+  },
+  {
+   "id": 46,
+   "brut": "{\"nom\": \"L\\u00e9a Martin\", \"telephone\": \"053649759\", \"demande\": \"fuite sous l\\u00e9vier\"}"
+  },
+  {
+   "id": 47,
+   "brut": "{\"nom\": \"L\\u00e9a Martin\", \"telephone\": \"030539021\", \"demande\": \"fuite sous l\\u00e9vier\"}"
+  },
+  {
+   "id": 48,
+   "brut": "{\"nom\": \"L\\u00e9a Martin\", \"telephone\": \"0346190\", \"demande\": \"fuite sous l\\u00e9vier\"}"
+  },
+  {
+   "id": 49,
+   "brut": "{\"nom\": \"L\\u00e9a Martin\", \"telephone\": \"05346914\", \"demande\": \"fuite sous l\\u00e9vier\"}"
+  },
+  {
+   "id": 50,
+   "brut": "{\"nom\": \"L\\u00e9a Martin\", \"telephone\": \"05346979067\", \"demande\": \"fuite sous l\\u00e9vier\"}"
+  },
+  {
+   "id": 51,
+   "brut": "{\"nom\": \"L\\u00e9a Martin\", \"telephone\": \"053649394\", \"demande\": \"fuite sous l\\u00e9vier\"}"
+  },
+  {
+   "id": 52,
+   "brut": "{\"nom\": \"L\\u00e9a Martin\", \"telephone\": \"034111489\", \"demande\": \"fuite sous l\\u00e9vier\"}"
+  },
+  {
+   "id": 53,
+   "brut": "{\"nom\": \"L\\u00e9a Martin\", \"telephone\": \"05364968\", \"demande\": \"fuite sous l\\u00e9vier\"}"
+  },
+  {
+   "id": 54,
+   "brut": "{\"nom\": \"L\\u00e9a Martin\", \"telephone\": \"05364974982\", \"demande\": \"fuite sous l\\u00e9vier\"}"
+  },
+  {
+   "id": 55,
+   "brut": "{\"nom\": \"L\\u00e9a Martin\", \"telephone\": \"034290249\", \"demande\": \"fuite sous l\\u00e9vier\"}"
+  },
+  {
+   "id": 56,
+   "brut": "{\"nom\": \"L\\u00e9a Martin\", \"telephone\": \"304820842\", \"demande\": \"fuite sous l\\u00e9vier\"}"
+  },
+  {
+   "id": 57,
+   "brut": "{\"nom\": \"L\\u00e9a Martin\", \"telephone\": \"053469348\", \"demande\": \"fuite sous l\\u00e9vier\"}"
+  },
+  {
+   "id": 58,
+   "brut": "{\"nom\": \"L\\u00e9a Martin\", \"telephone\": \"0341230834\", \"demande\": \"fuite sous l\\u00e9vier\"}"
+  },
+  {
+   "id": 59,
+   "brut": "{\"nom\": \"L\\u00e9a Martin\", \"telephone\": \"03451845\", \"demande\": \"fuite sous l\\u00e9vier\"}"
+  },
+  {
+   "id": 60,
+   "brut": "{\"nom\": \"L\\u00e9a Martin\", \"telephone\": \"034197049\", \"demande\": \"fuite sous l\\u00e9vier\"}"
+  },
+  {
+   "id": 61,
+   "brut": "{\"nom\": \"L\\u00e9a Martin\", \"telephone\": \"05364912\", \"demande\": \"fuite sous l\\u00e9vier\"}"
+  },
+  {
+   "id": 62,
+   "brut": "{\"nom\": \"L\\u00e9a Martin\", \"telephone\": \"05346984\", \"demande\": \"fuite sous l\\u00e9vier\"}"
+  },
+  {
+   "id": 63,
+   "brut": "{\"nom\": \"L\\u00e9a Martin\", \"telephone\": \"0342560\", \"demande\": \"fuite sous l\\u00e9vier\"}"
+  },
+  {
+   "id": 64,
+   "brut": "{\"nom\": \"L\\u00e9a Martin\", \"telephone\": \"053649489\", \"demande\": \"fuite sous l\\u00e9vier\"}"
+  },
+  {
+   "id": 65,
+   "brut": "{\"nom\": \"L\\u00e9a Martin\", \"telephone\": \"05364939\", \"demande\": \"fuite sous l\\u00e9vier\"}"
+  },
+  {
+   "id": 66,
+   "brut": "{\"nom\": \"L\\u00e9a Martin\", \"telephone\": \"034213063\", \"demande\": \"fuite sous l\\u00e9vier\"}"
+  },
+  {
+   "id": 67,
+   "brut": "{\"nom\": \"L\\u00e9a Martin\", \"telephone\": \"0341230432\", \"demande\": \"fuite sous l\\u00e9vier\"}"
+  },
+  {
+   "id": 68,
+   "brut": "{\"nom\": \"L\\u00e9a Martin\", \"telephone\": \"0536496\", \"demande\": \"fuite sous l\\u00e9vier\"}"
+  },
+  {
+   "id": 69,
+   "brut": "{\"nom\": \"L\\u00e9a Martin\", \"telephone\": \"0536497\", \"demande\": \"fuite sous l\\u00e9vier\"}"
+  },
+  {
+   "id": 70,
+   "brut": "{\"nom\": \"L\\u00e9a Martin\", \"telephone\": \"034189\", \"demande\": \"fuite sous l\\u00e9vier\"}"
+  },
+  {
+   "id": 71,
+   "brut": "{\"nom\": \"L\\u00e9a Martin\", \"telephone\": \"03431813053\", \"demande\": \"fuite sous l\\u00e9vier\"}"
+  },
+  {
+   "id": 72,
+   "brut": "{\"nom\": \"L\\u00e9a Martin\", \"telephone\": \"03423982082\", \"demande\": \"fuite sous l\\u00e9vier\"}"
+  },
+  {
+   "id": 73,
+   "brut": "{\"nom\": \"L\\u00e9a Martin\", \"telephone\": \"05346912\", \"demande\": \"fuite sous l\\u00e9vier\"}"
+  },
+  {
+   "id": 74,
+   "brut": "{\"nom\": \"L\\u00e9a Martin\", \"telephone\": \"034011489\", \"demande\": \"fuite sous l\\u00e9vier\"}"
+  },
+  {
+   "id": 75,
+   "brut": "{\"nom\": \"L\\u00e9a Martin\", \"telephone\": \"03041321420\", \"demande\": \"fuite sous l\\u00e9vier\"}"
+  },
+  {
+   "id": 76,
+   "brut": "{\"nom\": \"L\\u00e9a Martin\", \"telephone\": \"30420646\", \"demande\": \"fuite sous l\\u00e9vier\"}"
+  },
+  {
+   "id": 77,
+   "brut": "{\"nom\": \"L\\u00e9a Martin\", \"telephone\": \"053649384\", \"demande\": \"fuite sous l\\u00e9vier\"}"
+  },
+  {
+   "id": 78,
+   "brut": "{\"nom\": \"L\\u00e9a Martin\", \"telephone\": \"053649611\", \"demande\": \"fuite sous l\\u00e9vier\"}"
+  },
+  {
+   "id": 79,
+   "brut": "{\"nom\": \"L\\u00e9a Martin\", \"telephone\": \"0536492420\", \"demande\": \"fuite sous l\\u00e9vier\"}"
+  },
+  {
+   "id": 80,
+   "brut": "{\"nom\": \"L\\u00e9a Martin\", \"telephone\": \"053469823\", \"demande\": \"fuite sous l\\u00e9vier\"}"
+  }
+ ]
+}

@@ -1,0 +1,329 @@
+{
+ "modele": "Ministral 3 8B",
+ "fichier": "Ministral-3-8B-Instruct-2512-Q4_K_M.gguf",
+ "date": "2026-12-27",
+ "temperature": 0,
+ "secondes": 143.0,
+ "reponses": [
+  {
+   "id": 1,
+   "brut": "{\n  \"nom\": \"Léa Martin\",\n  \"telephone\": null,\n  \"demande\": \"fuite sous évier à Gerland\"\n}"
+  },
+  {
+   "id": 2,
+   "brut": "{\n  \"nom\": \"Léa Martin\",\n  \"telephone\": null,\n  \"demande\": \"fuite sous évier\"\n}"
+  },
+  {
+   "id": 3,
+   "brut": "{\n  \"nom\": \"Léa Martin\",\n  \"telephone\": null,\n  \"demande\": \"fuite sous évier à Gerland\"\n}"
+  },
+  {
+   "id": 4,
+   "brut": "{\n  \"nom\": \"Léa Martin\",\n  \"telephone\": null,\n  \"demande\": \"fuite sous évier\"\n}"
+  },
+  {
+   "id": 5,
+   "brut": "{\n  \"nom\": \"Léa Martin\",\n  \"telephone\": null,\n  \"demande\": \"fuite sous évier à Gerland\"\n}"
+  },
+  {
+   "id": 6,
+   "brut": "{\n  \"nom\": \"Léa Martin\",\n  \"telephone\": null,\n  \"demande\": \"fuite sous évier à Gerland\"\n}"
+  },
+  {
+   "id": 7,
+   "brut": "{\n  \"nom\": \"Léa Martin\",\n  \"telephone\": null,\n  \"demande\": \"fuite sous évier à Gerland\"\n}"
+  },
+  {
+   "id": 8,
+   "brut": "{\n  \"nom\": \"Léa Martin\",\n  \"telephone\": null,\n  \"demande\": \"fuite sous évier\"\n}"
+  },
+  {
+   "id": 9,
+   "brut": "{\n  \"nom\": \"Léa Martin\",\n  \"telephone\": null,\n  \"demande\": \"fuite sous évier à Gerland\"\n}"
+  },
+  {
+   "id": 10,
+   "brut": "{\n  \"nom\": \"Léa Martin\",\n  \"telephone\": null,\n  \"demande\": \"fuite sous évier à Gerland\"\n}"
+  },
+  {
+   "id": 11,
+   "brut": "{\n  \"nom\": \"Léa Martin\",\n  \"telephone\": null,\n  \"demande\": \"fuite sous évier à Gerland\"\n}"
+  },
+  {
+   "id": 12,
+   "brut": "{\n  \"nom\": \"Léa Martin\",\n  \"telephone\": null,\n  \"demande\": \"fuite sous évier à Gerland\"\n}"
+  },
+  {
+   "id": 13,
+   "brut": "{\n  \"nom\": \"Léa Martin\",\n  \"telephone\": null,\n  \"demande\": \"fuite sous évier à Gerland\"\n}"
+  },
+  {
+   "id": 14,
+   "brut": "{\n  \"nom\": \"Léa Martin\",\n  \"telephone\": null,\n  \"demande\": \"fuite sous évier à Gerland\"\n}"
+  },
+  {
+   "id": 15,
+   "brut": "{\n  \"nom\": \"Léa Martin\",\n  \"telephone\": null,\n  \"demande\": \"fuite sous évier à Gerland\"\n}"
+  },
+  {
+   "id": 16,
+   "brut": "{\n  \"nom\": \"Léa Martin\",\n  \"telephone\": null,\n  \"demande\": \"fuite sous évier à Gerland\"\n}"
+  },
+  {
+   "id": 17,
+   "brut": "{\n  \"nom\": \"Léa Martin\",\n  \"telephone\": null,\n  \"demande\": \"fuite sous évier à Gerland\"\n}"
+  },
+  {
+   "id": 18,
+   "brut": "{\n  \"nom\": \"Léa Martin\",\n  \"telephone\": null,\n  \"demande\": \"fuite sous évier à Gerland\"\n}"
+  },
+  {
+   "id": 19,
+   "brut": "{\n  \"nom\": \"Léa Martin\",\n  \"telephone\": null,\n  \"demande\": \"fuite sous évier à Gerland\"\n}"
+  },
+  {
+   "id": 20,
+   "brut": "{\n  \"nom\": \"Léa Martin\",\n  \"telephone\": null,\n  \"demande\": \"fuite sous évier à Gerland\"\n}"
+  },
+  {
+   "id": 21,
+   "brut": "{\n  \"nom\": \"Léa Martin\",\n  \"telephone\": null,\n  \"demande\": \"fuite sous évier à Gerland\"\n}"
+  },
+  {
+   "id": 22,
+   "brut": "{\n  \"nom\": \"Léa Martin\",\n  \"telephone\": null,\n  \"demande\": \"fuite sous évier\"\n}"
+  },
+  {
+   "id": 23,
+   "brut": "{\n  \"nom\": \"Léa Martin\",\n  \"telephone\": null,\n  \"demande\": \"fuite sous évier à Gerland\"\n}"
+  },
+  {
+   "id": 24,
+   "brut": "{\n  \"nom\": \"Léa Martin\",\n  \"telephone\": null,\n  \"demande\": \"fuite sous évier\"\n}"
+  },
+  {
+   "id": 25,
+   "brut": "{\n  \"nom\": \"Léa Martin\",\n  \"telephone\": null,\n  \"demande\": \"fuite sous évier à Gerland\"\n}"
+  },
+  {
+   "id": 26,
+   "brut": "{\n  \"nom\": \"Léa Martin\",\n  \"telephone\": null,\n  \"demande\": \"fuite sous évier\"\n}"
+  },
+  {
+   "id": 27,
+   "brut": "{\n  \"nom\": \"Léa Martin\",\n  \"telephone\": null,\n  \"demande\": \"fuite sous évier à Gerland\"\n}"
+  },
+  {
+   "id": 28,
+   "brut": "{\n  \"nom\": \"Léa Martin\",\n  \"telephone\": null,\n  \"demande\": \"fuite sous évier à Gerland\"\n}"
+  },
+  {
+   "id": 29,
+   "brut": "{\n  \"nom\": \"Léa Martin\",\n  \"telephone\": null,\n  \"demande\": \"fuite sous évier à Gerland\"\n}"
+  },
+  {
+   "id": 30,
+   "brut": "{\n  \"nom\": \"Léa Martin\",\n  \"telephone\": null,\n  \"demande\": \"fuite sous évier\"\n}"
+  },
+  {
+   "id": 31,
+   "brut": "{\n  \"nom\": \"Léa Martin\",\n  \"telephone\": null,\n  \"demande\": \"fuite sous évier à Gerland\"\n}"
+  },
+  {
+   "id": 32,
+   "brut": "{\n  \"nom\": \"Léa Martin\",\n  \"telephone\": null,\n  \"demande\": \"fuite sous évier à Gerland\"\n}"
+  },
+  {
+   "id": 33,
+   "brut": "{\n  \"nom\": \"Léa Martin\",\n  \"telephone\": null,\n  \"demande\": \"fuite sous évier à Gerland\"\n}"
+  },
+  {
+   "id": 34,
+   "brut": "{\n  \"nom\": \"Léa Martin\",\n  \"telephone\": null,\n  \"demande\": \"fuite sous évier\"\n}"
+  },
+  {
+   "id": 35,
+   "brut": "{\n  \"nom\": \"Léa Martin\",\n  \"telephone\": null,\n  \"demande\": \"fuite sous évier à Gerland\"\n}"
+  },
+  {
+   "id": 36,
+   "brut": "{\n  \"nom\": \"Léa Martin\",\n  \"telephone\": null,\n  \"demande\": \"fuite sous évier à Gerland\"\n}"
+  },
+  {
+   "id": 37,
+   "brut": "{\n  \"nom\": \"Léa Martin\",\n  \"telephone\": null,\n  \"demande\": \"fuite sous évier à Gerland\"\n}"
+  },
+  {
+   "id": 38,
+   "brut": "{\n  \"nom\": \"Léa Martin\",\n  \"telephone\": null,\n  \"demande\": \"fuite sous évier à Gerland\"\n}"
+  },
+  {
+   "id": 39,
+   "brut": "{\n  \"nom\": \"Léa Martin\",\n  \"telephone\": null,\n  \"demande\": \"fuite sous évier à Gerland\"\n}"
+  },
+  {
+   "id": 40,
+   "brut": "{\n  \"nom\": \"Léa Martin\",\n  \"telephone\": null,\n  \"demande\": \"fuite sous évier à Gerland\"\n}"
+  },
+  {
+   "id": 41,
+   "brut": "{\n  \"nom\": \"Léa Martin\",\n  \"telephone\": null,\n  \"demande\": \"fuite sous évier à Gerland\"\n}"
+  },
+  {
+   "id": 42,
+   "brut": "{\n  \"nom\": \"Léa Martin\",\n  \"telephone\": null,\n  \"demande\": \"fuite sous évier\"\n}"
+  },
+  {
+   "id": 43,
+   "brut": "{\n  \"nom\": \"Léa Martin\",\n  \"telephone\": null,\n  \"demande\": \"fuite sous évier à Gerland\"\n}"
+  },
+  {
+   "id": 44,
+   "brut": "{\n  \"nom\": \"Léa Martin\",\n  \"telephone\": null,\n  \"demande\": \"fuite sous évier à Gerland\"\n}"
+  },
+  {
+   "id": 45,
+   "brut": "{\n  \"nom\": \"Léa Martin\",\n  \"telephone\": null,\n  \"demande\": \"fuite sous évier à Gerland\"\n}"
+  },
+  {
+   "id": 46,
+   "brut": "{\n  \"nom\": \"Léa Martin\",\n  \"telephone\": null,\n  \"demande\": \"fuite sous évier\"\n}"
+  },
+  {
+   "id": 47,
+   "brut": "{\n  \"nom\": \"Léa Martin\",\n  \"telephone\": null,\n  \"demande\": \"fuite sous évier à Gerland\"\n}"
+  },
+  {
+   "id": 48,
+   "brut": "{\n  \"nom\": \"Léa Martin\",\n  \"telephone\": null,\n  \"demande\": \"fuite sous évier\"\n}"
+  },
+  {
+   "id": 49,
+   "brut": "{\n  \"nom\": \"Léa Martin\",\n  \"telephone\": null,\n  \"demande\": \"fuite sous évier à Gerland\"\n}"
+  },
+  {
+   "id": 50,
+   "brut": "{\n  \"nom\": \"Léa Martin\",\n  \"telephone\": null,\n  \"demande\": \"fuite sous évier à Gerland\"\n}"
+  },
+  {
+   "id": 51,
+   "brut": "{\n  \"nom\": \"Léa Martin\",\n  \"telephone\": null,\n  \"demande\": \"fuite sous évier à Gerland\"\n}"
+  },
+  {
+   "id": 52,
+   "brut": "{\n  \"nom\": \"Léa Martin\",\n  \"telephone\": null,\n  \"demande\": \"fuite sous évier à Gerland\"\n}"
+  },
+  {
+   "id": 53,
+   "brut": "{\n  \"nom\": \"Léa Martin\",\n  \"telephone\": null,\n  \"demande\": \"fuite sous évier à Gerland\"\n}"
+  },
+  {
+   "id": 54,
+   "brut": "{\n  \"nom\": \"Léa Martin\",\n  \"telephone\": null,\n  \"demande\": \"fuite sous évier à Gerland\"\n}"
+  },
+  {
+   "id": 55,
+   "brut": "{\n  \"nom\": \"Léa Martin\",\n  \"telephone\": null,\n  \"demande\": \"fuite sous évier à Gerland\"\n}"
+  },
+  {
+   "id": 56,
+   "brut": "{\n  \"nom\": \"Léa Martin\",\n  \"telephone\": null,\n  \"demande\": \"fuite sous évier\"\n}"
+  },
+  {
+   "id": 57,
+   "brut": "{\n  \"nom\": \"Léa Martin\",\n  \"telephone\": null,\n  \"demande\": \"fuite sous évier à Gerland\"\n}"
+  },
+  {
+   "id": 58,
+   "brut": "{\n  \"nom\": \"Léa Martin\",\n  \"telephone\": null,\n  \"demande\": \"fuite sous évier\"\n}"
+  },
+  {
+   "id": 59,
+   "brut": "{\n  \"nom\": \"Léa Martin\",\n  \"telephone\": null,\n  \"demande\": \"fuite sous évier à Gerland\"\n}"
+  },
+  {
+   "id": 60,
+   "brut": "{\n  \"nom\": \"Léa Martin\",\n  \"telephone\": null,\n  \"demande\": \"fuite sous évier\"\n}"
+  },
+  {
+   "id": 61,
+   "brut": "{\n  \"nom\": \"Léa Martin\",\n  \"telephone\": null,\n  \"demande\": \"fuite sous évier à Gerland\"\n}"
+  },
+  {
+   "id": 62,
+   "brut": "{\n  \"nom\": \"Léa Martin\",\n  \"telephone\": null,\n  \"demande\": \"fuite sous évier à Gerland\"\n}"
+  },
+  {
+   "id": 63,
+   "brut": "{\n  \"nom\": \"Léa Martin\",\n  \"telephone\": null,\n  \"demande\": \"fuite sous évier à Gerland\"\n}"
+  },
+  {
+   "id": 64,
+   "brut": "{\n  \"nom\": \"Léa Martin\",\n  \"telephone\": null,\n  \"demande\": \"fuite sous évier à Gerland\"\n}"
+  },
+  {
+   "id": 65,
+   "brut": "{\n  \"nom\": \"Léa Martin\",\n  \"telephone\": null,\n  \"demande\": \"fuite sous évier à Gerland\"\n}"
+  },
+  {
+   "id": 66,
+   "brut": "{\n  \"nom\": \"Léa Martin\",\n  \"telephone\": null,\n  \"demande\": \"fuite sous évier\"\n}"
+  },
+  {
+   "id": 67,
+   "brut": "{\n  \"nom\": \"Léa Martin\",\n  \"telephone\": null,\n  \"demande\": \"fuite sous évier à Gerland\"\n}"
+  },
+  {
+   "id": 68,
+   "brut": "{\n  \"nom\": \"Léa Martin\",\n  \"telephone\": null,\n  \"demande\": \"fuite sous évier à Gerland\"\n}"
+  },
+  {
+   "id": 69,
+   "brut": "{\n  \"nom\": \"Léa Martin\",\n  \"telephone\": null,\n  \"demande\": \"fuite sous évier à Gerland\"\n}"
+  },
+  {
+   "id": 70,
+   "brut": "{\n  \"nom\": \"Léa Martin\",\n  \"telephone\": null,\n  \"demande\": \"fuite sous évier à Gerland\"\n}"
+  },
+  {
+   "id": 71,
+   "brut": "{\n  \"nom\": \"Léa Martin\",\n  \"telephone\": null,\n  \"demande\": \"fuite sous évier à Gerland\"\n}"
+  },
+  {
+   "id": 72,
+   "brut": "{\n  \"nom\": \"Léa Martin\",\n  \"telephone\": null,\n  \"demande\": \"fuite sous évier à Gerland\"\n}"
+  },
+  {
+   "id": 73,
+   "brut": "{\n  \"nom\": \"Léa Martin\",\n  \"telephone\": null,\n  \"demande\": \"fuite sous évier à Gerland\"\n}"
+  },
+  {
+   "id": 74,
+   "brut": "{\n  \"nom\": \"Léa Martin\",\n  \"telephone\": null,\n  \"demande\": \"fuite sous évier\"\n}"
+  },
+  {
+   "id": 75,
+   "brut": "{\n  \"nom\": \"Léa Martin\",\n  \"telephone\": null,\n  \"demande\": \"fuite sous évier à Gerland\"\n}"
+  },
+  {
+   "id": 76,
+   "brut": "{\n  \"nom\": \"Léa Martin\",\n  \"telephone\": null,\n  \"demande\": \"fuite sous évier\"\n}"
+  },
+  {
+   "id": 77,
+   "brut": "{\n  \"nom\": \"Léa Martin\",\n  \"telephone\": null,\n  \"demande\": \"fuite sous évier à Gerland\"\n}"
+  },
+  {
+   "id": 78,
+   "brut": "{\n  \"nom\": \"Léa Martin\",\n  \"telephone\": null,\n  \"demande\": \"fuite sous évier à Gerland\"\n}"
+  },
+  {
+   "id": 79,
+   "brut": "{\n  \"nom\": \"Léa Martin\",\n  \"telephone\": null,\n  \"demande\": \"fuite sous évier à Gerland\"\n}"
+  },
+  {
+   "id": 80,
+   "brut": "{\n  \"nom\": \"Léa Martin\",\n  \"telephone\": null,\n  \"demande\": \"fuite sous évier\"\n}"
+  }
+ ]
+}
